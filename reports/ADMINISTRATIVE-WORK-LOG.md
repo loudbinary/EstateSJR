@@ -106,27 +106,27 @@ The administrative work encompassed:
 
 **December 2012 - Property Management Begins**
 
-- **2012-12-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Met with Perry at 760, wrote check for repairs at 5800 and 760
-- **2012-12-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Withdrew $275 for Tami to take ring for cleaning and appraisal
-- **2012-12-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went to COVB treasurer, paid $138.70
-- **2012-12-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Got cash, got money order for Ohio ($200) and sent
-- **2012-12-04** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote checks for Wellsville water, Bayport, HRSD. Got Bill West address from Tim (heir, intestate)
-- **2012-12-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Travelers insurance
-- **2012-12-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went to Bayport with death certificate to stop interest, wrote check for loan payment
-- **2012-12-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Wrote check and mailed for Village of Wellsville
-- **2012-12-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Wrote check for HRSD payment
-- **2012-12-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Mailed all letters certified to beneficiaries for probate processing
-- **2012-12-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Paid Travelers $384 (confirmation #931863764)
-- **2012-12-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Fill out estate notification for heirs, sent certified mail to William West, Tami Russell, Timothy West
-- **2012-12-12** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Pick up and deliver carpet mom bought to 4828 Ashbury Lane
-- **2012-12-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Met Perry at 6654 to make critical repairs after Bertha moved out
-- **2012-12-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Handled COVB violations 5808, called and donated car, met with Perry at 6654, gave $300 cash for materials
-- **2012-12-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #1
-- **2012-12-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #2
-- **2012-12-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #3
-- **2012-12-23** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurances
-- **2012-12-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Inspect 5817, pick up debris, talked to tenant about citation
-- **2012-12-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Mail from AIS Recovery re Bank of America credit card (balance $25,914.19, interest stopped)
+- **2012-12-01** (Time: 1.0 hours / Amount: $60, Mileage: $6.72): Met with Perry at 760, wrote check for repairs at 5800 and 760
+- **2012-12-03** (Time: 1.5 hours / Amount: $90, Mileage: $5.60): Withdrew $275 for Tami to take ring for cleaning and appraisal
+- **2012-12-03** (Time: 0.5 hours / Amount: $30, Mileage: $2.80): Went to COVB treasurer, paid $138.70
+- **2012-12-03** (Time: 0.5 hours / Amount: $30, Mileage: $2.80): Got cash, got money order for Ohio ($200) and sent
+- **2012-12-04** (Time: 1.5 hours / Amount: $90, Mileage: $2.80): Wrote checks for Wellsville water, Bayport, HRSD. Got Bill West address from Tim (heir, intestate)
+- **2012-12-07** (Time: 0.25 hours / Amount: $15): Pay Travelers insurance
+- **2012-12-07** (Time: 1.0 hours / Amount: $60, Mileage: $2.24): Went to Bayport with death certificate to stop interest, wrote check for loan payment
+- **2012-12-07** (Time: 0.25 hours / Amount: $15): Wrote check and mailed for Village of Wellsville
+- **2012-12-07** (Time: 0.25 hours / Amount: $15): Wrote check for HRSD payment
+- **2012-12-07** (Time: 1.25 hours / Amount: $75, Mileage: $5.60): Mailed all letters certified to beneficiaries for probate processing
+- **2012-12-07** (Time: 0.25 hours / Amount: $15): Paid Travelers $384 (confirmation #931863764)
+- **2012-12-08** (Time: 1.0 hours / Amount: $60, Mileage: $2.80): Fill out estate notification for heirs, sent certified mail to William West, Tami Russell, Timothy West
+- **2012-12-12** (Time: 2.0 hours / Amount: $120, Mileage: $10.08): Pick up and deliver carpet mom bought to 4828 Ashbury Lane
+- **2012-12-15** (Time: 1.0 hours / Amount: $60, Mileage: $6.72): Met Perry at 6654 to make critical repairs after Bertha moved out
+- **2012-12-15** (Time: 3.0 hours / Amount: $180, Mileage: $11.20): Handled COVB violations 5808, called and donated car, met with Perry at 6654, gave $300 cash for materials
+- **2012-12-16** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #1
+- **2012-12-16** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #2
+- **2012-12-16** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #3
+- **2012-12-23** (Time: 0.75 hours / Amount: $45): Pay Northern Neck insurances
+- **2012-12-26** (Time: 2.0 hours / Amount: $120, Mileage: $8.40): Inspect 5817, pick up debris, talked to tenant about citation
+- **2012-12-27** (Time: 0.5 hours / Amount: $30): Mail from AIS Recovery re Bank of America credit card (balance $25,914.19, interest stopped)
 
 **Year 1 Summary:** Intense estate establishment period with court qualification, account setup, insurance claims processing ($9,901.18 Sears debt eliminated), property management initiation, beneficiary notifications, and addressing immediate property violations.
 
@@ -136,62 +136,62 @@ The administrative work encompassed:
 
 **January 2013**
 
-- **2013-01-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Travelers insurance
-- **2013-01-11** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote check to Anna for 1613 Clark Ave management, mailed
-- **2013-01-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote and mailed checks for 5800 and 5808 mortgages
-- **2013-01-29** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote and mailed check for Capital One Bank payment
-- **2013-01-29** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to city treasurer, wrote check for bills
-- **2013-01-29** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": City Treasurer payment
-- **2013-01-29** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Wrote and mailed check for 1613 Clark Ave management
+- **2013-01-07** (Time: 0.25 hours / Amount: $15): Pay Travelers insurance
+- **2013-01-11** (Time: 0.25 hours / Amount: $15, Mileage: $1.12): Wrote check to Anna for 1613 Clark Ave management, mailed
+- **2013-01-22** (Time: 0.5 hours / Amount: $30, Mileage: $1.68): Wrote and mailed checks for 5800 and 5808 mortgages
+- **2013-01-29** (Time: 0.25 hours / Amount: $15, Mileage: $1.12): Wrote and mailed check for Capital One Bank payment
+- **2013-01-29** (Time: 0.25 hours / Amount: $15, Mileage: $2.80): Trip to city treasurer, wrote check for bills
+- **2013-01-29** (Time: 0.25 hours / Amount: $15): City Treasurer payment
+- **2013-01-29** (Time: 0.25 hours / Amount: $15): Wrote and mailed check for 1613 Clark Ave management
 
 **February 2013**
 
-- **2013-02-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Check to tenant at 1613 Clark Ave for water reimbursement
-- **2013-02-04** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote check for DirecTV final payment, returned equipment from 4314 to Loehmann's Plaza
-- **2013-02-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Travelers insurance payment
-- **2013-02-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Columbia Gas payment for Ohio property
-- **2013-02-11** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Met with Larry for payment for electrical work at 5819 West Hastings Arch
-- **2013-02-13** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #1
-- **2013-02-13** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #2
-- **2013-02-13** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #3
+- **2013-02-01** (Time: 0.25 hours / Amount: $15): Check to tenant at 1613 Clark Ave for water reimbursement
+- **2013-02-04** (Time: 1.25 hours / Amount: $75, Mileage: $10.19): Wrote check for DirecTV final payment, returned equipment from 4314 to Loehmann's Plaza
+- **2013-02-07** (Time: 0.25 hours / Amount: $15): Travelers insurance payment
+- **2013-02-08** (Time: 0.25 hours / Amount: $15): Columbia Gas payment for Ohio property
+- **2013-02-11** (Time: 1.0 hours / Amount: $60, Mileage: $6.72): Met with Larry for payment for electrical work at 5819 West Hastings Arch
+- **2013-02-13** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #1
+- **2013-02-13** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #2
+- **2013-02-13** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #3
 
 **April 2013**
 
-- **2013-04-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Paris Washing for Ohio insurance
-- **2013-04-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote and mailed check for Dominion Power payment
-- **2013-04-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Travelers insurance
+- **2013-04-02** (Time: 0.25 hours / Amount: $15): Pay Paris Washing for Ohio insurance
+- **2013-04-03** (Time: 0.25 hours / Amount: $15, Mileage: $1.12): Wrote and mailed check for Dominion Power payment
+- **2013-04-30** (Time: 0.25 hours / Amount: $15): Pay Travelers insurance
 
 **May 2013**
 
-- **2013-05-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Missed policy - Pay Travelers insurance
-- **2013-05-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Travelers insurance
-- **2013-05-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Dealt with tenant lawsuit (lied about residence), went through demands, walk through property
-- **2013-05-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Make payment for outstanding debt to Bugs No More
-- **2013-05-19** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": **Son's birthday - double hours charged** - Worked on Timothy West property at 6654 Ethan Allen with him for move-in
+- **2013-05-01** (Time: 0.25 hours / Amount: $15): Missed policy - Pay Travelers insurance
+- **2013-05-02** (Time: 0.25 hours / Amount: $15): Pay Travelers insurance
+- **2013-05-05** (Time: 2.5 hours / Amount: $150, Mileage: $8.40): Dealt with tenant lawsuit (lied about residence), went through demands, walk through property
+- **2013-05-05** (Time: 0.25 hours / Amount: $15): Make payment for outstanding debt to Bugs No More
+- **2013-05-19** (Time: 16.0 hours / Amount: $960, Mileage: $8.40): **Son's birthday - double hours charged** - Worked on Timothy West property at 6654 Ethan Allen with him for move-in
 
 **July 2013**
 
-- **2013-07-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Note and paperwork, checking balances and bills due
-- **2013-07-24** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Got details for catching up mortgage, got cashier's check, mailed to lender
-- **2013-07-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim, wrote check for bills he paid in Ohio
+- **2013-07-01** (Time: 1.0 hours / Amount: $60): Note and paperwork, checking balances and bills due
+- **2013-07-24** (Time: 1.5 hours / Amount: $90, Mileage: $3.36): Got details for catching up mortgage, got cashier's check, mailed to lender
+- **2013-07-30** (Time: 1.0 hours / Amount: $60): Met with Tim, wrote check for bills he paid in Ohio
 
 **September 2013**
 
-- **2013-09-04** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Ohio Casualty
-- **2013-09-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Wrote and mailed check for HRSD
-- **2013-09-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Wrote and mailed check for insurance warehouse with Ohio Casualty
-- **2013-09-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Tenant left, one filed bankruptcy, had housing violations with HUD. Pay Travelers insurance
+- **2013-09-04** (Time: 0.25 hours / Amount: $15): Pay Ohio Casualty
+- **2013-09-22** (Time: 0.25 hours / Amount: $15): Wrote and mailed check for HRSD
+- **2013-09-22** (Time: 0.25 hours / Amount: $15): Wrote and mailed check for insurance warehouse with Ohio Casualty
+- **2013-09-26** (Time: 0.25 hours / Amount: $15): Tenant left, one filed bankruptcy, had housing violations with HUD. Pay Travelers insurance
 
 **October 2013**
 
-- **2013-10-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #1
-- **2013-10-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #2
-- **2013-10-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Pay Northern Neck insurance #3
+- **2013-10-16** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #1
+- **2013-10-16** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #2
+- **2013-10-16** (Time: 0.25 hours / Amount: $15): Pay Northern Neck insurance #3
 
 **November 2013**
 
-- **2013-11-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim, wrote check for Ohio management
-- **2013-11-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim, check for Ohio management
+- **2013-11-05** (Time: 0.5 hours / Amount: $30): Met with Tim, wrote check for Ohio management
+- **2013-11-26** (Time: 0.5 hours / Amount: $30): Met with Tim, check for Ohio management
 
 **Year 2 Summary:** Continued property management, Ohio property oversight through Tim, mortgage payments, multiple property repairs, tenant issues including lawsuit, insurance management.
 
@@ -201,49 +201,49 @@ The administrative work encompassed:
 
 **January 2014**
 
-- **2014-01-12** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim, more Ohio management checks
-- **2014-01-12** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Locate 30-day notice for Ohio property tenant, worked through revisions per Tim's requests, provided document for mailing
+- **2014-01-12** (Time: 1.0 hours / Amount: $60): Met with Tim, more Ohio management checks
+- **2014-01-12** (Time: 2.5 hours / Amount: $150, Mileage: $8.96): Locate 30-day notice for Ohio property tenant, worked through revisions per Tim's requests, provided document for mailing
 
 **February 2014**
 
-- **2014-02-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Called for service at 6654 Ethan Allen for AC problems, paid bill
-- **2014-02-09** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim, check for Ohio management
-- **2014-02-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Harbor Freight for supplies needed for work
-- **2014-02-19** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Onsite to pay electrician for 5817 West Hastings Arch - CASH
-- **2014-02-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Lowes for materials
-- **2014-02-24** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Harbor Freight trip for tools needed for repairs
-- **2014-02-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Lowes for lock at 5800, delivery onsite
-- **2014-02-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to 5800 to see missing AC - filed police report, called Ambient Air Care for replacement, made payment
-- **2014-02-28** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip with beneficiaries to meet with Richard Whitemore (attorney)
-- **2014-02-28** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Check for Tim and Ohio while at lawyer meeting
+- **2014-02-03** (Time: 1.0 hours / Amount: $60): Called for service at 6654 Ethan Allen for AC problems, paid bill
+- **2014-02-09** (Time: 0.5 hours / Amount: $30): Met with Tim, check for Ohio management
+- **2014-02-14** (Time: 0.5 hours / Amount: $30, Mileage: $2.80): Trip to Harbor Freight for supplies needed for work
+- **2014-02-19** (Time: 1.0 hours / Amount: $60, Mileage: $9.52): Onsite to pay electrician for 5817 West Hastings Arch - CASH
+- **2014-02-22** (Time: 0.75 hours / Amount: $45, Mileage: $5.60): Trip to Lowes for materials
+- **2014-02-24** (Time: 1.0 hours / Amount: $60, Mileage: $6.72): Harbor Freight trip for tools needed for repairs
+- **2014-02-26** (Time: 2.0 hours / Amount: $120, Mileage: $12.32): Trip to Lowes for lock at 5800, delivery onsite
+- **2014-02-27** (Time: 1.5 hours / Amount: $90, Mileage: $14.00): Trip to 5800 to see missing AC - filed police report, called Ambient Air Care for replacement, made payment
+- **2014-02-28** (Time: 4.0 hours / Amount: $240, Mileage: $19.60): Trip with beneficiaries to meet with Richard Whitemore (attorney)
+- **2014-02-28** (Time: 0.25 hours / Amount: $15): Check for Tim and Ohio while at lawyer meeting
 
 **March 2014**
 
-- **2014-03-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Lowes, dropped off at 5800 for sink repairs
-- **2014-03-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Meet Perry at Lowes for discount, purchased sliding glass door for 5800
-- **2014-03-04** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to property, paid Tim and Tami for their work
-- **2014-03-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to 5800 to see work done with door, paid Perry for replacement
-- **2014-03-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Meet Timmy for payment of work, check repairs on fence at 617 and 5800
-- **2014-03-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Another property violation remediated - 5817 West Hastings Arch
-- **2014-03-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Contact tenant, went to property, picked up debris, took to dump - 5808 West Hastings Arch
-- **2014-03-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Another meeting with lawyer on how to proceed with estate matters
-- **2014-03-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Another check for Ohio while there with Tim
-- **2014-03-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Field call from 617 tenant re plumbing - called Chris Fant for repair, paid him
+- **2014-03-02** (Time: 1.0 hours / Amount: $60, Mileage: $11.20): Trip to Lowes, dropped off at 5800 for sink repairs
+- **2014-03-02** (Time: 1.5 hours / Amount: $90, Mileage: $11.20): Meet Perry at Lowes for discount, purchased sliding glass door for 5800
+- **2014-03-04** (Time: 1.0 hours / Amount: $60, Mileage: $10.08): Trip to property, paid Tim and Tami for their work
+- **2014-03-05** (Time: 1.0 hours / Amount: $60, Mileage: $7.84): Trip to 5800 to see work done with door, paid Perry for replacement
+- **2014-03-07** (Time: 1.25 hours / Amount: $75, Mileage: $10.08): Meet Timmy for payment of work, check repairs on fence at 617 and 5800
+- **2014-03-16** (Time: 2.0 hours / Amount: $120, Mileage: $11.20): Another property violation remediated - 5817 West Hastings Arch
+- **2014-03-22** (Time: 2.0 hours / Amount: $120, Mileage: $11.20): Contact tenant, went to property, picked up debris, took to dump - 5808 West Hastings Arch
+- **2014-03-27** (Time: 4.0 hours / Amount: $240, Mileage: $19.60): Another meeting with lawyer on how to proceed with estate matters
+- **2014-03-27** (Time: 0.25 hours / Amount: $15): Another check for Ohio while there with Tim
+- **2014-03-30** (Time: 0.5 hours / Amount: $30): Field call from 617 tenant re plumbing - called Chris Fant for repair, paid him
 
 **April 2014**
 
-- **2014-04-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim at house, provided check for floor repairs in Ohio
-- **2014-04-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to treasurer to pay water bills and old back taxes on 5819, 5817, 760 for 2011
-- **2014-04-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Work to find all old and open water bills, paid them all
-- **2014-04-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Home Depot for materials and delivery
-- **2014-04-10** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Check to Timmy West for work done
-- **2014-04-10** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Meet at 5808, write check to Timmy West for repairs and work
-- **2014-04-11** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Pick up and buy materials for 5808, deliver to property
-- **2014-04-13** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Drop by property to see progress, ran to Home Depot for more supplies
-- **2014-04-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Another call from Tim about AC at 6654, called for service, scheduled, paid bill
-- **2014-04-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Timmy by house, payment for paint of shutters and doors at 5808
-- **2014-04-18** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Trip to Home Depot for materials to have on hand
-- **2014-04-19** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Property violation at 760 Lake Edward Drive - wrote letter to tenant, delivered to door
+- **2014-04-02** (Time: 0.5 hours / Amount: $30): Met with Tim at house, provided check for floor repairs in Ohio
+- **2014-04-08** (Time: 0.5 hours / Amount: $30, Mileage: $5.04): Trip to treasurer to pay water bills and old back taxes on 5819, 5817, 760 for 2011
+- **2014-04-08** (Time: 0.5 hours / Amount: $30): Work to find all old and open water bills, paid them all
+- **2014-04-08** (Time: 1.0 hours / Amount: $60, Mileage: $11.20): Trip to Home Depot for materials and delivery
+- **2014-04-10** (Time: 0.25 hours / Amount: $15): Check to Timmy West for work done
+- **2014-04-10** (Time: 0.75 hours / Amount: $45, Mileage: $6.72): Meet at 5808, write check to Timmy West for repairs and work
+- **2014-04-11** (Time: 1.0 hours / Amount: $60, Mileage: $10.08): Pick up and buy materials for 5808, deliver to property
+- **2014-04-13** (Time: 1.25 hours / Amount: $75, Mileage: $12.32): Drop by property to see progress, ran to Home Depot for more supplies
+- **2014-04-14** (Time: 1.25 hours / Amount: $75): Another call from Tim about AC at 6654, called for service, scheduled, paid bill
+- **2014-04-14** (Time: 0.25 hours / Amount: $15): Timmy by house, payment for paint of shutters and doors at 5808
+- **2014-04-18** (Time: 0.75 hours / Amount: $45): Trip to Home Depot for materials to have on hand
+- **2014-04-19** (Time: 1.5 hours / Amount: $90, Mileage: $11.20): Property violation at 760 Lake Edward Drive - wrote letter to tenant, delivered to door
 
 **May-August 2014 - Intensive Property Work**
 
@@ -260,10 +260,10 @@ The administrative work encompassed:
 
 **September-December 2014 - Property Sales Preparation**
 
-- **2014-09-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Another meeting with lawyer
-- **2014-12-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Meeting with lawyer and Bill West - "recovered 1/4 of estate, forced Bill's hand to quit-deed everything"
-- **2014-11-14** (1,500 hours): **Major entry**: Hours for self and two others for cleanup and haul away at 4314. Works out to 5×3×20 plus $150 for dishwasher install (matching Sears rates)
-- **2014-12-19** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Picked up debris from backyard, took to dump (Tami had no truck)
+- **2014-09-30** (Time: 3.0 hours / Amount: $180, Mileage: $16.80): Another meeting with lawyer
+- **2014-12-01** (Time: 4.0 hours / Amount: $240, Mileage: $19.60): Meeting with lawyer and Bill West - "recovered 1/4 of estate, forced Bill's hand to quit-deed everything"
+- **2014-11-14** (Time: 25.0 hours / Amount: $1,500): **Major entry**: Hours for self and two others for cleanup and haul away at 4314. Works out to 5×3×20 plus $150 for dishwasher install (matching Sears rates)
+- **2014-12-19** (Time: 2.5 hours / Amount: $150, Mileage: $8.40): Picked up debris from backyard, took to dump (Tami had no truck)
 
 **Year 3 Summary:** Extremely intensive property management year with major repairs, bathroom remodel, property violation remediation, attorney meetings regarding estate disputes, preparation of 4314 for sale/rent, warehouse cleanup, continued Ohio oversight.
 
@@ -273,31 +273,31 @@ The administrative work encompassed:
 
 **January 2015 - Major Estate Developments**
 
-- **2015-01-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Tami attempted unauthorized rental of 760 - Michael Bennett showed up with receipts, resolved and reimbursed
-- **2015-01-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Multiple trips: Tami, bank, meet Michael to reimburse
-- **2015-01-06** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to treasurer to pay outstanding water bills (760, 5052, 109, 5808)
-- **2015-01-06** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Work with Timmy about status, gave check for materials
-- **2015-01-11** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Checks to Ohio management
-- **2015-01-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Check to Timmy for plumbing warehouse repairs
-- **2015-01-17** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Ace to get copies of all keys to disperse to Tim (he's administrator now)
-- **2015-01-17** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Write all paperwork for rental properties, print all, deliver to each property, speak with tenants
-- **2015-01-18** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Work at warehouse, deliver paperwork to 4314
-- **2015-01-19** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": After work, went to 5819 and 4314 to get paperwork
-- **2015-01-21** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Another meeting with lawyer, Tim, and Tami
-- **2015-01-21** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Check for disclaimer of Bill West
-- **2015-01-21** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": **Major work session**: Meeting at lawyers (3 hours with travel), after hours 8pm-12am working on disclaimer forms, property prices, organizing emails, setting up property organization
-- **2015-01-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": **Dealt with Tami's second unauthorized rental attempt** - Tyisha stated she gave money to Tami as deposit on 760. All-day dealing with her mom, friend Felicia, Tami. Spoke to Richard on how to proceed, Tim to advise situation
-- **2015-01-23** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Wrote Cease and Desist letter for Tami, mailed, verified by Richard Whitemore
-- **2015-01-24** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Meet prospective tenant, went to 5817, collect paperwork, open ticket with city for drain
-- **2015-01-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Work on estate paperwork, meet Ben at warehouse for parking lot opinion, pay Ohio power bill, continue organization of accounts, scan documents
-- **2015-01-31** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": **Massive work day** - Trip to Tami's for paperwork, trip to dump for trash removal (city sent letter with fine), multiple trips Tim/760 for key situation, Lowes for materials, talked to Shannon about warehouse rental, locksmith for 760 ($90), deposited Ohio check, wrote check to Tim for Anna and sewer, got locks changed, gave keys to Tim, scanned paperwork, organized folders
+- **2015-01-02** (Time: 4.0 hours / Amount: $240, Mileage: $8.40): Tami attempted unauthorized rental of 760 - Michael Bennett showed up with receipts, resolved and reimbursed
+- **2015-01-02** (Time: 6.0 hours / Amount: $360, Mileage: $15.12): Multiple trips: Tami, bank, meet Michael to reimburse
+- **2015-01-06** (Time: 0.75 hours / Amount: $45, Mileage: $2.80): Trip to treasurer to pay outstanding water bills (760, 5052, 109, 5808)
+- **2015-01-06** (Time: 0.5 hours / Amount: $30): Work with Timmy about status, gave check for materials
+- **2015-01-11** (Time: 0.25 hours / Amount: $15): Checks to Ohio management
+- **2015-01-15** (Time: 0.25 hours / Amount: $15): Check to Timmy for plumbing warehouse repairs
+- **2015-01-17** (Time: 1.0 hours / Amount: $60, Mileage: $5.04): Trip to Ace to get copies of all keys to disperse to Tim (he's administrator now)
+- **2015-01-17** (Time: 6.5 hours / Amount: $390, Mileage: $19.04): Write all paperwork for rental properties, print all, deliver to each property, speak with tenants
+- **2015-01-18** (Time: 3.0 hours / Amount: $180, Mileage: $23.41): Work at warehouse, deliver paperwork to 4314
+- **2015-01-19** (Time: 1.5 hours / Amount: $90, Mileage: $46.48): After work, went to 5819 and 4314 to get paperwork
+- **2015-01-21** (Time: 3.75 hours / Amount: $225, Mileage: $19.60): Another meeting with lawyer, Tim, and Tami
+- **2015-01-21** (Time: 0.25 hours / Amount: $15): Check for disclaimer of Bill West
+- **2015-01-21** (Time: 7.25 hours / Amount: $435, Mileage: $34.72): **Major work session**: Meeting at lawyers (3 hours with travel), after hours 8pm-12am working on disclaimer forms, property prices, organizing emails, setting up property organization
+- **2015-01-22** (Time: 8.0 hours / Amount: $480, Mileage: $12.32): **Dealt with Tami's second unauthorized rental attempt** - Tyisha stated she gave money to Tami as deposit on 760. All-day dealing with her mom, friend Felicia, Tami. Spoke to Richard on how to proceed, Tim to advise situation
+- **2015-01-23** (Time: 2.5 hours / Amount: $150, Mileage: $6.72): Wrote Cease and Desist letter for Tami, mailed, verified by Richard Whitemore
+- **2015-01-24** (Time: 3.0 hours / Amount: $180, Mileage: $12.32): Meet prospective tenant, went to 5817, collect paperwork, open ticket with city for drain
+- **2015-01-25** (Time: 6.0 hours / Amount: $360, Mileage: $12.32): Work on estate paperwork, meet Ben at warehouse for parking lot opinion, pay Ohio power bill, continue organization of accounts, scan documents
+- **2015-01-31** (Time: 12.0 hours / Amount: $720, Mileage: $16.80): **Massive work day** - Trip to Tami's for paperwork, trip to dump for trash removal (city sent letter with fine), multiple trips Tim/760 for key situation, Lowes for materials, talked to Shannon about warehouse rental, locksmith for 760 ($90), deposited Ohio check, wrote check to Tim for Anna and sewer, got locks changed, gave keys to Tim, scanned paperwork, organized folders
 
 **February 2015**
 
-- **2015-02-02** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Put together spreadsheet with updated tenant contact info, monthly rent with late charges, totaled monthly income if everyone pays
-- **2015-02-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Drove to Wells Fargo Lynnhaven, got money to pay pawn - ring and tablet from Tami (conditional on her turning over papers)
-- **2015-02-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Made deposit for 4314, called Ambient Air for service at 4314, collected rent at 617, worked on rent documents, went to Office Max for supplies ($3 notebooks), scanned and created rental form templates, sent to Tim
-- **2015-02-09** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to Office Depot for printer ink and supplies
+- **2015-02-02** (Time: 1.0 hours / Amount: $60): Put together spreadsheet with updated tenant contact info, monthly rent with late charges, totaled monthly income if everyone pays
+- **2015-02-03** (Time: 1.5 hours / Amount: $90, Mileage: $22.40): Drove to Wells Fargo Lynnhaven, got money to pay pawn - ring and tablet from Tami (conditional on her turning over papers)
+- **2015-02-05** (Time: 5.0 hours / Amount: $300, Mileage: $5.60): Made deposit for 4314, called Ambient Air for service at 4314, collected rent at 617, worked on rent documents, went to Office Max for supplies ($3 notebooks), scanned and created rental form templates, sent to Tim
+- **2015-02-09** (Time: 1.25 hours / Amount: $75, Mileage: $6.16): Trip to Office Depot for printer ink and supplies
 
 **March-December 2015**
 
@@ -332,11 +332,11 @@ The administrative work encompassed:
 
 **January-November 2016**
 
-- **2016-01-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Remove debris from alley responding to property violation at 5800 West Hastings Arch
-- **2016-02-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Time spent with US District Attorney, phone calls with Brian Dolan, reading through papers, constructing responses regarding lawsuit
-- **2016-06-01** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Met with Tim at house, got list of expenses for 6654 (kicked out paying tenant for Tim to move in, chalking up bills while we have empty properties)
-- **2016-09-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to 5538 to inspect property - noted nail holes, shingles bumped up, color issues, fence posts not cut
-- **2016-11-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went to bank for cashier's checks, wrote letter, got notarized, mailed to cemetery to transfer plots to Mary
+- **2016-01-16** (Time: 2.0 hours / Amount: $120, Mileage: $12.32): Remove debris from alley responding to property violation at 5800 West Hastings Arch
+- **2016-02-01** (Time: 2.5 hours / Amount: $150): Time spent with US District Attorney, phone calls with Brian Dolan, reading through papers, constructing responses regarding lawsuit
+- **2016-06-01** (Time: 0.75 hours / Amount: $45): Met with Tim at house, got list of expenses for 6654 (kicked out paying tenant for Tim to move in, chalking up bills while we have empty properties)
+- **2016-09-16** (Time: 2.5 hours / Amount: $150, Mileage: $36.40): Trip to 5538 to inspect property - noted nail holes, shingles bumped up, color issues, fence posts not cut
+- **2016-11-03** (Time: 1.5 hours / Amount: $90, Mileage: $5.60): Went to bank for cashier's checks, wrote letter, got notarized, mailed to cemetery to transfer plots to Mary
 
 **Year 5 Summary:** Reduced administrative activity as properties stabilized. Major work involved lawsuit defense, property inspections, cemetery plot transfers, and continued coordination with Tim.
 
@@ -346,7 +346,7 @@ The administrative work encompassed:
 
 **November 2017**
 
-- **2017-11-19** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Trip to treasurer to make more catch-up on taxes (likely $6,945.72 payment based on document references)
+- **2017-11-19** (Time: 3.0 hours / Amount: $180, Mileage: $39.20): Trip to treasurer to make more catch-up on taxes (likely $6,945.72 payment based on document references)
 
 **Year 6 Summary:** Minimal entries recorded for 2017, primarily focused on continued property tax catch-up payments.
 
@@ -356,47 +356,47 @@ The administrative work encompassed:
 
 **September-October 2018 - Estate Accounting Preparation**
 
-- **2018-09-17** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Track down estate files (last at Danielle and Sarah Jobb's house where Tami left them), brought files home to organize
-- **2018-10-18** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Per Timothy West request, called Dominion Power to setup power at 5052 Southern Blvd (prevent frozen pipes, show property). Deposit required due to no account history, credit applied
-- **2018-10-23** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Multiple texts with Tim - power not on yet, workers need access. Called Dominion - expected credit not applied, order canceled. Got money, went to Kroger to pay, called back with receipt, called Tim - power online in 24 hours
-- **2018-10-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": More paperwork found at Tami's daughter's garage in South Norfolk. Drove to pick up to begin sorting
-- **2018-10-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": 2012 - Sorting, scanning, organizing, filing, etc.
-- **2018-10-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": 2013 - Sorting, scanning, organizing, filing, etc. Had to get materials
-- **2018-11-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": 2014 - Sorting, scanning, organizing, filing, etc.
-- **2018-11-04** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": **Wife's birthday screwed up by Tim** - 2015 - Sorting, scanning, organizing, filing
-- **2018-11-04** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Email exchanges with Brian Dolan and Tim
-- **2018-11-06** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": 2017 - Sorting, scanning, organizing, filing
-- **2018-11-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": 2018 - Sorting, scanning, organizing, filing
-- **2018-11-07** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": General - Sorting, scanning, organizing, filing
-- **2018-11-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": 2016 - Sorting, scanning, organizing, filing
-- **2018-11-10** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": General - Sorting, scanning, organizing, filing
-- **2018-11-11** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": General - Sorting, scanning, organizing, filing
-- **2018-11-12** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": **Court day** - Paperwork prep, scanning, copying to hard drive, drive to/from court, attend court. Took PTO. Spoke to Tim about 109 Pennsylvania water issue
-- **2018-11-13** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went to store for dividers, printer paper, pens
-- **2018-11-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went for more ink, dedicated writing pads, paper
-- **2018-11-17** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Continued work on paperwork
-- **2018-11-24** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Continued work on paperwork
-- **2018-11-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Gather all details requested by Tim for complete inventory, cash on hand, scanned and ensured he received
-- **2018-11-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": After work, went to storage for price estimate of items, inspect for full inventory for court
-- **2018-11-28** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Contact bond company (Vada Baker) regarding credit check for qualifying. Lunch break used
+- **2018-09-17** (Time: 1.25 hours / Amount: $75, Mileage: $11.20): Track down estate files (last at Danielle and Sarah Jobb's house where Tami left them), brought files home to organize
+- **2018-10-18** (Time: 1.0 hours / Amount: $60): Per Timothy West request, called Dominion Power to setup power at 5052 Southern Blvd (prevent frozen pipes, show property). Deposit required due to no account history, credit applied
+- **2018-10-23** (Time: 1.0 hours / Amount: $60, Mileage: $6.72): Multiple texts with Tim - power not on yet, workers need access. Called Dominion - expected credit not applied, order canceled. Got money, went to Kroger to pay, called back with receipt, called Tim - power online in 24 hours
+- **2018-10-25** (Time: 2.0 hours / Amount: $120, Mileage: $33.60): More paperwork found at Tami's daughter's garage in South Norfolk. Drove to pick up to begin sorting
+- **2018-10-26** (Time: 8.0 hours / Amount: $480): 2012 - Sorting, scanning, organizing, filing, etc.
+- **2018-10-27** (Time: 6.0 hours / Amount: $360, Mileage: $4.48): 2013 - Sorting, scanning, organizing, filing, etc. Had to get materials
+- **2018-11-03** (Time: 6.0 hours / Amount: $360): 2014 - Sorting, scanning, organizing, filing, etc.
+- **2018-11-04** (Time: 6.0 hours / Amount: $360): **Wife's birthday screwed up by Tim** - 2015 - Sorting, scanning, organizing, filing
+- **2018-11-04** (Time: 1.0 hours / Amount: $60): Email exchanges with Brian Dolan and Tim
+- **2018-11-06** (Time: 4.0 hours / Amount: $240): 2017 - Sorting, scanning, organizing, filing
+- **2018-11-07** (Time: 2.0 hours / Amount: $120): 2018 - Sorting, scanning, organizing, filing
+- **2018-11-07** (Time: 6.0 hours / Amount: $360): General - Sorting, scanning, organizing, filing
+- **2018-11-08** (Time: 6.0 hours / Amount: $360): 2016 - Sorting, scanning, organizing, filing
+- **2018-11-10** (Time: 6.0 hours / Amount: $360): General - Sorting, scanning, organizing, filing
+- **2018-11-11** (Time: 5.0 hours / Amount: $300): General - Sorting, scanning, organizing, filing
+- **2018-11-12** (Time: 12.0 hours / Amount: $720, Mileage: $45.92): **Court day** - Paperwork prep, scanning, copying to hard drive, drive to/from court, attend court. Took PTO. Spoke to Tim about 109 Pennsylvania water issue
+- **2018-11-13** (Time: 1.0 hours / Amount: $60, Mileage: $12.32): Went to store for dividers, printer paper, pens
+- **2018-11-15** (Time: 1.0 hours / Amount: $60, Mileage: $12.32): Went for more ink, dedicated writing pads, paper
+- **2018-11-17** (Time: 7.5 hours / Amount: $450): Continued work on paperwork
+- **2018-11-24** (Time: 6.0 hours / Amount: $360): Continued work on paperwork
+- **2018-11-25** (Time: 1.5 hours / Amount: $90): Gather all details requested by Tim for complete inventory, cash on hand, scanned and ensured he received
+- **2018-11-25** (Time: 2.0 hours / Amount: $120, Mileage: $14.00): After work, went to storage for price estimate of items, inspect for full inventory for court
+- **2018-11-28** (Time: 1.0 hours / Amount: $60): Contact bond company (Vada Baker) regarding credit check for qualifying. Lunch break used
 
 **November 2018 - Probate Restart & Joint Administration**
 
-- **2018-11-29** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": **Probate office with Tim** - Obtained bond for $550,000 at cost of $1,145 (Tim wrote check). Tim and Charles went to Navy Federal to setup new joint estate account. Created new Tax ID via irs.gov. Setup account. Discussed next steps, warehouse photos, 5052 vacancy ($1,600 rent agreed), Ohio issues
+- **2018-11-29** (Time: 8.0 hours / Amount: $480): **Probate office with Tim** - Obtained bond for $550,000 at cost of $1,145 (Tim wrote check). Tim and Charles went to Navy Federal to setup new joint estate account. Created new Tax ID via irs.gov. Setup account. Discussed next steps, warehouse photos, 5052 vacancy ($1,600 rent agreed), Ohio issues
 - **2018-11-29** (Multiple mileage entries totaling $52.47): Home→Municipal Center ($23.46), Municipal Center→Navy Federal Newton Road ($5.54), Newton Road→Home ($23.46)
-- **2018-11-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Called Sam Seagar, spoke to Debbie, updated contact, advised of new bank account, hold Wells Fargo deposits. Starting January Tim's portion also to same account. Email sent with new admin paperwork, Tax ID. She'll setup account, provide AppFolio owner portal login. Updated Tim, all parties. Created task to get Wells Fargo documents Aug 8 2018 through closure by Dec 5 2018
-- **2018-11-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Setup Sam Seagar owner portal, documented login details in master sheet. Verified auto-enrollment for payment. Paid bill $31.15 for 5052 Southern Blvd. Started documenting existing accounts for turnover. Called Chartway for estate accounts (call back Wednesday, 3-5 day turnaround). Canceled autopayments for AEP Power
-- **2018-11-30** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Spoke to Tami on phone, advised she'll get mail re being heir. Explained probate steps, what's included (4314, warehouse, storage), outlined milestone deadlines
+- **2018-11-30** (Time: 1.0 hours / Amount: $60): Called Sam Seagar, spoke to Debbie, updated contact, advised of new bank account, hold Wells Fargo deposits. Starting January Tim's portion also to same account. Email sent with new admin paperwork, Tax ID. She'll setup account, provide AppFolio owner portal login. Updated Tim, all parties. Created task to get Wells Fargo documents Aug 8 2018 through closure by Dec 5 2018
+- **2018-11-30** (Time: 1.0 hours / Amount: $60): Setup Sam Seagar owner portal, documented login details in master sheet. Verified auto-enrollment for payment. Paid bill $31.15 for 5052 Southern Blvd. Started documenting existing accounts for turnover. Called Chartway for estate accounts (call back Wednesday, 3-5 day turnaround). Canceled autopayments for AEP Power
+- **2018-11-30** (Time: 1.0 hours / Amount: $60): Spoke to Tami on phone, advised she'll get mail re being heir. Explained probate steps, what's included (4314, warehouse, storage), outlined milestone deadlines
 
 **December 2018 - Account Transitions**
 
-- **2018-12-12** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Contacted Debbie at Sam Seagar with details for direct deposit to new account. Updated Tim. Accounted for forthcoming bills to ensure Wells Fargo balance sufficient
-- **2018-12-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Activated Navy FCU card (EIN 83-6533756, routing 256074974, account 70843461590001, phone 888-842-6328). Tried numerous times to setup online banking - couldn't. Spoke to multiple departments. Need Form 602 which not yet received. Got copy, filled out with right details, fax number 703-206-3776. Sent to Tim. Will take 2 days to process for online banking and phone system access, then can setup autopayments
-- **2018-12-17** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went to USPS during lunch to mail new checkbooks from Navy FCU to Timothy (out of town, will need for payments, Charles has no need for checks due to autodraft)
-- **2018-12-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Went onsite to Navy FCU to get mobile banking access. Found Tim should already have web access through his existing account. Charles won't get access until next year due to bug with web system and because previously had Navy FCU account which won't reopen
-- **2018-12-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Called phone system for balance - couldn't get. System updates ongoing. Agent provided balance: $1,767.32. Worked on paperwork, updating contacts, checking Wells Fargo. Got State Farm details to call tomorrow. Changed billing: Cancelled auto payment to HRSD, added Navy FCU card. Same for Dominion Power, AEP. Tried Public Utilities - wouldn't let change, need to call
-- **2018-12-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Mail came with critical details for auto payment. Called AAA Storage - must go to office for signature for payment changes. Don't normally go Thursdays but must today to prevent Wells Fargo withdrawal (account discontinuing). During day called State Farm, changed billing details to new account. Estate paying for drive into city
-- **2018-12-27** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Went through suspended accounts, setup new billing: HRSD, AEP, Dominion, etc. All handled except COVB Public Utilities. Updated spreadsheet with contact and login info for next person's use
+- **2018-12-12** (Time: 1.0 hours / Amount: $60): Contacted Debbie at Sam Seagar with details for direct deposit to new account. Updated Tim. Accounted for forthcoming bills to ensure Wells Fargo balance sufficient
+- **2018-12-15** (Time: 3.25 hours / Amount: $195): Activated Navy FCU card (EIN 83-6533756, routing 256074974, account 70843461590001, phone 888-842-6328). Tried numerous times to setup online banking - couldn't. Spoke to multiple departments. Need Form 602 which not yet received. Got copy, filled out with right details, fax number 703-206-3776. Sent to Tim. Will take 2 days to process for online banking and phone system access, then can setup autopayments
+- **2018-12-17** (Time: 1.0 hours / Amount: $60, Mileage: $3.36): Went to USPS during lunch to mail new checkbooks from Navy FCU to Timothy (out of town, will need for payments, Charles has no need for checks due to autodraft)
+- **2018-12-26** (Time: 1.0 hours / Amount: $60, Mileage: $3.64): Went onsite to Navy FCU to get mobile banking access. Found Tim should already have web access through his existing account. Charles won't get access until next year due to bug with web system and because previously had Navy FCU account which won't reopen
+- **2018-12-26** (Time: 2.0 hours / Amount: $120): Called phone system for balance - couldn't get. System updates ongoing. Agent provided balance: $1,767.32. Worked on paperwork, updating contacts, checking Wells Fargo. Got State Farm details to call tomorrow. Changed billing: Cancelled auto payment to HRSD, added Navy FCU card. Same for Dominion Power, AEP. Tried Public Utilities - wouldn't let change, need to call
+- **2018-12-27** (Time: 2.0 hours / Amount: $120, Mileage: $21.28): Mail came with critical details for auto payment. Called AAA Storage - must go to office for signature for payment changes. Don't normally go Thursdays but must today to prevent Wells Fargo withdrawal (account discontinuing). During day called State Farm, changed billing details to new account. Estate paying for drive into city
+- **2018-12-27** (Time: 2.0 hours / Amount: $120): Went through suspended accounts, setup new billing: HRSD, AEP, Dominion, etc. All handled except COVB Public Utilities. Updated spreadsheet with contact and login info for next person's use
 
 **Year 7 Summary:** Massive year - prepared for court, organized 7 years of documents (thousands of hours scanning/filing), Tim and Charles became joint administrators, obtained $550,000 bond, setup new Navy Federal account, transitioned all billing, ended Wells Fargo account, completed major accounting for court presentation.
 
@@ -406,38 +406,38 @@ The administrative work encompassed:
 
 **January 2019 - Account Management & Systems Setup**
 
-- **2019-01-03** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Field multiple emails from Tim's lawyer regarding hard drive documents - file counts not matching between his copy and original
-- **2019-01-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Contact Tim about City of Virginia Beach Public Utilities - he said too much hassle. Been trying since last week but system issues. Today able to complete - speed pay system was being updated. Adjusted recurring payments for 109 Pennsylvania, 5052 Southern, 4314 Mountain Leaf. Updated banking sheet, saved receipts to Google Drive, linked to banking line. Updated Tim
-- **2019-01-05** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Work on estate paperwork to complete. Organize all files into years - digital, scanned, Google Drive - all in one place, simpler for next person
-- **2019-01-06** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Made sure all receipts and details up to date, can be shared. Updated expenses, created tasks for next week - contact assistant to commissioner of accounts with questions, call storm water management. Sent update to Tim about 1613 Clark Ave gas usage too high (41% increase), need to keep $1,500 in Navy FCU for interest, will reimburse self for gas $41.42 with check #226
-- **2019-01-09** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Work from home but urgent to get lease signed - Tim requested ASAP. Drove to Virginia Beach Edwin Drive, visited Sam Seagar to sign new lease for 109 Pennsylvania Ave (keeping rent same price, not 3% increase due to hardships). Signed all 3 copies. Contacted Wells Fargo about Quicken $14.95 monthly fee, found date for normal banking fees to close account before. Drove home. Updated Tim to expect mail for his signature
-- **2019-01-10** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Tim given access to details (was in spreadsheet today) but needed meter details for warehouse water bills from website. Sent details, advised two bills (109 storm water, 5052 storm water and water). Provided statements via email. Tried to setup billing for 5052 - couldn't (emailed Tim same day). Set reminder for Monday with due date to call about speed pay issue
-- **2019-01-10** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Received email from Brian Dolan about files, believes things missing. Reviewed disk sizes - something amiss. Sent email this task waits until next week for more bandwidth
-- **2019-01-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Email to Brian - must wait, work has taken priority. Brought disk to office, connected to computer but no time to setup sync
-- **2019-01-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Update Tim that no time to update automatic billing for public utilities account
-- **2019-01-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Called Public Utilities about problems - still seeing old banking details. Decided to remove all payment details for all accounts, setup one by one again (alignment issue). Performed task at office, corrected all auto payment issues for 5052 and 109 - recurring billing plan ID 19684 for 109, 35168 for 5052. Verified email right on file, paper billing email correct so things in one place, verified all contacts
-- **2019-01-20** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Tim messaged about 109 Pennsylvania storm water bill, asked to change contacts and ensure paid. Explained contacts updated Jan 2, billing setup Jan 6. He accused lying about payment setup. Sent emails from Western Union when changed, screenshots of bill paid, screenshots of contact details. Explained should go through what we have access to - being accused of lying is getting old
-- **2019-01-22** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Didn't believe 4314 would have incoming bills (no services) - realized still get storm water fee $16.03. Put account on automatic payment
-- **2019-01-23** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Text messages with Tim about 4314 Public Utilities bill notification. He questioned why bill exists. Told him fee for every property regardless of water service. He requested call city for clarification. Made call, spoke to Brenda - confirmed yes, owner + storm drain access = monthly storm water fee. Replied to Tim with information
+- **2019-01-03** (Time: 0.5 hours / Amount: $30): Field multiple emails from Tim's lawyer regarding hard drive documents - file counts not matching between his copy and original
+- **2019-01-05** (Time: 1.0 hours / Amount: $60): Contact Tim about City of Virginia Beach Public Utilities - he said too much hassle. Been trying since last week but system issues. Today able to complete - speed pay system was being updated. Adjusted recurring payments for 109 Pennsylvania, 5052 Southern, 4314 Mountain Leaf. Updated banking sheet, saved receipts to Google Drive, linked to banking line. Updated Tim
+- **2019-01-05** (Time: 5.75 hours / Amount: $345): Work on estate paperwork to complete. Organize all files into years - digital, scanned, Google Drive - all in one place, simpler for next person
+- **2019-01-06** (Time: 1.5 hours / Amount: $90): Made sure all receipts and details up to date, can be shared. Updated expenses, created tasks for next week - contact assistant to commissioner of accounts with questions, call storm water management. Sent update to Tim about 1613 Clark Ave gas usage too high (41% increase), need to keep $1,500 in Navy FCU for interest, will reimburse self for gas $41.42 with check #226
+- **2019-01-09** (Time: 2.25 hours / Amount: $135, Mileage: $57.12): Work from home but urgent to get lease signed - Tim requested ASAP. Drove to Virginia Beach Edwin Drive, visited Sam Seagar to sign new lease for 109 Pennsylvania Ave (keeping rent same price, not 3% increase due to hardships). Signed all 3 copies. Contacted Wells Fargo about Quicken $14.95 monthly fee, found date for normal banking fees to close account before. Drove home. Updated Tim to expect mail for his signature
+- **2019-01-10** (Time: 0.75 hours / Amount: $45): Tim given access to details (was in spreadsheet today) but needed meter details for warehouse water bills from website. Sent details, advised two bills (109 storm water, 5052 storm water and water). Provided statements via email. Tried to setup billing for 5052 - couldn't (emailed Tim same day). Set reminder for Monday with due date to call about speed pay issue
+- **2019-01-10** (Time: 0.25 hours / Amount: $15): Received email from Brian Dolan about files, believes things missing. Reviewed disk sizes - something amiss. Sent email this task waits until next week for more bandwidth
+- **2019-01-14** (Time: 0.25 hours / Amount: $15): Email to Brian - must wait, work has taken priority. Brought disk to office, connected to computer but no time to setup sync
+- **2019-01-14** (Time: 0.25 hours / Amount: $15): Update Tim that no time to update automatic billing for public utilities account
+- **2019-01-15** (Time: 0.75 hours / Amount: $45): Called Public Utilities about problems - still seeing old banking details. Decided to remove all payment details for all accounts, setup one by one again (alignment issue). Performed task at office, corrected all auto payment issues for 5052 and 109 - recurring billing plan ID 19684 for 109, 35168 for 5052. Verified email right on file, paper billing email correct so things in one place, verified all contacts
+- **2019-01-20** (Time: 1.0 hours / Amount: $60): Tim messaged about 109 Pennsylvania storm water bill, asked to change contacts and ensure paid. Explained contacts updated Jan 2, billing setup Jan 6. He accused lying about payment setup. Sent emails from Western Union when changed, screenshots of bill paid, screenshots of contact details. Explained should go through what we have access to - being accused of lying is getting old
+- **2019-01-22** (Time: 0.25 hours / Amount: $15): Didn't believe 4314 would have incoming bills (no services) - realized still get storm water fee $16.03. Put account on automatic payment
+- **2019-01-23** (Time: 0.5 hours / Amount: $30): Text messages with Tim about 4314 Public Utilities bill notification. He questioned why bill exists. Told him fee for every property regardless of water service. He requested call city for clarification. Made call, spoke to Brenda - confirmed yes, owner + storm drain access = monthly storm water fee. Replied to Tim with information
 
 **January-March 2019 - Account Issues & Coordination**
 
-- **2019-01-28** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Reviewing old estate account - Columbia Gas bill paid $83.27, leaving ~$3 in account. Website not working, tried reset - nope. Called support. Issue: web account associated to old account, never updated to new account under Charles's name (needs to be under estate). Killed old billing, added new account. Documented username/password, updated due date tab of spreadsheet, let Tim know
-- **2019-02-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Advised Tim via text about State Farm payment issue - not late, need to contact them 2/15/2019
-- **2019-02-15** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Spoke to Don at State Farm - had billing as monthly not recurring. Made request to change to recurring. Sent email giving full permissions for Tim West, State Farm can contact him. Contact Tim that issue resolved
-- **2019-02-17** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Email to Timothy West from Gmail answering questions and issues. Took 1 hour to gather all details for response. Provided all information, identified tasks to be completed soon
-- **2019-03-08** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value), Mileage: `$($m.Groups[2].Value))": Texts with Tim. To post office, mail items to Tami. To probate office to file notifications that mail sent to Tami. Spoke with clerk regarding issues with Bill - satisfied by signing don't know how, attempted to find current address. Paid $16.00 for filing
-- **2019-03-13** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Gather and scan all paperwork for above task. Checked delivery status to Tami - notice left for pickup. Sent update to Tim
-- **2019-03-16** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Field call from Timothy re email sent about State Farm messing up payment again. He asked if called - hadn't. While he said they were open Saturday and had time to send messages, he didn't have time to call State Farm. He has access, been given access, has ability and details to call but won't. Said won't do it until Monday
-- **2019-03-18** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Called State Farm, spoke to Al Taxter about ongoing payment issues. Found again set to single payment not recurring. He said fixed now, shouldn't be problem future. Will monitor next month
-- **2019-03-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Tim contacted because State Farm bill hasn't been paid, concerned. While on account, asked me to call. Called, spoke to Don - payment scheduled 29th. Verified Tim is contact and can call. Updated Tim via SMS he can call, should call sometimes rather than asking me all the time. His mindset: Charles setup accounts so Charles should call. Explained need him to call sometimes
-- **2019-03-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Fielded urgent SMS from Tim about warehouse permit for new tenant. Contacted Bryan with Sam Seagar for details. Need conditional use permit, paid and submitted by Apr 1. Got application from Bryan. Called City, spoke to City Planner Johnathan Sanders (385-1829). Discovered yes need permit, zoned I-1, conditional use zone for automotive repair. He searched back to 1980 - we've never had one on file. Should have potentially but didn't. Gathered more info about process. Reached back to Bryan - believed we would need to pay for permit (applies to all tenants), discussed with Tim for agreement
-- **2019-03-25** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Researched process and requirements. Attempted to find if rezoned during eminent domain - weren't. No legalize in documentation. Reviewed all zones in area - appropriate we are I-1. Reviewed other postings on Pilot Online for process understanding, reviewed application, gathered information for filling in preparation for tomorrow's calls. Spoke to Tim about paying - he agreed since applies to all tenants. Advised if change tenant types not under current conditional use permit then must amend at $660 cost. Should be expense to future tenants, written into leases - he agreed
-- **2019-03-26** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": Called Bryan to update who's paying - no answer, left voicemail. Called Johnathan Sanders again - found we may not have to do permit. Determined after conversation with boss aware of matter, said would find out what could be done to not force us through process. Johnathan will get back today or call first thing morning. Sent email to Bryan and Tim with current state, next steps
+- **2019-01-28** (Time: 1.25 hours / Amount: $75): Reviewing old estate account - Columbia Gas bill paid $83.27, leaving ~$3 in account. Website not working, tried reset - nope. Called support. Issue: web account associated to old account, never updated to new account under Charles's name (needs to be under estate). Killed old billing, added new account. Documented username/password, updated due date tab of spreadsheet, let Tim know
+- **2019-02-14** (Time: 0.5 hours / Amount: $30): Advised Tim via text about State Farm payment issue - not late, need to contact them 2/15/2019
+- **2019-02-15** (Time: 1.0 hours / Amount: $60): Spoke to Don at State Farm - had billing as monthly not recurring. Made request to change to recurring. Sent email giving full permissions for Tim West, State Farm can contact him. Contact Tim that issue resolved
+- **2019-02-17** (Time: 1.0 hours / Amount: $60): Email to Timothy West from Gmail answering questions and issues. Took 1 hour to gather all details for response. Provided all information, identified tasks to be completed soon
+- **2019-03-08** (Time: 6.0 hours / Amount: $360, Mileage: $44.80): Texts with Tim. To post office, mail items to Tami. To probate office to file notifications that mail sent to Tami. Spoke with clerk regarding issues with Bill - satisfied by signing don't know how, attempted to find current address. Paid $16.00 for filing
+- **2019-03-13** (Time: 1.0 hours / Amount: $60): Gather and scan all paperwork for above task. Checked delivery status to Tami - notice left for pickup. Sent update to Tim
+- **2019-03-16** (Time: 0.25 hours / Amount: $15): Field call from Timothy re email sent about State Farm messing up payment again. He asked if called - hadn't. While he said they were open Saturday and had time to send messages, he didn't have time to call State Farm. He has access, been given access, has ability and details to call but won't. Said won't do it until Monday
+- **2019-03-18** (Time: 0.5 hours / Amount: $30): Called State Farm, spoke to Al Taxter about ongoing payment issues. Found again set to single payment not recurring. He said fixed now, shouldn't be problem future. Will monitor next month
+- **2019-03-25** (Time: 0.25 hours / Amount: $15): Tim contacted because State Farm bill hasn't been paid, concerned. While on account, asked me to call. Called, spoke to Don - payment scheduled 29th. Verified Tim is contact and can call. Updated Tim via SMS he can call, should call sometimes rather than asking me all the time. His mindset: Charles setup accounts so Charles should call. Explained need him to call sometimes
+- **2019-03-25** (Time: 2.0 hours / Amount: $120): Fielded urgent SMS from Tim about warehouse permit for new tenant. Contacted Bryan with Sam Seagar for details. Need conditional use permit, paid and submitted by Apr 1. Got application from Bryan. Called City, spoke to City Planner Johnathan Sanders (385-1829). Discovered yes need permit, zoned I-1, conditional use zone for automotive repair. He searched back to 1980 - we've never had one on file. Should have potentially but didn't. Gathered more info about process. Reached back to Bryan - believed we would need to pay for permit (applies to all tenants), discussed with Tim for agreement
+- **2019-03-25** (Time: 1.5 hours / Amount: $90): Researched process and requirements. Attempted to find if rezoned during eminent domain - weren't. No legalize in documentation. Reviewed all zones in area - appropriate we are I-1. Reviewed other postings on Pilot Online for process understanding, reviewed application, gathered information for filling in preparation for tomorrow's calls. Spoke to Tim about paying - he agreed since applies to all tenants. Advised if change tenant types not under current conditional use permit then must amend at $660 cost. Should be expense to future tenants, written into leases - he agreed
+- **2019-03-26** (Time: 1.0 hours / Amount: $60): Called Bryan to update who's paying - no answer, left voicemail. Called Johnathan Sanders again - found we may not have to do permit. Determined after conversation with boss aware of matter, said would find out what could be done to not force us through process. Johnathan will get back today or call first thing morning. Sent email to Bryan and Tim with current state, next steps
 
 **August 2019 - Final Recorded Entry**
 
-- **2019-08-14** param($m) $hours = [int]$m.Groups[1].Value / 60; "(Time: $hours hours / Amount: `$($m.Groups[1].Value))": **FINAL RECORDED ENTRY** - Called and shut off power and gas to 1613 Clark Ave Ohio. Per Tim, requirement for insurance since no tenant. Had to go round and round to get power physically shut off (wanted to stop only billing). Told power off and fully disconnected by 8/15/2019, gas completely off by 8/19/2019. Sent Tim message with details
+- **2019-08-14** (Time: 1.0 hours / Amount: $60): **FINAL RECORDED ENTRY** - Called and shut off power and gas to 1613 Clark Ave Ohio. Per Tim, requirement for insurance since no tenant. Had to go round and round to get power physically shut off (wanted to stop only billing). Told power off and fully disconnected by 8/15/2019, gas completely off by 8/19/2019. Sent Tim message with details
 
 **Year 8 Summary:** Account management complexities, billing system transitions, State Farm recurring issues, public utilities setup challenges, City of Virginia Beach storm water billing, warehouse conditional use permit investigation, extensive coordination with Tim about various account issues, final Ohio property utility shutoffs.
 
