@@ -1,0 +1,2691 @@
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "109PennsylvaniaAve" "2011-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2011 -4598.70 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2011 4598.70
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2011 "2011-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2011 "2011-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2011 "2011-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2011 "2011-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2011 ";billnumber 1111029224"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2011 ";billnumber 1111029224"
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2011 ";checknumber 1053"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2011 ";checknumber 1053"
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2011 ";paidondate 2015/09/02"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2011 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "109PennsylvaniaAve" "2013-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 -4333.80 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2013 4333.80
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2013 "2013-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2013 "2013-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 "2013-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 "2013-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 ";billnumber 1111029224"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2013 ";billnumber 1111029224"
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 ";checknumber 1053"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2013 ";checknumber 1053"
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 ";paidondate 2015/09/02"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2013 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "109PennsylvaniaAve" "2014-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2014 -4542.78 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2014 4542.78
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2014 "2014-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2014 "2014-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2014 "2014-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2014 "2014-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2014 ";billnumber 1113029702"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2014 ";billnumber 1113029702"
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2014 ";checknumber 1053"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2014 ";checknumber 1053"
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2014 ";paidondate 2015/09/02"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2014 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "109PennsylvaniaAve" "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 -4205.59 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 4205.59
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";billnumber 1114029736"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";billnumber 1114029736"
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";checknumber 1053"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";checknumber 1053"
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";paidondate 2015/09/02"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "109PennsylvaniaAve" "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 -3986.86 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 3986.86
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";billnumber 1115029745"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";billnumber 1115029745"
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";checknumber 1053"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";checknumber 1053"
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";paidondate 2015/09/02"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "109PennsylvaniaAve" "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 -3748.91 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 3748.91
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 "2015-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";billnumber 1116029656"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";billnumber 1116029656"
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";checknumber 1053"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";checknumber 1053"
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2015 ";paidondate 2015/09/02"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "109PennsylvaniaAve" "2016-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2016 -1722.60 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2016 1722.60
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2016 "2016-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2016 "2016-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2016 "2016-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2016 "2016-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2016 ";billnumber 1117029670"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2016 ";billnumber 1117029670"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2016 ";checknumber 1053"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2016 ";checknumber 1053"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2016 " ;paidondate 2015/09/02"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2016 " ;paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "109PennsylvaniaAve" "2017-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2017 -1722.60 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2017 1722.60
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2017 "2017-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2017 "2017-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2017 "2017-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2017 "2017-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2017 ";billnumber 1117029670"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2017 ";billnumber 1117029670"
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2017 ";checknumber 1053"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2017 ";checknumber 1053"
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2017 ";paidondate 2015/09/02"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2017 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "109PennsylvaniaAve" "2018-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2018 "2018-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2018 "2018-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2018 "2018-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2018 "2018-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "109PennsylvaniaAve" "2019-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2019 "2019-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2019 "2019-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2019 "2019-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2019 "2019-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "109PennsylvaniaAve" "2020-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2020 "2020-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2020 "2020-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2020 "2020-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2020 "2020-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "109PennsylvaniaAve" "2021-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2021 "2021-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2021 "2021-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2021 "2021-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2021 "2021-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "109PennsylvaniaAve" "2022-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2022 "2022-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2022 "2022-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2022 "2022-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2022 "2022-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "109PennsylvaniaAve" "2023-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2023 "2023-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2023 "2023-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2023 "2023-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2023 "2023-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "109PennsylvaniaAve" "2024-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2024 "2024-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2024 "2024-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2024 "2024-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2024 "2024-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "109PennsylvaniaAve" "2025-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2025 "2025-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:2025 "2025-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2025 "2025-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2025 "2025-109PennsylvaniaAve City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "4314MountainLeafCourt" "2011-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2011 -2809.20 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2011 2809.20
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2011 "2011-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2011 "2011-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2011 "2011-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2011 "2011-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2011 ";billnumber 1111048174"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2011 ";billnumber 1111048174"
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2011 ";checknumber 1053"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2011 ";checknumber 1053"
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2011 ";paidondate 2015/09/02"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2011 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "4314MountainLeafCourt" "2013-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 -2837.71 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2013 2837.71
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2013 "2013-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2013 "2013-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 "2013-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 "2013-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 ";billnumber 1112028874"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2013 ";billnumber 1112028874"
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 ";checknumber 1053"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2013 ";checknumber 1053"
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 ";paidondate 2015/09/02"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2013 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "4314MountainLeafCourt" "2014-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2014 -2561.27 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2014 2561.27
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2014 "2014-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2014 "2014-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2014 "2014-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2014 "2014-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2014 ";billnumber 1112028874"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2014 ";billnumber 1112028874"
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2014 ";checknumber 1053"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2014 ";checknumber 1053"
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2014 ";paidondate 2015/09/02"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2014 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "4314MountainLeafCourt" "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 -2312.12 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 2312.12
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";billnumber 1114028835"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";billnumber 1114028835"
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";checknumber 1053"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";checknumber 1053"
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";paidondate 2015/09/02"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "4314MountainLeafCourt" "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 -2049.85 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 2049.85
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";billnumber 1115028835"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";billnumber 1115028835"
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";checknumber 1053"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";checknumber 1053"
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";paidondate 2015/09/02"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "4314MountainLeafCourt" "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 -2046.97 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 2046.97
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 "2015-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";billnumber 1116028841"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";billnumber 1116028841"
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";checknumber 1053"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";checknumber 1053"
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2015 ";paidondate 2015/09/02"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "4314MountainLeafCourt" "2016-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2016 -867.74 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2016 867.74
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2016 "2016-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2016 "2016-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2016 "2016-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2016 "2016-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2016 ";billnumber 1117048685"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2016 ";billnumber 1117048685"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2016 ";checknumber 1053"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2016 ";checknumber 1053"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2016 " ;paidondate 2015/09/02"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2016 " ;paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "4314MountainLeafCourt" "2017-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2017 -867.74 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2017 867.74
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2017 "2017-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2017 "2017-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2017 "2017-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2017 "2017-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2017 ";billnumber 1117048685"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2017 ";billnumber 1117048685"
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2017 ";checknumber 1053"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2017 ";checknumber 1053"
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2017 ";paidondate 2015/09/02"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2017 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "4314MountainLeafCourt" "2018-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2018 "2018-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2018 "2018-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2018 "2018-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2018 "2018-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "4314MountainLeafCourt" "2019-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2019 "2019-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2019 "2019-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2019 "2019-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2019 "2019-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "4314MountainLeafCourt" "2020-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2020 "2020-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2020 "2020-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2020 "2020-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2020 "2020-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "4314MountainLeafCourt" "2021-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2021 "2021-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2021 "2021-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2021 "2021-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2021 "2021-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "4314MountainLeafCourt" "2022-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2022 "2022-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2022 "2022-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2022 "2022-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2022 "2022-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "4314MountainLeafCourt" "2023-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2023 "2023-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2023 "2023-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2023 "2023-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2023 "2023-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "4314MountainLeafCourt" "2024-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2024 "2024-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2024 "2024-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2024 "2024-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2024 "2024-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "4314MountainLeafCourt" "2025-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2025 "2025-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:2025 "2025-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2025 "2025-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2025 "2025-4314MountainLeafCourt City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "4828AshburyLane" "2011-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2011 -2591.49 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2011 2591.49
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2011 "2011-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2011 "2011-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2011 "2011-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2011 "2011-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2011 ";billnumber 1111028111"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2011 ";billnumber 1111028111"
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2011 ";checknumber 1053"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2011 ";checknumber 1053"
+
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2011 ";paidondate 2015/09/02"
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2011 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "4828AshburyLane" "2013-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 -2414.43 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2013 2414.43
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2013 "2013-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2013 "2013-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 "2013-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 "2013-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 ";billnumber 1112028874"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2013 ";billnumber 1112028874"
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 ";checknumber 1053"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2013 ";checknumber 1053"
+
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 ";paidondate 2015/09/02"
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2013 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "4828AshburyLane" "2014-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2014 -2263.26 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2014 2263.26
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2014 "2014-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2014 "2014-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2014 "2014-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2014 "2014-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2014 ";billnumber 1113028886"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2014 ";billnumber 1113028886"
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2014 ";checknumber 1053"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2014 ";checknumber 1053"
+
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2014 ";paidondate 2015/09/02"
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2014 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "4828AshburyLane" "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 -2041.81 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 2041.81
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";billnumber 1114028835"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";billnumber 1114028835"
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";checknumber 1053"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";checknumber 1053"
+
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";paidondate 2015/09/02"
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "4828AshburyLane" "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 -1874.13 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 1874.13
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";billnumber 1115028835"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";billnumber 1115028835"
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";checknumber 1053"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";checknumber 1053"
+
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";paidondate 2015/09/02"
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "4828AshburyLane" "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 -1884.84 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 1884.84
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 "2015-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";billnumber 1116028841"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";billnumber 1116028841"
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";checknumber 1053"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";checknumber 1053"
+
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2015 ";paidondate 2015/09/02"
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2015 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "4828AshburyLane" "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 -836.06 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 836.06
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 ";billnumber 1117048685"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 ";billnumber 1117048685"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 ";checknumber 1053"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 ";checknumber 1053"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 " ;paidondate 2015/09/02"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 " ;paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-06-05
+2017-12-01 ! "4828AshburyLane" "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 -836.06 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 836.06
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2016-06-05 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2016-06-05 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 "2016-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 ";billnumber 1117048685"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 ";billnumber 1117048685"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 ";checknumber 1053"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 ";checknumber 1053"
+
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2016 " ;paidondate 2015/09/02"
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2016 " ;paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "4828AshburyLane" "2017-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2017 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2017 0
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2017 "2017-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2017 "2017-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2017 "2017-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2017 "2017-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2017 ";billnumber 1117028780"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2017 ";billnumber 1117028780"
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2017 ";checknumber 1053"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2017 ";checknumber 1053"
+
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2017 ";paidondate 2015/09/02"
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2017 ";paidondate 2015/09/02"
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "4828AshburyLane" "2018-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2018 "2018-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2018 "2018-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2018 "2018-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2018 "2018-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "4828AshburyLane" "2019-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2019 "2019-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2019 "2019-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2019 "2019-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2019 "2019-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "4828AshburyLane" "2020-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2020 "2020-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2020 "2020-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2020 "2020-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2020 "2020-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "4828AshburyLane" "2021-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2021 "2021-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2021 "2021-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2021 "2021-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2021 "2021-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "4828AshburyLane" "2022-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2022 "2022-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2022 "2022-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2022 "2022-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2022 "2022-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "4828AshburyLane" "2023-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2023 "2023-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2023 "2023-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2023 "2023-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2023 "2023-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "4828AshburyLane" "2024-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2024 "2024-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2024 "2024-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2024 "2024-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2024 "2024-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "4828AshburyLane" "2025-4828AshburyLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2025 "2025-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:4828AshburyLane:2025 "2025-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2025 "2025-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2025 "2025-4828AshburyLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+;5538 NEW COLONY DR COVB Property Taxes
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "5538NewColonyDrive" "2011-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2011 -1924.68 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2011 1924.68
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2011 "2011-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2011 "2011-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2011 "2011-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2011 "2011-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "5538NewColonyDrive" "2013-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2013 -1602.50 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2013 1602.50
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2013 "2013-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2013 "2013-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2013 "2013-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2013 "2013-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "5538NewColonyDrive" "2014-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2014 -1418.02 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2014 1418.02
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2014 "2014-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2014 "2014-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2014 "2014-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2014 "2014-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "5538NewColonyDrive" "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 -1297.42 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 1297.42
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "5538NewColonyDrive" "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 -1206.67 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 1206.67
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "5538NewColonyDrive" "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 -1200.99 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 1200.99
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 "2015-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "5538NewColonyDrive" "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 -565.79 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2016 565.79
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-06-05
+2017-12-01 ! "5538NewColonyDrive" "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 -565.79 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2016 565.79
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2016-06-05 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2016-06-05 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 "2016-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "5538NewColonyDrive" "2017-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2017 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2017 0
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2017 "2017-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2017 "2017-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2017 "2017-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2017 "2017-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "5538NewColonyDrive" "2018-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2018 "2018-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2018 "2018-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2018 "2018-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2018 "2018-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "5538NewColonyDrive" "2019-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2019 "2019-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2019 "2019-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2019 "2019-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2019 "2019-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "5538NewColonyDrive" "2020-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2020 "2020-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2020 "2020-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2020 "2020-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2020 "2020-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "5538NewColonyDrive" "2021-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2021 "2021-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2021 "2021-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2021 "2021-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2021 "2021-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "5538NewColonyDrive" "2022-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2022 "2022-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2022 "2022-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2022 "2022-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2022 "2022-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "5538NewColonyDrive" "2023-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2023 "2023-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2023 "2023-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2023 "2023-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2023 "2023-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "5538NewColonyDrive" "2024-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2024 "2024-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2024 "2024-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2024 "2024-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2024 "2024-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "5538NewColonyDrive" "2025-5538NewColonyDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2025 "2025-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:2025 "2025-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2025 "2025-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2025 "2025-5538NewColonyDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "5817WestHastingsArch" "2011-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2011 -1656.63 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2011 1656.63
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2011 "2011-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2011 "2011-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2011 "2011-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2011 "2011-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "5817WestHastingsArch" "2013-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2013 -1430.03 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2013 1430.03
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2013 "2013-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2013 "2013-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2013 "2013-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2013 "2013-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "5817WestHastingsArch" "2014-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2014 -1229.01 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2014 1229.01
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2014 "2014-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2014 "2014-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2014 "2014-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2014 "2014-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "5817WestHastingsArch" "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 -1078.74  USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 1078.74 
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "5817WestHastingsArch" "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 -1083.27 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 1083.27
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "5817WestHastingsArch" "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 -1042.19 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 1042.19
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2015 "2015-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "5817WestHastingsArch" "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2016 -483.62 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2016 483.62
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-06-05
+2017-12-01 ! "5817WestHastingsArch" "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2016 -483.62 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2016 483.62
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2016-06-05 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2016-06-05 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2016 "2016-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "5817WestHastingsArch" "2017-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2017 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2017 0
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2017 "2017-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2017 "2017-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2017 "2017-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2017 "2017-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "5817WestHastingsArch" "2018-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2018 "2018-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2018 "2018-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2018 "2018-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2018 "2018-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "5817WestHastingsArch" "2019-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2019 "2019-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2019 "2019-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2019 "2019-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2019 "2019-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "5817WestHastingsArch" "2020-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2020 "2020-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2020 "2020-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2020 "2020-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2020 "2020-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "5817WestHastingsArch" "2021-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2021 "2021-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2021 "2021-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2021 "2021-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2021 "2021-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "5817WestHastingsArch" "2022-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2022 "2022-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2022 "2022-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2022 "2022-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2022 "2022-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "5817WestHastingsArch" "2023-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2023 "2023-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2023 "2023-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2023 "2023-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2023 "2023-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "5817WestHastingsArch" "2024-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2024 "2024-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2024 "2024-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2024 "2024-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2024 "2024-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "5817WestHastingsArch" "2025-5817WestHastingsArch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2025 "2025-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:2025 "2025-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2025 "2025-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2025 "2025-5817WestHastingsArch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "5819WestHastingsARch" "2011-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2011 -1621.25 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2011 1621.25
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2011 "2011-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2011 "2011-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2011 "2011-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2011 "2011-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "5819WestHastingsARch" "2013-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2013 -1359.88 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2013 1359.88
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2013 "2013-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2013 "2013-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2013 "2013-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2013 "2013-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "5819WestHastingsARch" "2014-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2014 -1244.05 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2014 1244.05
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2014 "2014-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2014 "2014-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2014 "2014-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2014 "2014-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "5819WestHastingsARch" "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 -1095.95 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 1095.95
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "5819WestHastingsARch" "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 -1060.41 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 1060.41
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "5819WestHastingsARch" "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 -1017.69 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 1017.69
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2015 "2015-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "5819WestHastingsARch" "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2016 -472.23 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2016 472.23
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-06-05
+2017-12-01 ! "5819WestHastingsARch" "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2016 -472.23 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2016 472.23
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2016-06-05 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2016-06-05 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2016 "2016-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "5819WestHastingsARch" "2017-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2017 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2017 0
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2017 "2017-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2017 "2017-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2017 "2017-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2017 "2017-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "5819WestHastingsARch" "2018-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2018 "2018-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2018 "2018-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2018 "2018-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2018 "2018-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "5819WestHastingsARch" "2019-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2019 "2019-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2019 "2019-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2019 "2019-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2019 "2019-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "5819WestHastingsARch" "2020-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2020 "2020-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2020 "2020-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2020 "2020-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2020 "2020-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "5819WestHastingsARch" "2021-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2021 "2021-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2021 "2021-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2021 "2021-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2021 "2021-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "5819WestHastingsARch" "2022-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2022 "2022-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2022 "2022-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2022 "2022-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2022 "2022-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "5819WestHastingsARch" "2023-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2023 "2023-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2023 "2023-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2023 "2023-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2023 "2023-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "5819WestHastingsARch" "2024-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2024 "2024-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2024 "2024-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2024 "2024-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2024 "2024-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "5819WestHastingsARch" "2025-5819WestHastingsARch City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2025 "2025-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:2025 "2025-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2025 "2025-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsARch:Taxes:2025 "2025-5819WestHastingsARch City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2011 PropertyTaxes - Period open date: 2011-01-01
+2011-12-01 ! "760LakeEdwardDrive" "2011-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2011 -1621.25 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2011 1621.25
+  Equity:Opening-Balances
+
+2011-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2011 "2011-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2011-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2011 "2011-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2011-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2011 "2011-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2011-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2011 "2011-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "760LakeEdwardDrive" "2013-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2013 -1400.44 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2013 1400.44
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2013 "2013-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2013 "2013-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2013 "2013-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2013 "2013-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "760LakeEdwardDrive" "2014-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2014 -1203.49 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2014 1203.49
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2014 "2014-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2014 "2014-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2014 "2014-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2014 "2014-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "760LakeEdwardDrive" "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 -1055.39 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 1055.39
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "760LakeEdwardDrive" "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 -1060.41 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 1060.41
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "760LakeEdwardDrive" "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 -1017.69 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 1017.69
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2015 "2015-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "760LakeEdwardDrive" "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2016 -472.23 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2016 472.23
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-06-05
+2017-12-01 ! "760LakeEdwardDrive" "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2016 -472.23 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2016 472.23
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2016-06-05 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2016-06-05 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2016 "2016-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "760LakeEdwardDrive" "2017-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2017 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2017 0
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2017 "2017-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2017 "2017-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2017 "2017-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2017 "2017-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2018 PropertyTaxes - Period open date: 2018-01-01
+2019-12-01 ! "760LakeEdwardDrive" "2018-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2018 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2018 0
+  Equity:Opening-Balances
+
+2019-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2018 "2018-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2018-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2018 "2018-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2018-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2018 "2018-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2019-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2018 "2018-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2019 PropertyTaxes - Period open date: 2019-01-01
+2020-12-01 ! "760LakeEdwardDrive" "2019-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2019 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2019 0
+  Equity:Opening-Balances
+
+2020-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2019 "2019-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2019-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2019 "2019-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2019-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2019 "2019-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2020-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2019 "2019-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2020 PropertyTaxes - Period open date: 2020-01-01
+2021-12-01 ! "760LakeEdwardDrive" "2020-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2020 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2020 0
+  Equity:Opening-Balances
+
+2021-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2020 "2020-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2020-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2020 "2020-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2020-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2020 "2020-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2021-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2020 "2020-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2021 PropertyTaxes - Period open date: 2021-01-01
+2022-12-01 ! "760LakeEdwardDrive" "2021-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2021 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2021 0
+  Equity:Opening-Balances
+
+2022-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2021 "2021-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2021-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2021 "2021-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2021-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2021 "2021-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2022-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2021 "2021-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2022 PropertyTaxes - Period open date: 2022-01-01
+2023-12-01 ! "760LakeEdwardDrive" "2022-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2022 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2022 0
+  Equity:Opening-Balances
+
+2023-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2022 "2022-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2022-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2022 "2022-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2022-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2022 "2022-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2023-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2022 "2022-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2023 PropertyTaxes - Period open date: 2023-01-01
+2024-12-01 ! "760LakeEdwardDrive" "2023-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2023 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2023 0
+  Equity:Opening-Balances
+
+2024-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2023 "2023-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2023-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2023 "2023-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2023-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2023 "2023-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2024-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2023 "2023-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2024 PropertyTaxes - Period open date: 2024-01-01
+2025-12-01 ! "760LakeEdwardDrive" "2024-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2024 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2024 0
+  Equity:Opening-Balances
+
+2025-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2024 "2024-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2024-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2024 "2024-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2024-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2024 "2024-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2025-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2024 "2024-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2025 PropertyTaxes - Period open date: 2025-01-01
+2026-12-01 ! "760LakeEdwardDrive" "2025-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2025 -0 USD
+  Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2025 0
+  Equity:Opening-Balances
+
+2026-12-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2025 "2025-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2025-01-01 note Expenses:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:2025 "2025-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+2025-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2025 "2025-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+2026-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2025 "2025-760LakeEdwardDrive City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2013 PropertyTaxes - Period open date: 2013-01-01
+2012-12-01 ! "6654EthanAllenLane" "2013-6654EthanAllenLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2013 -2074.04 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2013 2074.04
+  Equity:Opening-Balances
+
+2012-12-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2013 "2013-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2013-01-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2013 "2013-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+2013-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2013 "2013-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2012-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2013 "2013-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2014 PropertyTaxes - Period open date: 2014-01-01
+2013-12-01 ! "6654EthanAllenLane" "2014-6654EthanAllenLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2014 -1172.52 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2014 1172.52
+  Equity:Opening-Balances
+
+2013-12-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2014 "2014-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2014-01-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2014 "2014-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+2014-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2014 "2014-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2013-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2014 "2014-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2014-12-01 ! "6654EthanAllenLane" "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 -912.65 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 912.65
+  Equity:Opening-Balances
+
+2014-12-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2014-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "6654EthanAllenLane" "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 -912.65 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 912.65
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "6654EthanAllenLane" "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 -1635.60 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 1635.60
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2015 "2015-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "6654EthanAllenLane" "2016-6654EthanAllenLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2016 -912.65 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2016 912.65
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2016 "2016-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:2016 "2016-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2016 "2016-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:6654EthanAllenLane:Taxes:2016 "2016-6654EthanAllenLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2015-12-01 ! "617RedHorseLane" "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2015 -739.12 USD
+  Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2015 739.12
+  Equity:Opening-Balances
+
+2015-12-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2015-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "617RedHorseLane" "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2015 -729.09 USD
+  Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2015 729.09
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2015 "2015-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "617RedHorseLane" "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2016 -315.81 USD
+  Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2016 315.81
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-06-05
+2017-12-01 ! "617RedHorseLane" "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2016 -315.81 USD
+  Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2016 315.81
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2016-06-05 note Expenses:Estate:Inventory:RealEstate:VA:617RedHorseLane:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+2016-06-05 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:617RedHorseLane:Taxes:2016 "2016-617RedHorseLane City of Virginia Beach Treasurer property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "1613ClarkAve" "2015-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 265.57
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "1613ClarkAve" "2015-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 265.57
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2015 PropertyTaxes - Period open date: 2015-01-01
+2016-12-01 ! "1613ClarkAve" "2015-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 265.57
+  Equity:Opening-Balances
+
+2016-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+2015-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+
+2015-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+2016-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2015 "2015-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2016 PropertyTaxes - Period open date: 2016-01-01
+2017-12-01 ! "1613ClarkAve" "2016-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 265.57
+  Equity:Opening-Balances
+
+2017-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2016-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+2016-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+2017-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2016 "2016-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+
+pushtag #SJR_ROPERTY_TAXES
+;2017 PropertyTaxes - Period open date: 2017-01-01
+2018-12-01 ! "1613ClarkAve" "2017-1613ClarkAve Village of Wellsville property taxes" #DEBTS
+  Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 -265.57 USD
+  Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 265.57
+  Equity:Opening-Balances
+
+2018-12-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2017-01-01 note Expenses:Estate:Inventory:RealEstate:OH:1613ClarkAve:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+2017-01-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+2018-12-01 note Liabilities:Estate:Inventory:RealEstate:VA:1613ClarkAve:Taxes:2017 "2017-1613ClarkAve Village of Wellsville property taxes"
+
+poptag #SJR_ROPERTY_TAXES
+
+;1613 Clark Ave, Wellsville Ohio Property Taxes

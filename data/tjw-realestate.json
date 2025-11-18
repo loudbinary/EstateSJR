@@ -1,0 +1,922 @@
+[
+  {
+    "CurrencyName": "FOURTHREEONEFOURMOUNTAIN",
+    "Path": "Notblank",
+    "ImportId": "d5087e0fad1241c5bc6cf8a7be558ac9",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "4314 Mountain Leaf Court",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "1476762718000014767627180000",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "204600"
+      },
+	  {
+        "year": "2013",
+        "value": "183900"
+      },
+	  {
+        "year": "2014",
+        "value": "183900"
+      },
+	  {
+        "year": "2015",
+        "value": "175000"
+      },
+	  {
+        "year": "2016",
+        "value": "178800"
+      },
+	  {
+        "year": "2017",
+        "value": "175300"
+      },
+	  {
+        "year": "2018",
+        "value": "180700"
+      },
+	  {
+        "year": "2019",
+        "value": "184800"
+      },
+	  {
+        "year": "2020",
+        "value": "187500"
+      },
+	  {
+        "year": "2021",
+        "value": "189600"
+      },
+	  {
+        "year": "2022",
+        "value": "198600"
+      },
+	  {
+        "year": "2023",
+        "value": "206200"
+      },
+	  {
+        "year": "2024",
+        "value": "245800"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "ONEZERONINEPENNSYLVANIAA",
+    "ImportId": "88a93212dcc348c2babf631882e9492a",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "109 Pennsylvania Ave",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14678491720000",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "337000"
+      },
+	  {
+        "year": "2013",
+        "value": "338300"
+      },
+	  {
+        "year": "2014",
+        "value": "342300"
+      },
+	  {
+        "year": "2015",
+        "value": "348900"
+      },
+	  {
+        "year": "2016",
+        "value": "351800"
+      },
+	  {
+        "year": "2017",
+        "value": "354600"
+      },
+	  {
+        "year": "2018",
+        "value": "348500"
+      },
+	  {
+        "year": "2019",
+        "value": "349900"
+      },
+	  {
+        "year": "2020",
+        "value": "374500"
+      },
+	  {
+        "year": "2021",
+        "value": "414100"
+      },
+	  {
+        "year": "2022",
+        "value": "422100"
+      },
+	  {
+        "year": "2023",
+        "value": "432200"
+      },
+	  {
+        "year": "2024",
+        "value": "454500"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "FOUREIGHTTWOEIGHTASHBURY",
+    "ImportId": "11f9883544a148afaf6033fdd5124aee",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "4828 Ashbury Lane",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14669994140000",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "86850"
+      },
+	  {
+        "year": "2013",
+        "value": "81200"
+      },
+	  {
+        "year": "2014",
+        "value": "81200"
+      },
+	  {
+        "year": "2015",
+        "value": "80000"
+      },
+	  {
+        "year": "2016",
+        "value": "81950"
+      },
+	  {
+        "year": "2017",
+        "value": "84450"
+      },
+	  {
+        "year": "2018",
+        "value": "86350"
+      },
+	  {
+        "year": "2019",
+        "value": "87600"
+      },
+	  {
+        "year": "2020",
+        "value": "89500"
+      },
+	  {
+        "year": "2021",
+        "value": "93800"
+      },
+	  {
+        "year": "2022",
+        "value": "100100"
+      },
+	  {
+        "year": "2023",
+        "value": "110650"
+      },
+	  {
+        "year": "2024",
+        "value": "120300"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "FIVEFIVETHREEEIGHTNEWCOL",
+    "ImportId": "d0181d3977d24aff95573b99a38527c8",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "5538 New Colony Drive",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14660481880000",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "117700"
+      },
+	  {
+        "year": "2013",
+        "value": "105600"
+      },
+	  {
+        "year": "2014",
+        "value": "105600"
+      },
+	  {
+        "year": "2015",
+        "value": "105600"
+      },
+	  {
+        "year": "2016",
+        "value": "112700"
+      },
+	  {
+        "year": "2017",
+        "value": "114300"
+      },
+	  {
+        "year": "2018",
+        "value": "131000"
+      },
+	  {
+        "year": "2019",
+        "value": "131000"
+      },
+	  {
+        "year": "2020",
+        "value": "141400"
+      },
+	  {
+        "year": "2021",
+        "value": "148000"
+      },
+	  {
+        "year": "2022",
+        "value": "150500"
+      },
+	  {
+        "year": "2023",
+        "value": "178900"
+      },
+	  {
+        "year": "2024",
+        "value": "193800"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "FIVEEIGHTONESEVENWESTHAS",
+    "ImportId": "6829cd5cb9444747b25728dcfb604cfd",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "5817 West Hastings Arch",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14680059690000",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "99600"
+      },
+	  {
+        "year": "2013",
+        "value": "85900"
+      },
+	  {
+        "year": "2014",
+        "value": "85900"
+      },
+	  {
+        "year": "2015",
+        "value": "92800"
+      },
+	  {
+        "year": "2016",
+        "value": "95500"
+      },
+	  {
+        "year": "2017",
+        "value": "95400"
+      },
+	  {
+        "year": "2018",
+        "value": "93700"
+      },
+	  {
+        "year": "2019",
+        "value": "102300"
+      },
+	  {
+        "year": "2020",
+        "value": "106800"
+      },
+	  {
+        "year": "2021",
+        "value": "112100"
+      },
+	  {
+        "year": "2022",
+        "value": "115600"
+      },
+	  {
+        "year": "2023",
+        "value": "134500"
+      },
+	  {
+        "year": "2024",
+        "value": "172800"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "FIVEEIGHTONENINEWESTHAST",
+    "ImportId": "827ceaf58a3f400790925599cf1f64cd",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "5819 West Hastings Arch",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14680059370000",
+    "TaxYears": [
+{
+        "year": "2012",
+        "value": "99600"
+      },
+	  {
+        "year": "2013",
+        "value": "85900"
+      },
+	  {
+        "year": "2014",
+        "value": "85900"
+      },
+	  {
+        "year": "2015",
+        "value": "92800"
+      },
+	  {
+        "year": "2016",
+        "value": "95500"
+      },
+	  {
+        "year": "2017",
+        "value": "95400"
+      },
+	  {
+        "year": "2018",
+        "value": "93700"
+      },
+	  {
+        "year": "2019",
+        "value": "102300"
+      },
+	  {
+        "year": "2020",
+        "value": "118400"
+      },
+	  {
+        "year": "2021",
+        "value": "124500"
+      },
+	  {
+        "year": "2022",
+        "value": "132600"
+      },
+	  {
+        "year": "2023",
+        "value": "154200"
+      },
+	  {
+        "year": "2024",
+        "value": "154200"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "FIVEEIGHTZEROEIGHTWESTHA",
+    "ImportId": "6560db6cb37a4888b55a99bfae48eb3e",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "5808 West Hastings Arch",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14680059370000",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "91700"
+      },
+	  {
+        "year": "2013",
+        "value": "78700"
+      },
+	  {
+        "year": "2014",
+        "value": "78700"
+      },
+	  {
+        "year": "2015",
+        "value": "85200"
+      },
+	  {
+        "year": "2016",
+        "value": "87500"
+      },
+	  {
+        "year": "2017",
+        "value": "87500"
+      },
+	  {
+        "year": "2018",
+        "value": "86100"
+      },
+	  {
+        "year": "2019",
+        "value": "94000"
+      },
+	  {
+        "year": "2020",
+        "value": "98200"
+      },
+	  {
+        "year": "2021",
+        "value": "102600"
+      },
+	  {
+        "year": "2022",
+        "value": "106000"
+      },
+	  {
+        "year": "2023",
+        "value": "123500"
+      },
+	  {
+        "year": "2024",
+        "value": "123500"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "FIVEEIGHTZEROZEROWESTHAS",
+    "ImportId": "919973d6b1a84d8d9caf1d4cfbc83e35",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "5800 West Hastings Court",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14680059370000",
+    "TaxYears": [
+	  {
+        "year": "2012",
+        "value": "99800"
+      },
+	  {
+        "year": "2013",
+        "value": "85900"
+      },
+	  {
+        "year": "2014",
+        "value": "85900"
+      },
+	  {
+        "year": "2015",
+        "value": "92900"
+      },
+	  {
+        "year": "2016",
+        "value": "96100"
+      },
+	  {
+        "year": "2017",
+        "value": "96100"
+      },
+	  {
+        "year": "2018",
+        "value": "94500"
+      },
+	  {
+        "year": "2019",
+        "value": "102700"
+      },
+	  {
+        "year": "2020",
+        "value": "106800"
+      },
+	  {
+        "year": "2021",
+        "value": "112200"
+      },
+	  {
+        "year": "2022",
+        "value": "115700"
+      },
+	  {
+        "year": "2023",
+        "value": "134700"
+      },
+	  {
+        "year": "2024",
+        "value": "172300"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "SEVENSIXZEROLAKEEDWARDDR",
+    "ImportId": "89635edc00e24ca680efe42ae37bc013",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "760 Lake Edward Drive",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "14681154190000",
+    "TaxYears": [
+	  {
+        "year": "2012",
+        "value": "99600"
+      },
+	  {
+        "year": "2013",
+        "value": "85900"
+      },
+	  {
+        "year": "2014",
+        "value": "85900"
+      },
+	  {
+        "year": "2015",
+        "value": "92800"
+      },
+	  {
+        "year": "2016",
+        "value": "95500"
+      },
+	  {
+        "year": "2017",
+        "value": "95400"
+      },
+	  {
+        "year": "2018",
+        "value": "93700"
+      },
+	  {
+        "year": "2019",
+        "value": "111100"
+      },
+	  {
+        "year": "2020",
+        "value": "115800"
+      },
+	  {
+        "year": "2021",
+        "value": "121700"
+      },
+	  {
+        "year": "2022",
+        "value": "129500"
+      },
+	  {
+        "year": "2023",
+        "value": "150600"
+      },
+	  {
+        "year": "2024",
+        "value": "147900"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "SIXONESEVENREDHORSELANE",
+    "ImportId": "befdb1716f4944c8998db714bb3be754",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "617 Red Horse Lane",
+    "City": "Virginia Beach",
+    "State": "VA",
+    "Gpin": "",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "99600"
+      },
+	  {
+        "year": "2013",
+        "value": "58100"
+      },
+	  {
+        "year": "2014",
+        "value": "58100"
+      },
+	  {
+        "year": "2015",
+        "value": "63100"
+      },
+	  {
+        "year": "2016",
+        "value": "63400"
+      },
+	  {
+        "year": "2017",
+        "value": "63800"
+      },
+	  {
+        "year": "2018",
+        "value": "63000"
+      },
+	  {
+        "year": "2019",
+        "value": "68700"
+      },
+	  {
+        "year": "2020",
+        "value": "117800"
+      },
+	  {
+        "year": "2021",
+        "value": "123800"
+      },
+	  {
+        "year": "2022",
+        "value": "131800"
+      },
+	  {
+        "year": "2023",
+        "value": "153300"
+      },
+	  {
+        "year": "2024",
+        "value": "153300"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "SIXSIXFIVEFOURETHANALLEN",
+    "ImportId": "552d93ece1f04f07890dc2a7ceac9e85",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "6654 Ethan Allen Lane",
+    "City": "Norfolk",
+    "State": "VA",
+    "Gpin": "37841600",
+    "TaxYears": [
+{
+        "year": "2012",
+        "value": "135500"
+      },
+	  {
+        "year": "2013",
+        "value": "134100"
+      },
+	  {
+        "year": "2014",
+        "value": "134100"
+      },
+	  {
+        "year": "2015",
+        "value": "129200"
+      },
+	  {
+        "year": "2016",
+        "value": "135500"
+      },
+	  {
+        "year": "2017",
+        "value": "135500"
+      },
+	  {
+        "year": "2018",
+        "value": "153400"
+      },
+	  {
+        "year": "2019",
+        "value": "161000"
+      },
+	  {
+        "year": "2020",
+        "value": "170900"
+      },
+	  {
+        "year": "2021",
+        "value": "185500"
+      },
+	  {
+        "year": "2022",
+        "value": "202500"
+      },
+	  {
+        "year": "2023",
+        "value": "202500"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  },
+  {
+    "Path": "Notblank",
+    "CurrencyName": "ONESIXONETHREECLARKAVE",
+    "ImportId": "93d820cc99664549aacf71d5755ed2d5",
+    "PrepId": "",
+    "TransactionState": "",
+    "Date": "2012/10/07",
+    "Street": "1613 Clark Ave",
+    "City": "Wellsville",
+    "State": "OH",
+    "Gpin": "",
+    "TaxYears": [
+      {
+        "year": "2012",
+        "value": "55100"
+      },
+	  {
+        "year": "2013",
+        "value": "53500"
+      },
+	  {
+        "year": "2014",
+        "value": "53500"
+      },
+	  {
+        "year": "2015",
+        "value": "53500"
+      },
+	  {
+        "year": "2016",
+        "value": "50900"
+      },
+	  {
+        "year": "2017",
+        "value": "50900"
+      },
+	  {
+        "year": "2018",
+        "value": "50900"
+      },
+	  {
+        "year": "2019",
+        "value": "56000"
+      },
+	  {
+        "year": "2020",
+        "value": "56000"
+      },
+	  {
+        "year": "2021",
+        "value": "56000"
+      },
+	  {
+        "year": "2022",
+        "value": "68000"
+      },
+	  {
+        "year": "2023",
+        "value": "68000"
+      },
+	  {
+        "year": "2024",
+        "value": "61801"
+      }
+    ],
+    "Owners": [
+      "Intestate"
+    ],
+    "Title": {
+      "Grantor": "",
+      "Grantee": "",
+      "TitleDate": "",
+      "AccessmentValue": "",
+      "Book": "",
+      "Page": ""
+    }
+  }
+]

@@ -1,0 +1,188 @@
+option "title" "Estate of Sarah Jane Russell"
+option "operating_currency" "USD"
+plugin "beancount.plugins.auto_accounts"
+
+2012-10-07 commodity ADMINISTRATION.HOURS
+  name: "Hours expended to support Estate of Sarah Jane Russell"
+
+2012-10-07 open Liabilities:Administration:CharlesRussell:Hours  ADMINISTRATION.HOURS
+
+; rate calculated of my salary, and then divided by 2080 working hours in a year
+; Position: Systems engineer City of Virginia Beach
+2012-10-07 price ADMINISTRATION.HOURS  54.08 USD
+
+; Position: Devops manageger WebTeks/Droneup
+2013-06-01 price ADMINISTRATION.HOURS 68.50 USD
+
+; Position: Senior Devops Engineer Costar Realty Group
+2015-03-01 price ADMINISTRATION.HOURS 90.14 USD 
+
+2012-10-07 commodity ADMINISTRATION.MILEAGE
+  name: "Mileage accrued for use of vehicle owned, maintained, and paid for by Charles Russell"
+
+2012-10-07 open Liabilities:Administration:CharlesRussell:Mileage  ADMINISTRATION.MILEAGE
+
+; values obtained from gsa website for privately owned vehicle rates for business usages.
+2012-01-01 price ADMINISTRATION.MILEAGE 0.555 USD
+2013-01-01 price ADMINISTRATION.MILEAGE 0.565 USD
+2014-01-01 price ADMINISTRATION.MILEAGE 0.560 USD
+2015-01-01 price ADMINISTRATION.MILEAGE 0.575 USD
+2016-01-01 price ADMINISTRATION.MILEAGE 0.540 USD
+2017-01-01 price ADMINISTRATION.MILEAGE 0.535 USD
+2018-01-01 price ADMINISTRATION.MILEAGE 0.545 USD
+2019-01-01 price ADMINISTRATION.MILEAGE 0.580 USD
+2020-01-01 price ADMINISTRATION.MILEAGE 0.575 USD
+2021-01-01 price ADMINISTRATION.MILEAGE 0.560 USD
+2022-01-01 price ADMINISTRATION.MILEAGE 0.585 USD
+2023-01-01 price ADMINISTRATION.MILEAGE 0.625 USD
+2024-01-01 price ADMINISTRATION.MILEAGE 0.655 USD
+
+2012-11-07 open Liabilities:ForDispursement:RealEstate
+; 4314 Mountain Leaf Court intake
+2012-11-07 commodity FOURTHREEONEFOURMOUNTAIN
+  name: "4314 Mountain Leaf Court, Virginia Beach"
+  gpin: 1476762718000014767627180000
+
+
+
+2012-01-01 price FOURTHREEONEFOURMOUNTAIN 183900 USD
+2012-10-07 * "Identify RealEstate Inventory @ 4314 Mountain Leaf Court" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:4314-Mountain-Leaf-Court  1 FOURTHREEONEFOURMOUNTAIN
+  Income:SJR:Inventory:RealEstate
+
+; 109 Pennsylvania Ave intake
+2012-11-07 commodity ONEZERONINEPENNSYLVANIAA
+  name: "109 Pennsylvania Ave, Virginia Beach"
+  gpin: 14678491720000
+
+
+
+2012-01-01 price ONEZERONINEPENNSYLVANIAA 338300 USD
+2012-10-07 * "Identify RealEstate Inventory @ 109 Pennsylvania Ave" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:109-Pennsylvania-Ave  1 ONEZERONINEPENNSYLVANIAA
+  Income:SJR:Inventory:RealEstate
+
+; 4828 Ashbury Lane intake
+2012-11-07 commodity FOUREIGHTTWOEIGHTASHBURY
+  name: "4828 Ashbury Lane, Virginia Beach"
+  gpin: 14669994140000
+
+
+
+2012-01-01 price FOUREIGHTTWOEIGHTASHBURY 81200 USD
+
+2012-10-07 note Assets:SJR:Inventory:Property:US:VA:4828-Ashbury-Lane "See: https://law.lis.virginia.gov/vacodefull/title55.1/chapter1/article3/#:~:text=When%20any%20person%20causes%20any%20real%20or%20personal,tenancy%20without%20survivorship%20as%20provided%20in%20%C2%A7%2055.1-134."
+2012-10-07 note Assets:SJR:Inventory:Property:US:VA:4828-Ashbury-Lane "Property owned as Joint Tenancy with surviorship, Mom and Tami"
+
+2012-10-07 * "Identify RealEstate Inventory @ 4828 Ashbury Lane" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:4828-Ashbury-Lane  1 FOUREIGHTTWOEIGHTASHBURY
+  Income:SJR:Inventory:RealEstate
+
+; 5538 New Colony Drive intake
+2012-11-07 commodity FIVEFIVETHREEEIGHTNEWCOL
+  name: "5538 New Colony Drive, Virginia Beach"
+  gpin: 14660481880000
+
+
+
+2012-01-01 price FIVEFIVETHREEEIGHTNEWCOL 105600 USD
+2012-10-07 * "Identify RealEstate Inventory @ 5538 New Colony Drive" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:5538-New-Colony-Drive  1 FIVEFIVETHREEEIGHTNEWCOL
+  Income:SJR:Inventory:RealEstate
+
+; 5817 West Hastings Arch intake
+2012-11-07 commodity FIVEEIGHTONESEVENWESTHAS
+  name: "5817 West Hastings Arch, Virginia Beach"
+  gpin: 14680059690000
+
+
+
+2012-01-01 price FIVEEIGHTONESEVENWESTHAS 87800 USD
+2012-10-07 * "Identify RealEstate Inventory @ 5817 West Hastings Arch" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:5817-West-Hastings-Arch  1 FIVEEIGHTONESEVENWESTHAS
+  Income:SJR:Inventory:RealEstate
+
+; 5819 West Hastings Arch intake
+2012-11-07 commodity FIVEEIGHTONENINEWESTHAST
+  name: "5819 West Hastings Arch, Virginia Beach"
+  gpin: 14680059370000
+
+
+
+2012-01-01 price FIVEEIGHTONENINEWESTHAST 87800 USD
+2012-10-07 * "Identify RealEstate Inventory @ 5819 West Hastings Arch" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:5819-West-Hastings-Arch  1 FIVEEIGHTONENINEWESTHAST
+  Income:SJR:Inventory:RealEstate
+
+; 5808 West Hastings Arch intake
+2012-11-07 commodity FIVEEIGHTZEROEIGHTWESTHA
+  name: "5808 West Hastings Arch, Virginia Beach"
+  gpin: 14680059370000
+
+
+
+2012-01-01 price FIVEEIGHTZEROEIGHTWESTHA 93300 USD
+2012-10-07 * "Identify RealEstate Inventory @ 5808 West Hastings Arch" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:5808-West-Hastings-Arch  1 FIVEEIGHTZEROEIGHTWESTHA
+  Income:SJR:Inventory:RealEstate
+
+; 5800 West Hastings Court intake
+2012-11-07 commodity FIVEEIGHTZEROZEROWESTHAS
+  name: "5800 West Hastings Court, Virginia Beach"
+  gpin: 14680059370000
+
+
+
+2012-01-01 price FIVEEIGHTZEROZEROWESTHAS 85900 USD
+2012-10-07 * "Identify RealEstate Inventory @ 5800 West Hastings Court" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:5800-West-Hastings-Court  1 FIVEEIGHTZEROZEROWESTHAS
+  Income:SJR:Inventory:RealEstate
+
+; 760 Lake Edward Drive intake
+2012-11-07 commodity SEVENSIXZEROLAKEEDWARDDR
+  name: "760 Lake Edward Drive, Virginia Beach"
+  gpin: 14681154190000
+
+
+
+2012-01-01 price SEVENSIXZEROLAKEEDWARDDR 85900 USD
+2012-10-07 * "Identify RealEstate Inventory @ 760 Lake Edward Drive" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:760-Lake-Edward-Drive  1 SEVENSIXZEROLAKEEDWARDDR
+  Income:SJR:Inventory:RealEstate
+
+; 617 Red Horse Lane intake
+2012-11-07 commodity SIXONESEVENREDHORSELANE
+  name: "617 Red Horse Lane, Virginia Beach"
+  gpin: 
+
+
+
+2012-01-01 price SIXONESEVENREDHORSELANE 85900 USD
+2012-10-07 * "Identify RealEstate Inventory @ 617 Red Horse Lane" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:617-Red-Horse-Lane  1 SIXONESEVENREDHORSELANE
+  Income:SJR:Inventory:RealEstate
+
+; 6654 Ethan Allen Lane intake
+2012-11-07 commodity SIXSIXFIVEFOURETHANALLEN
+  name: "6654 Ethan Allen Lane, Norfolk"
+  gpin: 37841600
+
+
+
+2012-01-01 price SIXSIXFIVEFOURETHANALLEN 135500 USD
+2012-10-07 * "Identify RealEstate Inventory @ 6654 Ethan Allen Lane" #inventory #2012
+  Assets:SJR:Inventory:Property:US:VA:6654-Ethan-Allen-Lane  1 SIXSIXFIVEFOURETHANALLEN
+  Income:SJR:Inventory:RealEstate
+
+; 1613 Clark Ave intake
+2012-11-07 commodity ONESIXONETHREECLARKAVE
+  name: "1613 Clark Ave, Wellsville"
+  gpin: 
+
+
+
+2012-01-01 price ONESIXONETHREECLARKAVE 40000 USD
+2012-10-07 * "Identify RealEstate Inventory @ 1613 Clark Ave" #inventory #2012
+  Assets:SJR:Inventory:Property:US:OH:1613-Clark-Ave  1 ONESIXONETHREECLARKAVE
+  Income:SJR:Inventory:RealEstate
+

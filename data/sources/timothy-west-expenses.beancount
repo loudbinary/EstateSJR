@@ -1,0 +1,46 @@
+2013-06-01 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane "Expenses above and beyond for his property, he wanted it nice our others dime"
+2013-07-07 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane "He didnt have to move in, pay half rent by insisting on all these repairs, last tenant was living there and paying bills"
+2013-07-07 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane "He knew we have other vacancies, a fire had happened in property, mortgages, HUD issues needed repairs.  But he wanted what was his, right now according to him"
+2013-07-07 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane "You sir, were an absolute contributor to my frustration."
+2013-07-07 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane "You said it was yours, and now its time to remodel, so you could firesale after being titled property for less than assesment"
+2013-07-07 note Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane "Selling for less was your perogative, and your expense."
+2013-06-01 note Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs "Expenses above and beyond for his property, he wanted it nice our others dime"
+2013-07-07 note Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs "He didnt have to move in, pay half rent by insisting on all these repairs, last tenant was living there and paying bills"
+2013-07-07 note Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs "He knew we have other vacancies, a fire had happened in property, mortgages, HUD issues needed repairs.  But he wanted what was his, right now according to him"
+2013-07-07 note Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs "You sir, were an absolute contributor to my frustration."
+2013-07-07 note Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs "You said it was yours, and now its time to remodel, so you could firesale after being titled property for less than assesment"
+2013-07-07 note Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs "Selling for less was your perogative, and your expense."
+2013-07-07 ! "TimothyWest" "For bills presented in remodel and repairs of property" #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs 2203.16 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs
+2013-07-07 * "TimothyWest" "Draw down against liability as dispursement to Tim, since he is the true benefactor of money spent." #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs -415.00 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs 415.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane -415.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs
+2013-08-01 * "TimothyWest" "Draw down against liability as dispursement to Tim, since he is the true benefactor of money spent." #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs -400.00 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs 400.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane -415.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs
+2013-09-01 * "TimothyWest" "Draw down against liability as dispursement to Tim, since he is the true benefactor of money spent." #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs -400.00 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs 400.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane -400.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs
+2013-10-01 * "TimothyWest" "Draw down against liability as dispursement to Tim, since he is the true benefactor of money spent." #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs -400.00 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs 400.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane -400.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs
+2013-11-01 * "TimothyWest" "Draw down against liability as dispursement to Tim, since he is the true benefactor of money spent." #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs -400.00 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs 400.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane -400.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs
+2013-12-01 * "TimothyWest" "Draw down against liability as dispursement to Tim, since he is the true benefactor of money spent." #DISPURSEMENTS #DISPUTE
+  Assets:Banking:Wellsfargo:6654Repairs -188.16 USD
+  Liabilities:Estate:Beneficiaries:TimothyWest:Dispursements:6654Repairs 188.16 USD
+  Expenses:Estate:Inventory:RealEstate:VA:6654EthanAllenLane -188.16 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:6654Repairs
+

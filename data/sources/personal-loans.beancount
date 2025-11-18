@@ -1,0 +1,20 @@
+
+;MaryMoore Personal Loan
+2012-10-06 open Liabilities:Estate:Debts:Loans:MaryMoore
+2012-10-06 pad Liabilities:Estate:Debts:Loans:MaryMoore Equity:Opening-Balances:Liens:Loans:MaryMoore
+2012-12-31 balance Liabilities:Estate:Debts:Loans:MaryMoore -1390.00 USD
+
+;AlanWhite Personal Loan
+2012-10-06 open Liabilities:Estate:Debts:Loans:AlanWhite
+2012-10-06 pad Liabilities:Estate:Debts:Loans:AlanWhite Equity:Opening-Balances:Liens:Loans:AlanWhite
+2012-12-01 balance Liabilities:Estate:Debts:Loans:AlanWhite -800.00 USD
+
+;JohnMoore Loan
+2012-10-06 open Liabilities:Estate:Debts:Loans:JohnMoore
+2012-10-06 pad Liabilities:Estate:Debts:Loans:JohnMoore Equity:Opening-Balances:Liens:Loans:JohnMoore
+2012-12-31 balance Liabilities:Estate:Debts:Loans:JohnMoore -6240.00 USD
+
+;TimothyWest Loan
+2012-10-06 open Liabilities:Estate:Debts:Loans:TimothyWest
+2012-10-06 pad Liabilities:Estate:Debts:Loans:TimothyWest Equity:Opening-Balances:Liens:Loans:TimothyWest
+2012-12-31 balance Liabilities:Estate:Debts:Loans:TimothyWest -4200.00 USD

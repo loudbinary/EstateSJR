@@ -1,0 +1,38 @@
+2016-02-01 * "Deed" "Grantor: Timothy West Quit Deed to Grantee: Tami Russell of his intestancy interests of property 1/3 of moms half." #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:4828AshburyLane -27066.66 USD
+  Equity:Opening-Balances:Dispursements:TamiRussell:RealEstate:4828AshburyLane:Grantor:TimothyWest 27066.66 USD
+
+2016-02-01 * "Deed" "Grantor: Charles Russell Quit Deed to Grantee: Tami Russell of his intestancy interests of property 1/3 of moms half." #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:4828AshburyLane -27066.66 USD
+  Equity:Opening-Balances:Dispursements:TamiRussell:RealEstate:4828AshburyLane:Grantor:CharlesRussell 27066.66 USD
+
+2016-02-01 note Assets:Inventory:RealEstate:4828AshburyLane "Tim insisted that property taxes were not caught up, unlike his property.  So that value needs to be tracked back down and split amoungst us."
+2016-02-01 note Assets:Inventory:RealEstate:4828AshburyLane "Repayment of that isnt enough honestly, it put her in a terrible situation where liquidation of property was only recourse."
+2016-02-01 note Assets:Inventory:RealEstate:4828AshburyLane "I expect a lawsuit for damages to be forthcoming."
+2016-02-01 * "Deed" "Grantor: Intestancy Laws as Commonwealth law to Grantee: Tami Russell of all remaining interests solely." #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:4828AshburyLane -27066.68 USD
+  Equity:Opening-Balances:Dispursements:TamiRussell:RealEstate:4828AshburyLane:Grantor:Intestancy 27066.68 USD
+
+2016-10-11 * "4828AshburyLane" "Property Retitled, showing loss/gain over 2012 and closing out account" #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:4828AshburyLane 82000.00 USD
+  Assets:Inventory:RealEstate:4828AshburyLane -82000.00 USD
+2016-10-12 note Assets:Inventory:RealEstate:4828AshburyLane "Retitled to Tami Russell as sole owner" 
+2016-02-01 * "Deed" "Grantor: Tami Russell Quit Deed to Grantee: Timothy West of her intestancy interests of property." #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:6654EthanAllenLane -45166.66 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:RealEstate:6654EthanAllenLane:Grantor:TamiRussell 45166.66 USD
+
+2016-02-01 * "Deed" "Grantor: Charles Russell Quit Deed to Grantee: Timothy West of his intestancy interests of property." #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:6654EthanAllenLane -45166.66 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:RealEstate:6654EthanAllenLane:Grantor:CharlesRussell 45166.66 USD
+
+2016-02-01 note Assets:Inventory:RealEstate:6654EthanAllenLane "Tim insisted that property taxes were not caught up, unlike Tami at 4838 Ashbury Lane.  So that value needs to be tracked back down and split amoungst us."
+2016-02-01 note Assets:Inventory:RealEstate:6654EthanAllenLane "Repayment of that isnt enough honestly, it put her in a terrible situation where liquidation of property was only recourse."
+2016-02-01 note Assets:Inventory:RealEstate:6654EthanAllenLane "I expect a lawsuit for damages to be forthcoming."
+2016-02-01 * "Deed" "Grantor: Intestancy Laws as Commonwealth law to Grantee: Timothy West of all remaining interests solely." #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:6654EthanAllenLane -45166.68 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:RealEstate:6654EthanAllenLane:Grantor:Intestancy 45166.68 USD
+
+2016-10-11 * "6654EthanAllenLane" "Property Retitled, showing loss/gain over 2012 and closing out account" #REALESTATE #DISPURSEMENTS
+  Assets:Inventory:RealEstate:6654EthanAllenLane 82000.00 USD
+  Assets:Inventory:RealEstate:6654EthanAllenLane -82000.00 USD
+2016-10-12 note Assets:Inventory:RealEstate:6654EthanAllenLane "Retitled to Timothy West as sole owner" 

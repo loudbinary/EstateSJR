@@ -1,0 +1,185 @@
+pushtag #SALE_5538NewColonyDrive
+2016-10-11 * "5538NewColonyDrive" "Property sale" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow 149900.00 USD
+  Income:Estate:Inventory:RealEstate:VA:5538NewColonyDrive
+
+2016-10-11 * "ClosingCosts" "Seller Credit" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:SellerCredit -5245.63 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 5245.63 USD
+
+2016-10-11 * "ClosingCosts" "TaxServices" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:TaxServices -53.50 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 53.50 USD
+
+2016-10-11 * "ClosingCosts" "Commision JoAnne" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:Comissions -4497.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 4497.00 USD
+
+2016-10-11 * "ClosingCosts" "Commision Atkinson realty" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:Comissions -4497.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 4497.00 USD
+
+2016-10-11 * "ClosingCosts" "Recording Fees" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:Recording -149.90 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 149.90 USD
+
+2016-10-11 * "ClosingCosts" "Settlement Fee" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:SettlementFee -500.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 500.00 USD
+
+2016-10-11 * "ClosingCosts" "Courier Fee" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:CourierFee -50.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 50.00 USD
+
+2016-10-11 * "ClosingCosts" "StormWater through closing" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:StormWater -35.50 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 35.50 USD
+
+2016-10-11 * "ClosingCosts" "Termite Inspection" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:TermiteInspection -95.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 95.00 USD
+
+2016-10-11 * "ClosingCosts" "Deliquent property taxes through 2016-12-31" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:DeliquentTaxes -7575.84 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2012:Paid  1924.68 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2013:Paid  1602.50 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2014:Paid  1418.02 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015:Paid  1297.42 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016:Paid  1206.67 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2017:Paid 126.55 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2012 -1924.68 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2013 -1602.50 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2014 -1418.02 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2015 -1297.42 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2016 -1206.67 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:2017 -126.55 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Taxes:RemainingTaxes
+
+2016-10-11 * "ClosingCosts" "William B West Debt we had to pay for Patriot Computers" #REALESTATE #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:WilliamBWest:PatriotComputers 3000.00 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:WilliamWestDebt -3000.00 USD
+  Equity:Earnings:Current
+
+2016-10-11 * "ClosingCosts" "Record Lispendens Release" #REALESTATE #DISPURSEMENTS
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:ClosingCosts:ClerkOfCourts -21.00 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:LoanProcessing 21.00 USD
+
+2016-10-11 * "4828AshburyLane" "Proceeds directs to 2012-2013 COVB Property taxes" #REALESTATE #DISPURSEMENTS #DEBTS
+  ;checknumber 19224
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:4828AshburyLane:Taxes:2012:Paid -2414.43 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:4828AshburyLane:Taxes:2013:Paid -2263.26 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2013 2414.43 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:4828AshburyLane:Taxes:2012 2263.26 USD
+2016-10-11 * "5817WestHastingsArch" "Proceeds directs to 2012-2013 COVB Property taxes" #REALESTATE #DISPURSEMENTS #DEBTS
+  ;checknumber 19225
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:5817WestHastingsArch:Taxes:Taxes:2012:Paid -1430.03 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:5817WestHastingsArch:2013:Paid -1229.01
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2013 1430.03 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5817WestHastingsArch:Taxes:2012 1229.01 USD
+2016-10-11 * "5819WestHastingsArch" "Proceeds directs to 2012-2013 COVB Property taxes"  #REALESTATE #DISPURSEMENTS #DEBTS
+  ;checknumber 19226
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:5819WestHastingsArch:Taxes:2012:Paid -1359.88 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:5819WestHastingsArch:Taxes:2013:Paid -1244.05 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsArch:Taxes:2013 1359.88 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:5819WestHastingsArch:Taxes:2012 1244.05 USD
+2016-10-11 * "5538NewColonyDrive" "Proceeds directs to 2012-2013 COVB Property taxes" #REALESTATE #DISPURSEMENTS #DEBTS
+  ;checknumber 19227
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:760LakeEdwardDrive:2012:Taxes:Paid  -1400.44 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:760LakeEdwardDrive:2013:Taxes:Paid -1203.49
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2013 1400.44 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:760LakeEdwardDrive:Taxes:2012 1203.49 USD
+2016-10-11 * "1613ClarkAve" "Proceeds directs to 2012-2013 Columbiana Property taxes" #DEBTS
+  ;checknumber 19228
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:OH:1613ClarkAve:RealEstate:Taxes:Taxes:2017:Paid -3186.84 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:OH:1613ClarkAve:Taxes:Taxes:2018:Paid -1872.93 USD
+  Liabilities:Estate:Inventory:RealEstate:OH:1613ClarkAve:Taxes:2017 3186.84 USD
+  Liabilities:Estate:Inventory:RealEstate:OH:1613ClarkAve:Taxes:2018 1872.93 USD
+2016-10-11 * "4314MountainLeafCourt" "Proceeds directs to 2012-2013 COVB Property taxes" #REALESTATE #DISPURSEMENTS #DEBTS
+  ;checknumber 19228
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:Taxes:4314MountainLeafCourt:Taxes:2012:Paid -2837.71 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:Taxes:4314MountainLeafCourt:Taxes:2013:Paid -2561.27 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2013 2837.71 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:4314MountainLeafCourt:Taxes:2012 2561.27 USD
+2016-10-11 * "109PennsylvaniaAve" "Proceeds directs to 2012-2013 COVB Property taxes" #REALESTATE #DISPURSEMENTS #DEBTS
+  ;checknumber 19229
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:109PennsylvaniaAve:Taxes:2012:Paid -4333.80 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:109PennsylvaniaAve:Taxes:2013:Paid -4542.78 USD
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:VA:RealEstate:109PennsylvaniaAve:Taxes:2014:Paid -2921.30 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2013 4333.80 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2012 4542.78 USD
+  Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2012 2921.30 USD
+2016-10-11 * "MaryMoore" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
+  Expenses:Estate:Debts:Loans:MaryMoore
+  Liabilities:Estate:Debts:Loans:MaryMoore -1390.00 USD
+2016-10-11 close Liabilities:Estate:Debts:Loans:MaryMoore
+2016-10-11 close Liabilities:Estate:Debts:Loans:MaryMoore:Paid
+
+2016-10-11 * "AlanWhite" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
+  Liabilities:Estate:Debts:Loans:AlanWhite 800.00 USD
+  Expenses:Estate:Dispursements:AlanWhite
+2016-10-11 close Liabilities:Estate:Debts:Loans:AlanWhite
+2016-10-11 close Liabilities:Estate:Debts:Loans:AlanWhite:Paid
+
+2016-10-11 * "JohnMoore" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
+  Liabilities:Estate:Debts:Loans:JohnMoore 6240.00 USD
+  Expenses:Estate:Dispursements:JohnMoore
+2016-10-11 close Liabilities:Estate:Debts:Loans:JohnMoore
+2016-10-11 close Liabilities:Estate:Debts:Loans:JohnMoore:Paid
+
+2016-10-11 * "TimothyWest" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
+  Liabilities:Estate:Debts:Loans:TimothyWest 4200.0 USD
+  Expenses:Estate:Dispursements:TimothyWest
+2016-10-11 close Liabilities:Estate:Debts:Loans:TimothyWest
+2016-10-11 close Liabilities:Estate:Debts:Loans:TimothyWest:Paid
+
+2016-10-06 * "CharlesRussell-Check" "Check cut and received by Charles Russell" #DISPURSEMENTS
+  Equity:Opening-Balances:Dispursements:CharlesRussell:RealEstate:5538NewColonyDrive:Cash 25221.22 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds -25221.22 USD
+2016-10-11 * "TimothyWest-Check" "Check cut and received by Timothy West" #DISPURSEMENTS
+  Equity:Opening-Balances:Dispursements:TimothyWest:RealEstate:5538NewColonyDrive:Cash 12610.61 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds -12610.61 USD
+2016-10-11 * "TamiRussell-Judgement-Payoff-Suntrust" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:Suntrust 13161.00 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -13161.00 USD
+2016-10-11 * "TamiRussell-Judgement-Payoff-DeptOfEducation" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:DeptOfEducation 11796.92 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -11796.92 USD
+2016-10-11 * "TamiRussell-Judgement-Payoff-DrZeno" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:DrZeno 3500.00 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -3500.00 USD
+2016-10-11 * "TamiRussell-Judgement-Payoff-CityOfVirginiaBeach" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:CityOfVirginiaBeach 607.18 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -607.18 USD
+2016-10-11 * "TamiRussell-JudgementRecording" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:Recording 42.00 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -42.00 USD
+2016-10-11 * "TamiRussell-Courier" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:Courier 17.50 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -17.50 USD
+
+2016-10-11 * "TimothyWest-Judgement-Payoff" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TimothyWest:GreatSeneca 10000.00 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds -10000.00 USD
+2016-10-11 * "TimothyWestTimothyWest-JudgementRecording" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TimothyWest:Recording 42.00 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -42.00 USD
+2016-10-11 * "TimothyWest-Courier" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
+  Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TimothyWest:Courier 17.50 USD
+  Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -17.50 USD
+2016-10-11 * "5538NewColonyDrive" "Property Sold, showing loss/gain over 2012 and closing out account" #REALESTATE #INTESTATE #PROBATE
+  Income:Estate:Beneficiaries:CharlesRussell:Investment:5538NewColonyDrive:Improvements:Assigned -35200.00 USD
+  Equity:Opening-Balances:Dispursements:CharlesRussell:RealEstate:5538NewColonyDrive 35200.00
+  Equity:Opening-Balances:Dispursements:CharlesRussell:RealEstate:5538NewColonyDrive:CapitalImprovements:5538NewColonyDrive:Gains
+  ;Difference of Intestancy 2012 value to Charles as he was the owner at that time.
+
+2016-10-12 note Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive "Transfered sale value to assessment value a negative represents gains since 2012 in value" 
+2016-10-12 note Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive "Improvement proceeds applied to Charles Russell" 
+2016-10-12 note Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive "This is the only property that increased in value of any we'd owned at the time" 
+2016-10-12 note Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive "Survey of accessmenets of like units, middle of row, 2 bedroom where possible, atleast in parity of accessment leading up to review and if equal - None showed increases" 
+2016-10-12 note Liabilities:Estate:Beneficiaries:CharlesRussell:Investment:5538NewColonyDrive:Improvements:Assigned "Transfered sale value to assessment value a negative represents gains since 2012 in value" 
+2016-10-12 note Liabilities:Estate:Beneficiaries:CharlesRussell:Investment:5538NewColonyDrive:Improvements:Assigned "Improvement proceeds applied to Charles Russell" 
+2016-10-12 note Liabilities:Estate:Beneficiaries:CharlesRussell:Investment:5538NewColonyDrive:Improvements:Assigned "This is the only property that increased in value of any we'd owned at the time" 
+2016-10-12 note Liabilities:Estate:Beneficiaries:CharlesRussell:Investment:5538NewColonyDrive:Improvements:Assigned "Survey of accessmenets of like units, middle of row, 2 bedroom where possible, atleast in parity of accessment leading up to review and if equal - None showed increases" 
+2016-10-12 * "EstateClosing" "All accounted" #CLOSED
+2016-10-12 close Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive
+poptag #SALE_5538NewColonyDrive
