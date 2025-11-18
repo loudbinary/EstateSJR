@@ -734,15 +734,31 @@ Based on complete analysis of all administrative entries, total administrator co
 
 ## DOCUMENTATION STANDARDS
 
-Every administrative entry in this log includes:
-1. **Date** of work performed
-2. **Hours** invested (shown as USD amounts in Beancount)
-3. **Mileage costs** when applicable (negative USD amounts)
-4. **Detailed narrative** describing work performed
-5. **Property/account** affected when relevant
-6. **Check numbers** for payments made
-7. **Confirmation numbers** for transactions
-8. **Account numbers** for utilities and services
+Every administrative entry in this log follows a consistent format:
+
+**Entry Format:** `**YYYY-MM-DD** (Time: X hours / Amount: $Y[, Mileage: $Z]): Description`
+
+Where:
+- **Date:** YYYY-MM-DD format for all work performed
+- **Time:** Actual hours invested in the activity
+- **Amount:** Compensation at $60/hour flat rate (Amount = Time × $60)
+- **Mileage:** Reimbursable mileage costs when applicable
+- **Description:** Detailed narrative of work performed
+
+**Additional Documentation Includes:**
+- Property/account affected when relevant
+- Check numbers for payments made
+- Confirmation numbers for transactions  
+- Account numbers for utilities and services
+- Names of individuals/companies involved
+- Specific addresses and property identifiers
+
+**Calculation Methodology:**
+All compensation calculations use a **flat rate of $60.00/hour** for the entire administration period (October 2012 - August 2019). This rate was applied consistently regardless of:
+- Time period
+- Type of work performed  
+- Complexity of task
+- Day of week or time of day
 
 This comprehensive documentation provides complete transparency and accountability for all estate administrative activities over the 7-year period from qualification through active management.
 
