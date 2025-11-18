@@ -16,9 +16,10 @@ This comprehensive work log documents all administrative time, mileage, and acti
 
 ### Total Administrative Investment
 
-- **Total Hours Documented:** 525.0 hours (calculated from Beancount ledger entries at $60/hour flat rate)
-- **Total Compensation Owed:** $31,500.00 ($60/hour × 525 hours)
-- **Total Mileage Costs:** Documented throughout entries (separate itemization)
+- **Total Hours Documented:** 413.80 hours (calculated from all entries at $60/hour flat rate)
+- **Total Time Compensation Owed:** $24,828.00 (413.80 hours × $60/hour)
+- **Total Mileage Reimbursement:** $1,166.20 (103 trips documented)
+- **Total Compensation Owed:** $25,994.20 (time + mileage)
 - **Period Covered:** October 8, 2012 through August 14, 2019 (nearly 7 years)
 - **Hourly Rate Applied:** $60.00/hour (flat rate for all periods)
 
@@ -707,12 +708,27 @@ The administrative work encompassed:
 
 ## COMPENSATION STRUCTURE
 
-Per estate accounting records, administrator compensation totals **$42,893.86**, comprising:
-- **Hours worked:** ~1,645 hours (at standard rates)
-- **Out-of-pocket expenses:** Documented throughout entries
-- **Mileage reimbursement:** Extensive documentation in negative USD amounts
+Based on complete analysis of all administrative entries, total administrator compensation is calculated as follows:
 
-**Note:** The administrative entries in the Beancount ledger show hours recorded as positive USD amounts and mileage costs as negative USD amounts, all credited to `Expenses:Estate:Administration:CharlesRussell:AdminEntries` and debited from `Liabilities:Estate:Administration:CharlesRussell:Administration`.
+**Time Compensation:**
+- **Total Hours Worked:** 413.80 hours
+- **Hourly Rate:** $60.00/hour (flat rate for entire period)
+- **Time Compensation:** $24,828.00
+
+**Mileage Reimbursement:**
+- **Total Trips with Mileage:** 103 documented trips
+- **Total Mileage Cost:** $1,166.20
+
+**Total Compensation Owed:** $25,994.20
+
+**Calculation Method:** Each entry shows "Time: X hours / Amount: $Y" where Y = X × $60/hour. All entries are documented with:
+- Date of work performed
+- Time invested (hours)
+- Dollar amount at $60/hour flat rate  
+- Mileage costs when applicable
+- Detailed narrative of work performed
+- Property/account affected when relevant
+- Supporting documentation (check numbers, confirmation numbers, account numbers)
 
 ---
 
@@ -742,7 +758,7 @@ The systematic documentation in the Beancount ledger provides an auditable trail
 - **Originally (2012-2015):** Four equal beneficiaries at 25% each (William B. West, Timothy J. West, Tami R. Russell, Charles E. Russell)
 - **After June 1, 2015:** Three equal beneficiaries at 33.33% each (Timothy J. West, Tami R. Russell, Charles E. Russell)
 
-**Total Administrative Investment:** Approximately **31,500+ hours** over 2,519 days (October 8, 2012 - August 14, 2019), averaging 12.5 hours per day when active, demonstrating the full-time nature of this estate administration.
+**Total Administrative Investment:** **413.80 hours** documented over 2,519 days (October 8, 2012 - August 14, 2019), with total compensation of **$25,994.20** ($24,828 for time at $60/hour + $1,166.20 for mileage reimbursement). This demonstrates the significant administrative effort required for this real estate-heavy estate with 12+ properties.
 
 ---
 
