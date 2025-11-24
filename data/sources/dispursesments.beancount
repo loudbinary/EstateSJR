@@ -1,0 +1,48 @@
+; Timothy Wesrt Perssonal Inventory recieved from storage.ss
+
+2013-07-27 * "TimothyWest" "Dispursement of Dining room hutch / China Cabinent from SJR home at 4314 Mountainleaf Court" #INVENTORY #DISPUTE
+  Equity:Opening-Balances:Dispursements:TimothyWest:Personal:ChinaCabinent 500.00 USD
+  Assets:Inventory:Personal:ChinaCabinent -500.00 USD
+2013-07-27 note Assets:Inventory:Personal:ChinaCaninent "Rented UHAUL for self on Estate, offered no one else despite just down the road"
+
+2012-10-06 * "EndTables" "End Tables from SJR home at 4314 Mountainleaf Court" #INVENTORY #DISPUTE
+  Income:Estate:Inventory:Personal:EndTables -300.00 USD
+  Assets:Inventory:Personal:EndTables 300.00 USD
+
+2013-07-27 * "TimothyWest" "Dispursement of End Tables from SJR home at 4314 Mountainleaf Court" #INVENTORY #DISPUTE
+  Equity:Opening-Balances:Dispursements:TimothyWest:Personal:EndTables 300.00 USD
+  Assets:Inventory:Personal:EndTables -300.00 USD
+2013-07-27 note Assets:Inventory:Personal:EndTables "Rented UHAUL for self on Estate, offered no one else despite just down the road"
+
+2013-07-27 * "TimothyWest" "Dispursement of Pictures x2 from SJR home at 4314 Mountainleaf Court" #INVENTORY #DISPUTE
+  Assets:Inventory:Personal:PicturesSet2 -250.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:Personal:PicturesSet2 250.00 USD
+2013-07-27 note Assets:Inventory:Personal:PicturesSet2 "Rented UHAUL for self on Estate, offered no one else despite just down the road"
+
+
+;  Cemetary plots
+
+2016-11-03 * "MaryMoore" "Cemetary plot transfered, with money order for recording" #DISPURSEMENTS
+  Assets:CemeteryPlots:Springhill:Plot4 -102.05
+  Equity:Opening-Balances:Dispursements:MaryMoore:CemeteryPlots:Springhill:Plot4 102.05 USD
+
+2016-11-03 * "MaryMoore" "Cemetary plot transfered, with money order for recording" #DISPURSEMENTS
+  Assets:CemeteryPlots:Springhill:Plot3 -102.05
+  Equity:Opening-Balances:Dispursements:MaryMoore:CemeteryPlots:Springhill:Plot3 102.05 USD
+
+
+2016-11-17 * "TimothyWest" "Cemetary plot dispursed" #DISPURSEMENTS
+  Assets:CemeteryPlots:Springhill:Plot11 -102.05 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:Springhill:Plot11 102.05 USD
+
+2016-11-17 * "TimothyWest" "Cemetary plot dispursed" #DISPURSEMENTS
+  Assets:CemeteryPlots:Springhill:Plot10 -102.05 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:Springhill:Plot10 102.05 USD
+
+2016-11-17 * "TimothyWest" "Cemetary plot dispursed" #DISPURSEMENTS
+  Assets:CemeteryPlots:Springhill:Plot9 -102.05 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:Springhill:Plot9  102.05 USD
+  
+2016-11-17 * "TimothyWest" "Plot dispursed" #DISPURSEMENTS
+  Assets:CemeteryPlots:ForestLawn:Plot1 -900.00 USD
+  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:CemetaryPlot:ForestLawn:Plot1 900.0 USD

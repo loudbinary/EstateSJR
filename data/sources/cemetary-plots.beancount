@@ -1,125 +1,110 @@
-1935-01-20 open Assets:Inventory:CemeteryPlots:VA
-1935-01-20 open Assets:Inventory:CemeteryPlots:VA:Plot1
-1935-01-20 open Assets:Inventory:CemeteryPlots:VA:Plot2
-2016-11-17 * "TimothyWest" "Plot 1"
+1935-01-20 open Assets:CemeteryPlots:VA
+1935-01-20 open Assets:CemeteryPlots:VA:Plot1
+1935-01-20 open Assets:CemeteryPlots:VA:Plot2
+2016-11-17 * "TimothyWest" "Plot 1" #INITIAL_INVENTORY
   ;description "Forest Lawn Cemetary - Norfolk, V, 23505, (Block D, L90)"
   ;beneficiary TimothyWest
   ;block D-L-90
-  Income:Estate:Inventory:CemeteryPlots:ForestLawn:Plot1 -900.00 USD
-  Assets:Inventory:CemeteryPlots:ForestLawn:Plot1 900.00 USD
+  Equity:Opening-Balances:Inventory:CemeteryPlots:ForestLawn:Plot1 -900.00 USD
+  Assets:CemeteryPlots:ForestLawn:Plot1 900.00 USD
 
-2016-11-17 * "TimothyWest" "Plot dispursed" #DISPURSEMENTS
-  Assets:Inventory:CemeteryPlots:ForestLawn:Plot1 -900.00 USD
-  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:CemetaryPlot:ForestLawn:Plot1 900.0 USD
-2016-11-17 document Assets:Inventory:CemeteryPlots:ForestLawn:Plot1 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
-2022-11-17 * "TamiRussell" "Plot 2"
+;2016-11-17 document Assets:CemeteryPlots:ForestLawn:Plot1 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+2022-11-17 * "TamiRussell" "Plot 2" #INITIAL_INVENTORY
   ;description "Forest Lawn Cemetary - Norfolk, V, 23505, (Block D, L90)"
   ;description "Forest Lawn Cemetary - Norfolk, VQ, 23505, (Block D, L90)"
   ;beneficiary TamiRussell
   ;block D-L90
-  Income:Estate:Inventory:CemeteryPlots:ForestLawn:Plot2 -900.00 USD
-  Assets:Inventory:CemeteryPlots:ForestLawn:Plot2 900.00 USD
+  Equity:Opening-Balances:Inventory:CemeteryPlots:ForestLawn:Plot2 -900.00 USD
+  Assets:CemeteryPlots:ForestLawn:Plot2 900.00 USD
 
-2022-11-17 note Assets:Inventory:CemeteryPlots:ForestLawn:Plot2 "Puportedly dispursed with transfered on this date by Timothy West to Tami Russell She has not received any communications about transfer or title.  Worth noting she's had stable address for couple years now."
+2022-11-17 note Assets:CemeteryPlots:ForestLawn:Plot2 "Puportedly dispursed with transfered on this date by Timothy West to Tami Russell She has not received any communications about transfer or title.  Worth noting she's had stable address for couple years now."
 2022-11-17 note Liabilities:Estate:Inventory:CemeteryPlots:ForestLawn:Plot2 "Puportedly dispursed with transfered on this date by Timothy West to Tami Russell She has not received any communications about transfer or title.  Worth noting she's had stable address for couple years now."
-2016-11-17 document Assets:Inventory:CemeteryPlots:ForestLawn:Plot2  "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
-2016-11-17 document Liabilities:Estate:Inventory:CemeteryPlots:ForestLawn:Plot2  "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot2
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot3
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot4
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot5
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot6
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot9
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot10
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot11
-1935-01-20 open Assets:Inventory:CemeteryPlots:OH:Plot12
-2016-11-17 * "TamiRussell" "Expected beneficiary - Plot 2" #INVENTORY
+;2016-11-17 document Assets:CemeteryPlots:ForestLawn:Plot2  "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+;2016-11-17 document Liabilities:Estate:Inventory:CemeteryPlots:ForestLawn:Plot2  "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+1935-01-20 open Assets:CemeteryPlots:OH:Plot2
+1935-01-20 open Assets:CemeteryPlots:OH:Plot3
+1935-01-20 open Assets:CemeteryPlots:OH:Plot4
+1935-01-20 open Assets:CemeteryPlots:OH:Plot5
+1935-01-20 open Assets:CemeteryPlots:OH:Plot6
+1935-01-20 open Assets:CemeteryPlots:OH:Plot9
+1935-01-20 open Assets:CemeteryPlots:OH:Plot10
+1935-01-20 open Assets:CemeteryPlots:OH:Plot11
+1935-01-20 open Assets:CemeteryPlots:OH:Plot12
+2016-11-17 * "TamiRussell" "Expected beneficiary - Plot 2" #INITIAL_INVENTORY
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary TamiRussell
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot2 -127.50 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot2  127.50
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot2 -127.50 USD
+  Assets:CemeteryPlots:Springhill:Plot2  127.50
 
-2016-11-17 document Assets:Inventory:CemeteryPlots:Springhill:Plot2 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
-2012-10-06 * "MaryMoore" "Plot 3" #INVENTORY
+;2016-11-17 document Assets:CemeteryPlots:Springhill:Plot2 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+2012-10-06 * "MaryMoore" "Plot 3" #INITIAL_INVENTORY
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary MaryMoore
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot3 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot3
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot3 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot3 102.05 USD
 
-2016-11-03 * "MaryMoore" "Cemetary plot transfered, with money order for recording" #DISPURSEMENTS
-  Assets:Inventory:CemeteryPlots:Springhill:Plot3 -102.05
-  Equity:Opening-Balances:Dispursements:MaryMoore:CemeteryPlots:Springhill:Plot3 102.05 USD
-2012-10-06 * "MaryMoore" "Plot 4" #INVENTORY
+
+2012-10-06 * "MaryMoore" "Plot 4" #INITIAL_INVENTORY
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary MaryMoore
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot4 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot4
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot4 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot4 102.05 USD
 
-2016-11-03 * "MaryMoore" "Cemetary plot transfered, with money order for recording" #DISPURSEMENTS
-  Assets:Inventory:CemeteryPlots:Springhill:Plot4 -102.05
-  Equity:Opening-Balances:Dispursements:MaryMoore:CemeteryPlots:Springhill:Plot4 102.05 USD
-2012-10-06 * "TamiRussell" "Plot 5 - Cemetary plot claimed to be transfered, but never recieved any correspondence for claim" #INVENTORY #DISPUTES
+2012-10-06 * "TamiRussell" "Plot 5 - Cemetary plot claimed to be transfered, but never recieved any correspondence for claim" #INITIAL_INVENTORY #DISPUTES
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary TamiRussell
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot5 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot5 102.05 USD
-2016-11-17 document Assets:Inventory:CemeteryPlots:Springhill:Plot5 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot5 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot5 102.05 USD
+;2016-11-17 document Assets:CemeteryPlots:Springhill:Plot5 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
 
-2016-11-17 * "TamiRussell" "Plot 6 - Cemetary plot claimed to be transfered, but never recieved any correspondence for claim" #INVENTORY #DISPUTES
+2016-11-17 * "TamiRussell" "Plot 6 - Cemetary plot claimed to be transfered, but never recieved any correspondence for claim" #INITIAL_INVENTORY #DISPUTES
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary TamiRussell
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot6 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot6 102.05
-2016-11-17 document Assets:Inventory:CemeteryPlots:Springhill:Plot6 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot6 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot6 102.05
+;2016-11-17 document Assets:CemeteryPlots:Springhill:Plot6 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
 
-2016-11-17 * "TimothyWest" "Plot 9" #INVENTORY
+2016-11-17 * "TimothyWest" "Plot 9" #INITIAL_INVENTORY
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary TimothyWest
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot9 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot9 102.05 USD
-2016-11-17 document  Assets:Inventory:CemeteryPlots:Springhill:Plot9 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot9 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot9 102.05 USD
+;2016-11-17 document  Assets:CemeteryPlots:Springhill:Plot9 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
 
-2016-11-17 * "TimothyWest" "Cemetary plot dispursed" #DISPURSEMENTS
-  Assets:Inventory:CemeteryPlots:Springhill:Plot9 -102.05 USD
-  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:Springhill:Plot9  102.05 USD
-2012-10-06 * "TimothyWest" "Plot 10" #INVENTORY
+
+2012-10-06 * "TimothyWest" "Plot 10" #INITIAL_INVENTORY
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary TimothyWest
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot10 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot10 102.05 USD
-2016-11-17 document Assets:Inventory:CemeteryPlots:Springhill:Plot10 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot10 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot10 102.05 USD
+;2016-11-17 document Assets:CemeteryPlots:Springhill:Plot10 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
 
-2016-11-17 * "TimothyWest" "Cemetary plot dispursed" #DISPURSEMENTS
-  Assets:Inventory:CemeteryPlots:Springhill:Plot10 -102.05 USD
-  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:Springhill:Plot10 102.05 USD
-2012-10-06 * "SJR" "Plot 11" #INVENTORY
+
+2012-10-06 * "SJR" "Plot 11" #INITIAL_INVENTORY
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary TimothyWest
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot11 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot11 102.05 USD
-2016-11-17 document Assets:Inventory:CemeteryPlots:Springhill:Plot11 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot11 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot11 102.05 USD
+;2016-11-17 document Assets:CemeteryPlots:Springhill:Plot11 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
 
-2016-11-17 * "TimothyWest" "Cemetary plot dispursed" #DISPURSEMENTS
-  Assets:Inventory:CemeteryPlots:Springhill:Plot11 -102.05 USD
-  Equity:Opening-Balances:Dispursements:TimothyWest:CemeteryPlots:Springhill:Plot11 102.05 USD
-2016-11-17 * "CharlesRussell" "Plot 12" #INVENTORY #DISPUTES
+2016-11-17 * "CharlesRussell" "Plot 12" #INITIAL_INVENTORY #DISPUTES
   ;description "Springhill Cemetary - 1301 10th St., Wellsville, OH 43968"
   ;beneficiary CharlesRussell
   ;section 13a-Lot22
-  Income:Estate:Inventory:CemeteryPlots:Springhill:Plot12 -102.05 USD
-  Assets:Inventory:CemeteryPlots:Springhill:Plot12
-2016-11-17 document Liabilities:Estate:Inventory:CemeteryPlots:Springhill:Plot12 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
-2016-11-17 document Assets:Inventory:CemeteryPlots:OH:Plot12 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+  Equity:Opening-Balances:Inventory:CemeteryPlots:Springhill:Plot12 -102.05 USD
+  Assets:CemeteryPlots:Springhill:Plot12 102.05 USD
+  
+;2016-11-17 document Liabilities:Estate:Inventory:CemeteryPlots:Springhill:Plot12 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
+;2016-11-17 document Assets:CemeteryPlots:OH:Plot12 "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\inventory\\personal\\Tims inventory of dispursements 2023.jpg"
 
-2016-11-17 note Assets:Inventory:CemeteryPlots:Springhill:Plot12 "Never claimed, no communications, and division is unequal.  Sell them."
-2016-11-17 note Assets:Inventory:CemeteryPlots:Springhill:Plot12 "Frankly its BS the division here of things, you know I've got a wife Tim and leave you leave me ONE!!!"
-2016-11-17 note Assets:Inventory:CemeteryPlots:Springhill:Plot12 "I want them all sold."
-2016-11-17 note Assets:Inventory:CemeteryPlots:Springhill:Plot12 "Yet again you show your ass and utter contempt and personal bias against me."
+2016-11-17 note Assets:CemeteryPlots:Springhill:Plot12 "Never claimed, no communications, and division is unequal.  Sell them."
+2016-11-17 note Assets:CemeteryPlots:Springhill:Plot12 "Frankly its BS the division here of things, you know I've got a wife Tim and leave you leave me ONE!!!"
+2016-11-17 note Assets:CemeteryPlots:Springhill:Plot12 "Yet again you show your ass and utter contempt and personal bias against me."

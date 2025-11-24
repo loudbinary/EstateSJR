@@ -1,0 +1,13 @@
+; Saved queries for Fava – Initial Inventory
+; Include this file from your master .beancount to expose in Fava:
+; include "SJR/reports/queries.beancount"
+
+1970-01-01 query "Initial Inventory - Accounts" "SELECT account, sum(position) WHERE 'INITIAL_INVENTORY' IN tags AND account ~ '^Assets:' GROUP BY account ORDER BY account"
+
+1970-01-01 query "Initial Inventory - Total" "SELECT 'TOTAL' AS label, sum(position) WHERE 'INITIAL_INVENTORY' IN tags AND account ~ '^Assets:'"
+
+1970-01-01 query "Initial Inventory - Real Estate Total" "SELECT 'Real Estate' AS category, sum(position) WHERE 'INITIAL_INVENTORY' IN tags AND account ~ '^Assets:RealEstate:'"
+
+1970-01-01 query "Initial Inventory - Cemetery Plots Total" "SELECT 'Cemetery Plots' AS category, sum(position) WHERE 'INITIAL_INVENTORY' IN tags AND account ~ '^Assets:CemeteryPlots:'"
+
+1970-01-01 query "Initial Inventory - Personal Inventory Total" "SELECT 'Personal Inventory' AS category, sum(position) WHERE 'INITIAL_INVENTORY' IN tags AND account ~ '^Assets:Personal:'"

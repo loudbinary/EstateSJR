@@ -110,27 +110,27 @@ pushtag #SALE_5538NewColonyDrive
   Liabilities:Estate:Inventory:RealEstate:VA:109PennsylvaniaAve:Taxes:2012 2921.30 USD
 2016-10-11 * "MaryMoore" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
   Expenses:Estate:Debts:Loans:MaryMoore
-  Liabilities:Estate:Debts:Loans:MaryMoore -1390.00 USD
-2016-10-11 close Liabilities:Estate:Debts:Loans:MaryMoore
-2016-10-11 close Liabilities:Estate:Debts:Loans:MaryMoore:Paid
+  Liabilities:Estate:Loans:Personal:MaryMoore 1390.00 USD
+2016-10-11 close Liabilities:Estate:Loans:Personal:MaryMoore
+2016-10-11 close Liabilities:Estate:Loans:Personal:MaryMoore:Paid
 
 2016-10-11 * "AlanWhite" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
-  Liabilities:Estate:Debts:Loans:AlanWhite 800.00 USD
+  Liabilities:Estate:Loans:Personal:AlanWhite 800.00 USD
   Expenses:Estate:Dispursements:AlanWhite
-2016-10-11 close Liabilities:Estate:Debts:Loans:AlanWhite
-2016-10-11 close Liabilities:Estate:Debts:Loans:AlanWhite:Paid
+2016-10-11 close Liabilities:Estate:Loans:Personal:AlanWhite
+2016-10-11 close Liabilities:Estate:Loans:Personal:AlanWhite:Paid
 
 2016-10-11 * "JohnMoore" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
-  Liabilities:Estate:Debts:Loans:JohnMoore 6240.00 USD
+  Liabilities:Estate:Loans:Personal:JohnMoore 6240.00 USD
   Expenses:Estate:Dispursements:JohnMoore
-2016-10-11 close Liabilities:Estate:Debts:Loans:JohnMoore
-2016-10-11 close Liabilities:Estate:Debts:Loans:JohnMoore:Paid
+2016-10-11 close Liabilities:Estate:Loans:Personal:JohnMoore
+2016-10-11 close Liabilities:Estate:Loans:Personal:JohnMoore:Paid
 
 2016-10-11 * "TimothyWest" "Repayment of personal loan" #REALESTATE #DISPURSEMENTS #DEBTS
-  Liabilities:Estate:Debts:Loans:TimothyWest 4200.0 USD
+  Liabilities:Estate:Loans:Personal:TimothyWest 4200.0 USD
   Expenses:Estate:Dispursements:TimothyWest
-2016-10-11 close Liabilities:Estate:Debts:Loans:TimothyWest
-2016-10-11 close Liabilities:Estate:Debts:Loans:TimothyWest:Paid
+2016-10-11 close Liabilities:Estate:Loans:Personal:TimothyWest
+2016-10-11 close Liabilities:Estate:Loans:Personal:TimothyWest:Paid
 
 2016-10-06 * "CharlesRussell-Check" "Check cut and received by Charles Russell" #DISPURSEMENTS
   Equity:Opening-Balances:Dispursements:CharlesRussell:RealEstate:5538NewColonyDrive:Cash 25221.22 USD
@@ -156,6 +156,14 @@ pushtag #SALE_5538NewColonyDrive
 2016-10-11 * "TamiRussell-Courier" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
   Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TamiRussell:Courier 17.50 USD
   Assets:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Sale:Escrow:Proceeds  -17.50 USD
+
+2016-10-12 open Liabilities:Estate:Beneficiaries:TamiRussell:Distributions:Judgements:PaidAtClosing USD
+2016-10-12 open Liabilities:Estate:Beneficiaries:TimothyWest:Distributions:Judgements:PaidAtClosing USD
+2016-10-12 open Equity:Opening-Balances:Beneficiaries:JudgementsAllocated USD
+2016-10-12 * "Judgement Allocation" "Set liabilities for beneficiary judgments paid at closing" #JUDGEMENT_DISTRIBUTION #SALE_5538NewColonyDrive
+  Liabilities:Estate:Beneficiaries:TamiRussell:Distributions:Judgements:PaidAtClosing -29124.60 USD  ; Suntrust 13161.00 + DeptOfEducation 11796.92 + DrZeno 3500.00 + CityOfVirginiaBeach 607.18 + Recording 42.00 + Courier 17.50
+  Liabilities:Estate:Beneficiaries:TimothyWest:Distributions:Judgements:PaidAtClosing -10059.50 USD   ; GreatSeneca 10000.00 + Recording 42.00 + Courier 17.50
+  Equity:Opening-Balances:Beneficiaries:JudgementsAllocated 39184.10 USD
 
 2016-10-11 * "TimothyWest-Judgement-Payoff" "Judgements requiring payment for title transfer/sale" #DISPURSEMENTS
   Expenses:Estate:Inventory:RealEstate:VA:5538NewColonyDrive:Judgements:TimothyWest:GreatSeneca 10000.00 USD

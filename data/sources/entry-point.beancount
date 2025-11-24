@@ -1,21 +1,40 @@
 option "title" "Estate Sarah Jane Russell"
 option "operating_currency" "USD"
-option "documents" "Z:\\\\_FinalAccountingConfigs\\\\_accounting\\\\sjr\\\\documents"
+;option "documents" "Z:\\\\_FinalAccountingConfigs\\\\_accounting\\\\sjr\\\\documents"
 plugin "beancount.plugins.auto_accounts"
 
 2012-10-06 custom "fava-option" "auto-reload" "true"
 2012-10-06 custom "fava-option" "show-accounts-with-zero-balance" "false"
 ;includes
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\5538NewColonyDrive-property-sales.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\admin-entries.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\banking-transactions.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\beneficiary-judgements.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\cemetary-plots.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\charles-russell-needs-reimbursement.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\debts.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\personal-inventory.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\personal-loans.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\property-taxes.beancount"
+
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\admin-entries.beancount"
+
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\beneficiary-judgements.beancount"
+
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\charles-russell-needs-reimbursement.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\debts.beancount"
+
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\personal-loans.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\realestate-transfers.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\timothy-west-expenses.beancount"
+;include  "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\timothy-west-estate-transactions.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\charles-russell-needs-reimbursement.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\admin-entries.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\personal-loans.beancount"
+;include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\5538NewColonyDrive-property-sales.beancount"
+
+2012-11-08 * "" "Checking Opening Deposit" #INTIAL_INVENTORY
+    importid: "555dec17-c8b5-4413-b08c-54e0b04a0cb5"
+    Equity:Opening-Balances:Banking -2000.00 USD
+    Assets:Banking:Wellsfargo
+2012-11-08 note Assets:Banking:Wellsfargo "SJR Banking balance at death"
+
+
 include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\real-estate.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\realestate-transfers.beancount"
-include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\timothy-west-expenses.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\personal-inventory.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\cemetary-plots.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\queries.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\debts.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\property-taxes.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\sdata\\\\sources\\\\realestate-transfers.beancount"
+include "C:\\\\Users\\\\charl\\\\AI\\\\EstateLawyer\\\\SJR\\\\data\\\\sources\\\\banking-transactions.beancount"

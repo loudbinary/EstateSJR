@@ -1,111 +1,113 @@
 
 
-; 5800 West Hastings Arch Court Statement
-1935-01-20 ! "SJR" "Estate opening balances for 5808 West Hastings Arch" #SJR_DEBTS #REALESTATE
-  Assets:Inventory:RealEstate:VA:5800WestHastingsCourt 85900.00 USD
-  Liabilities:Estate:Inventory:RealEstate:VA:5800WestHastingsCourt:Mortgage -88109.28 USD
-  Equity:Opening-Balances:RealEstate:VA:5800WestHastingsCourt:GainsAndLosses
+; 5800 West Hastings Court Opening Balances
+1935-01-20 ! "SJR" "Estate opening balances for 5800 West Hastings Court" #SJR_DEBTS #REALESTATE
+  Liabilities:Estate:Mortgages:5800WestHastingsCourt   -88109.28 USD
+  Equity:Opening-Balances:Liens:RealEstate:VA:Mortgages:5800WestHastingsCourt   88109.28 USD
 
-; 5808 West Hastings Arch Statement
+; 5808 West Hastings Arch Opening Balances
 1935-01-20 ! "SJR" "Estate opening balances for 5808 West Hastings Arch" #SJR_DEBTS #REALESTATE
-  Assets:Inventory:RealEstate:VA:5808WestHastingsArch 85900.00 USD
-  Liabilities:Estate:Inventory:RealEstate:VA:5808WestHastingsArch:Mortgage -88109.28 USD
-  Equity:Opening-Balances:RealEstate:VA:5800W5808WestHastingsArchestHastingsCourt:GainsAndLosses
+  Liabilities:Estate:Mortgages:5808WestHastingsArch    -88109.28 USD
+  Equity:Opening-Balances:Liens:RealEstate:VA:Mortgage:5808WestHastingsArch     88109.28 USD
+
 ;BugsNoMore Final Bill
-2012-11-30 open Liabilities:Estate:Debts:Services:BugsNoMore
-2012-11-30 pad Liabilities:Estate:Debts:Services:BugsNoMore Equity:Opening-Balances:Liens:Services:BugsNoMore
-2012-12-01 balance Liabilities:Estate:Debts:Services:BugsNoMore -95.00 USD
+2012-11-30 open Liabilities:Estate:Services:BugsNoMore
+2012-11-30 pad Liabilities:Estate:Services:BugsNoMore Equity:Opening-Balances:Liens:Services:BugsNoMore
+2012-12-01 balance Liabilities:Estate:Services:BugsNoMore -95.00 USD
 
 ;DirectTV Final Bill
-2012-11-30 open Liabilities:Estate:Debts:Services:DirectTV
-2012-11-30 pad Liabilities:Estate:Debts:Services:DirectTV Equity:Opening-Balances:Liens:Services:DirectTV
-2012-12-01 balance Liabilities:Estate:Debts:Services:DirectTV -229.12 USD
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:Discover "referencenumber d4450903"
+2012-11-30 open Liabilities:Estate:Services:DirectTV
+2012-11-30 pad Liabilities:Estate:Services:DirectTV Equity:Opening-Balances:Liens:Services:DirectTV
+2012-12-01 balance Liabilities:Estate:Services:DirectTV -229.12 USD
+2012-10-18 note Liabilities:Estate:CreditCards:Discover "referencenumber d4450903"
 
 ;Discover Final Bill
-2012-10-17 open Liabilities:Estate:Debts:CreditCards:Discover
-2012-10-17 pad Liabilities:Estate:Debts:CreditCards:Discover Equity:Opening-Balances:Liens:CreditCards:Discover
-2012-10-18 balance Liabilities:Estate:Debts:CreditCards:Discover -11194.06 USD
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover Claim info.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover Claim info.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover Correspondence.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover Correspondence.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover Drafted Letter.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover Drafted Letter.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover-1.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover-1.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover-2.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-18.Discover-2.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-22.Discover Account Closure Letter.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Discover "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Discover\\2012-10-22.Discover Account Closure Letter.png"
-2012-10-17 open Liabilities:Estate:Debts:CreditCards:Sears
-2012-10-17 pad Liabilities:Estate:Debts:CreditCards:Sears Equity:Opening-Balances:Liens:CreditCards:Sears
-2012-10-18 balance Liabilities:Estate:Debts:CreditCards:Sears -9918.00 USD
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:Sears "accountnumber 5049-9480-4846-2677"
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:Sears "claimnumber C124556045"
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:Sears "probatephonenumber 18008590256"
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:Sears "accountcare 18775245985"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-18.Sears Claim info.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-18.Sears Claim info.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-18.Sears Credit Card Claim.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-18.Sears Credit Card Claim.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-18.Sears-1.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-18.Sears-1.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-20.Citi bank aka Sears response.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:Sears "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\Sears\\2012-10-20.Citi bank aka Sears response.png"
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:GeCapital "referencenumber d4450903"
-2012-10-18 note Liabilities:Estate:Debts:CreditCards:GeCapital "benefitrequest 12443517"
+2012-10-17 open Liabilities:Estate:CreditCards:Discover
+2012-10-17 pad Liabilities:Estate:CreditCards:Discover Equity:Opening-Balances:Liens:CreditCards:Discover
+2012-10-18 balance Liabilities:Estate:CreditCards:Discover -11194.06 USD
+2012-10-18 document Expenses:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover Claim info.png" ; #MISSING_FILE relocated placeholder path
+2012-10-18 document Liabilities:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover Claim info.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover Correspondence.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover Correspondence.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover Drafted Letter.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover Drafted Letter.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover-1.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover-1.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover-2.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-18.Discover-2.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-22.Discover Account Closure Letter.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Discover "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Discover/2012-10-22.Discover Account Closure Letter.png" ; #MISSING_FILE
+
+2012-10-17 open Liabilities:Estate:CreditCards:Sears
+2012-10-17 pad Liabilities:Estate:CreditCards:Sears Equity:Opening-Balances:Liens:CreditCards:Sears
+2012-10-18 balance Liabilities:Estate:CreditCards:Sears -9918.00 USD
+2012-10-18 note Liabilities:Estate:CreditCards:Sears "accountnumber 5049-9480-4846-2677"
+2012-10-18 note Liabilities:Estate:CreditCards:Sears "claimnumber C124556045"
+2012-10-18 note Liabilities:Estate:CreditCards:Sears "probatephonenumber 18008590256"
+2012-10-18 note Liabilities:Estate:CreditCards:Sears "accountcare 18775245985"
+2012-10-18 document Expenses:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-18.Sears Claim info.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-18.Sears Claim info.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-18.Sears Credit Card Claim.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-18.Sears Credit Card Claim.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-18.Sears-1.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-18.Sears-1.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-20.Citi bank aka Sears response.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:Sears "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/Sears/2012-10-20.Citi bank aka Sears response.png" ; #MISSING_FILE
+
+2012-10-18 note Liabilities:Estate:CreditCards:GeCapital "referencenumber d4450903"
+2012-10-18 note Liabilities:Estate:CreditCards:GeCapital "benefitrequest 12443517"
 
 ;GeCapital Final Bill
-2012-10-17 open Liabilities:Estate:Debts:CreditCards:GeCapital
-2012-10-17 pad Expenses:Estate:Debts:CreditCards:GeCapital Liabilities:Estate:Debts:CreditCards:GeCapital
-2012-10-18 balance Expenses:Estate:Debts:CreditCards:GeCapital 229.12 USD
-2012-10-18 document Expenses:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-18.GECapital.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-18.GECapital.png"
-2012-10-18 document Expenses:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-23.GeCapital.png"
-2012-10-18 document Liabilities:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-23.GeCapital.png"
-2012-12-27 note Liabilities:Estate:Debts:CreditCards:BankOfAmerica "accountnumber 4264298996382894"
-2012-12-27 note Liabilities:Estate:Debts:CreditCards:BankOfAmerica "casenumber 2012-1128"
-2012-12-27 note Liabilities:Estate:Debts:CreditCards:BankOfAmerica "address1 AIS Recovery SOlutions, LLC, servicer on behalf of Bank of America"
-2012-12-27 note Liabilities:Estate:Debts:CreditCards:BankOfAmerica "address2 PO Box 248852"
-2012-12-27 note Liabilities:Estate:Debts:CreditCards:BankOfAmerica "address3 Oklahoma City, OK, 73124"
-2012-12-27 note Liabilities:Estate:Debts:CreditCards:BankOfAmerica "phonenumber 18882214299"
+2012-10-17 open Liabilities:Estate:CreditCards:GeCapital
+2012-10-17 pad Liabilities:Estate:CreditCards:GeCapital Equity:Opening-Balances:Liens:CreditCards:GeCapital
+2012-10-18 balance Liabilities:Estate:CreditCards:GeCapital -229.12 USD
+2012-10-18 document Expenses:Estate:CreditCards:GeCapital "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/GeCapital/2012-10-18.GECapital.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:GeCapital "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/GeCapital/2012-10-18.GECapital.png" ; #MISSING_FILE
+2012-10-18 document Expenses:Estate:CreditCards:GeCapital "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/GeCapital/2012-10-23.GeCapital.png" ; #MISSING_FILE
+2012-10-18 document Liabilities:Estate:CreditCards:GeCapital "SJR/MISSING-DOCS-STAGING/09-ESTATE-EXPENSES/CreditCards/GeCapital/2012-10-23.GeCapital.png" ; #MISSING_FILE
+2012-12-27 note Liabilities:Estate:CreditCards:BankOfAmerica "accountnumber 4264298996382894"
+2012-12-27 note Liabilities:Estate:CreditCards:BankOfAmerica "casenumber 2012-1128"
+2012-12-27 note Liabilities:Estate:CreditCards:BankOfAmerica "address1 AIS Recovery SOlutions, LLC, servicer on behalf of Bank of America"
+2012-12-27 note Liabilities:Estate:CreditCards:BankOfAmerica "address2 PO Box 248852"
+2012-12-27 note Liabilities:Estate:CreditCards:BankOfAmerica "address3 Oklahoma City, OK, 73124"
+2012-12-27 note Liabilities:Estate:CreditCards:BankOfAmerica "phonenumber 18882214299"
 
-;GeCapital Final Bill
-2012-12-26 open Liabilities:Estate:Debts:CreditCards:BankOfAmerica
-2012-12-26 pad Liabilities:Estate:Debts:CreditCards:BankOfAmerica Equity:Opening-Balances:Liens:CreditCards:BankOfAmerica
-2012-12-27 balance Liabilities:Estate:Debts:CreditCards:BankOfAmerica -25914.19 USD
-2012-12-27 document Expenses:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-18.GECapital.png"
-2012-12-27 document Liabilities:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-18.GECapital.png"
-2012-12-27 document Expenses:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-23.GeCapital.png"
-2012-12-27 document Liabilities:Estate:Debts:CreditCards:GeCapital "Z:\\_FinalAccountingConfigs\\_accounting\\_document_bucket\\debts\\creditcards\\GeCapital\\2012-10-23.GeCapital.png"
-2012-11-19 note Liabilities:Estate:Debts:CreditCards:Kohls "phonenumber 18882214299"
+;Bank of America Final Bill
+2012-12-26 open Liabilities:Estate:CreditCards:BankOfAmerica
+2012-12-26 pad Liabilities:Estate:CreditCards:BankOfAmerica Equity:Opening-Balances:Liens:CreditCards:BankOfAmerica
+2012-12-27 balance Liabilities:Estate:CreditCards:BankOfAmerica -25914.19 USD
+2012-11-19 note Liabilities:Estate:CreditCards:Kohls "phonenumber 18882214299"
 
 ;Kohls Final Bill
-2012-11-06 open Liabilities:Estate:Debts:CreditCards:Kohls
-2012-11-06 pad Liabilities:Estate:Debts:CreditCards:Kohls Equity:Opening-Balances:Liens:Kohls 
-2012-11-07 balance Liabilities:Estate:Debts:CreditCards:Kohls -1401.76 USD
+2012-11-06 open Liabilities:Estate:CreditCards:Kohls
+2012-11-06 pad Liabilities:Estate:CreditCards:Kohls Equity:Opening-Balances:Liens:CreditCards:Kohls 
+2012-11-07 balance Liabilities:Estate:CreditCards:Kohls -1401.76 USD
+
 ;IRS Past tax bill
-2011-12-31 open Liabilities:Estate:Debts:Taxes:IRS
-2012-01-01 pad Expenses:Estate:Debts:Taxes:IRS Liabilities:Estate:Debts:Taxes:IRS
-2012-10-06 balance Expenses:Estate:Debts:Taxes:IRS -6264.39 USD
+2011-12-31 open Liabilities:Estate:Taxes:IRS
+2012-01-01 pad Expenses:Estate:Taxes:IRS Liabilities:Estate:Taxes:IRS
+2012-10-06 balance Expenses:Estate:Taxes:IRS 6264.39 USD
+
 ;IRS Certificate of Release of Federal Tax Lien
 2015-06-03 * "IRS" "Recieved Certificate and saved for tax purposes" #DEBT
-  Expenses:Estate:Debts:Taxes:IRS -5264.39 USD
-  Liabilities:Estate:Debts:Taxes:IRS:ChargeOff 5264.39 USD
+  Income:Estate:Taxes:IRS -5264.39 USD
+  Liabilities:Estate:Taxes:IRS:ChargeOff 5264.39 USD
+
 ;City of virginia beach parking ticket
-2012-11-06 open Liabilities:Estate:Debts:COVB
-2012-11-06 pad Liabilities:Estate:Debts:COVB Equity:Opening-Balances:Liens:COVB
-2012-11-19 balance Liabilities:Estate:Debts:COVB -44.00 USD
-2012-11-19 note Liabilities:Estate:Debts:COVB "Parking ticket from before death that showed up in mail."
+2012-11-06 open Liabilities:Estate:COVB
+2012-11-06 pad Liabilities:Estate:COVB Equity:Opening-Balances:Liens:COVB
+2012-11-19 balance Liabilities:Estate:COVB -44.00 USD
+2012-11-19 note Liabilities:Estate:COVB "Parking ticket from before death that showed up in mail."
+
 ;Capital One Credit card
-2012-11-06 open Liabilities:Estate:Debts:CapitalOne
-2012-11-06 pad Expenses:Estate:Debts:CreditCards:CapitalOne Liabilities:Estate:Debts:CreditCards:CapitalOne
-2012-11-19 balance Expenses:Estate:Debts:CreditCards:CapitalOne -1974.81 USD
-2012-11-19 note Expenses:Estate:Debts:CreditCards:CapitalOne "Account ending in 1138"
+2012-11-06 open Liabilities:Estate:CapitalOne
+2012-11-06 pad Expenses:Estate:CreditCards:CapitalOne Liabilities:Estate:CreditCards:CapitalOne
+2012-11-19 balance Expenses:Estate:CreditCards:CapitalOne -1974.81 USD
+2012-11-19 note Expenses:Estate:CreditCards:CapitalOne "Account ending in 1138"
 2014-08-28 * "CapitalOne" "Payment for 180 to get debt canceled" #DEBT
   Assets:Banking:Wellsfargo -180.00 USD
-  Expenses:Estate:Debts:CreditCard:CapitalOne 180.00 USD 
+  Expenses:Estate:CreditCards:CapitalOne 180.00 USD 
 2015-12-31 * "CapitalOne" "Debt cancellation" #DEBT
-  Liabilities:Estate:SJR:DebtsExpenses:Estate:Debts:CreditCard:CapitalOne -1794.81 USD
-  Expenses:Estate:Debts:CreditCard:CapitalOne 1794.81 USD 
+  Liabilities:Estate:CreditCards:CapitalOne 1794.81 USD
+  Income:Estate:CreditCards:CapitalOne -1794.81 USD 
+

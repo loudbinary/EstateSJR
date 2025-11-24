@@ -1,0 +1,209 @@
+2012-11-14 * "Dispursement" "City of VA Beach Utilities 121113 000000350520319 Estate of Sarah Jane R"
+  Expenses:Utilities:Water 130.04 USD
+  Assets:Estate:Banking
+2012-11-14 note Assets:Estate:Banking "TrxId: 603b58b2-4f84-4fcf-a5c6-84806039a5f7 - Amount:130.04"
+2012-11-14 note Expenses:Utilities:Water "TrxId: 603b58b2-4f84-4fcf-a5c6-84806039a5f7 - Amount:130.04"
+
+2013-02-01 * "Dispursement" "Check - Cvb Public Utili Cvb Public  000360522023327 Charles Russell"
+  Expenses:109PennsylvaniaAve:Utilities:Water 111.63 USD
+  Assets:Estate:Banking
+2013-02-01 note Assets:Estate:Banking "TrxId: 6dd338f2-5170-4658-9cfa-fc0988cfe093 - Amount:111.63"
+2013-02-01 note Expenses:109PennsylvaniaAve:Utilities:Water "TrxId: 6dd338f2-5170-4658-9cfa-fc0988cfe093 - Amount:111.63"
+2013-02-01 document Assets:Estate:Banking "Z:\\_EstateClosing\\CURRENT\\_ESTATEDOCUMENTS\\Assets\\Estate\\Banking\\Wellsfargo\\Checks\\check_images\\1044.png"
+2013-02-01 note Assets:Estate:Banking "Check Number: 1044"
+2013-02-01 document Expenses:109PennsylvaniaAve:Utilities:Water "Z:\\_EstateClosing\\CURRENT\\_ESTATEDOCUMENTS\\Assets\\Estate\\Banking\\Wellsfargo\\Checks\\check_images\\1044.png"
+2013-02-01 note Expenses:109PennsylvaniaAve:Utilities:Water "Check Number: 1044"
+2013-02-01 document Expenses:109PennsylvaniaAve:Utilities:Water "Z:\\_EstateClosing\\CURRENT\\_ESTATEDOCUMENTS\\checks\\1044.png"
+
+2013-05-03 * "Dispursement" "Check Crd Purchase 05/02 Vb Public Utilitie 866-742-7471 VA 473703xxxxxx0967 163122512621020 ?McC=4900"
+  Expenses:617RedHorseLane:Utilities:Water 84.59 USD
+  Assets:Estate:Banking
+2013-05-03 note Assets:Estate:Banking "TrxId: 4c61cdfa-cbfe-4c13-b529-209baa8d5762 - Amount:84.59"
+2013-05-03 note Expenses:617RedHorseLane:Utilities:Water "TrxId: 4c61cdfa-cbfe-4c13-b529-209baa8d5762 - Amount:84.59"
+2013-05-03 document Expenses:617RedHorseLane:Utilities:Water "Z:\\_EstateClosing\\CURRENT\\_ESTATEDOCUMENTS\\binders\\batch1\\2013\\scan-61.pdf"
+
+2015-12-02 * "Dispursement" "Purchase authorized on 12/01 Vb Public Utilitie 866-742-7471 VA S465336077492261 Card 0967"
+  Expenses:Utilities:Water 117.14 USD
+  Assets:Estate:Banking
+2015-12-02 note Assets:Estate:Banking "TrxId: 61686721-3662-447b-8254-d6bcf0651a0d - Amount:117.14"
+2015-12-02 note Expenses:Utilities:Water "TrxId: 61686721-3662-447b-8254-d6bcf0651a0d - Amount:117.14"
+
+2015-12-02 * "Dispursement" "Purchase authorized on 12/01 Vb Public Utilitie 866-742-7471 VA S305336082933374 Card 0967"
+  Expenses:Utilities:Water 132.15 USD
+  Assets:Estate:Banking
+2015-12-02 note Assets:Estate:Banking "TrxId: 5095da80-718b-4974-baa4-34483b0a18d1 - Amount:132.15"
+2015-12-02 note Expenses:Utilities:Water "TrxId: 5095da80-718b-4974-baa4-34483b0a18d1 - Amount:132.15"
+
+2015-12-02 * "Dispursement" "Purchase authorized on 12/01 Vb Public Utilitie 866-742-7471 VA S585336085345735 Card 0967"
+  Expenses:Utilities:Water 63.27 USD
+  Assets:Estate:Banking
+2015-12-02 note Assets:Estate:Banking "TrxId: e9c03993-58f7-46bd-8370-5b6c86833e87 - Amount:63.27"
+2015-12-02 note Expenses:Utilities:Water "TrxId: e9c03993-58f7-46bd-8370-5b6c86833e87 - Amount:63.27"
+
+2015-12-02 * "Dispursement" "Purchase authorized on 12/01 Vb Public Utilitie 866-742-7471 VA S585336087376265 Card 0967"
+  Expenses:Utilities:Water 317.77 USD
+  Assets:Estate:Banking
+2015-12-02 note Assets:Estate:Banking "TrxId: ed406635-7b4b-45ba-aec5-9b6708afeee4 - Amount:317.77"
+2015-12-02 note Expenses:Utilities:Water "TrxId: ed406635-7b4b-45ba-aec5-9b6708afeee4 - Amount:317.77"
+
+2016-09-28 * "Dispursement" "Purchase authorized on 09/27 Vb Public Utilitie 866-742-7471 VA S586271820943853 Card 0967"
+  Expenses:Utilities:Water 56.14 USD
+  Assets:Estate:Banking
+2016-09-28 note Assets:Estate:Banking "TrxId: c7acb4a4-9b8b-4b28-ac3f-e4843e4fc06d - Amount:56.14"
+2016-09-28 note Expenses:Utilities:Water "TrxId: c7acb4a4-9b8b-4b28-ac3f-e4843e4fc06d - Amount:56.14"
+
+2016-10-06 * "Dispursement" "Purchase authorized on 10/05 Vb Public Utilitie 866-742-7471 VA S386279554519056 Card 0967"
+  Expenses:Utilities:Water 457.75 USD
+  Assets:Estate:Banking
+2016-10-06 note Assets:Estate:Banking "TrxId: a81f40bb-5d0a-4c09-a4e1-3f6e1dfc76b0 - Amount:457.75"
+2016-10-06 note Expenses:Utilities:Water "TrxId: a81f40bb-5d0a-4c09-a4e1-3f6e1dfc76b0 - Amount:457.75"
+
+2016-12-01 * "Dispursement" "Cvb Public Utili Cvb Public 161201 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 132.07 USD
+  Assets:Estate:Banking
+2016-12-01 note Assets:Estate:Banking "TrxId: bc5d6aa8-af60-41d0-a255-d5d91849b318 - Amount:132.07"
+2016-12-01 note Expenses:Utilities:Water "TrxId: bc5d6aa8-af60-41d0-a255-d5d91849b318 - Amount:132.07"
+
+2017-01-11 * "Dispursement" "Purchase authorized on 01/10 Vb Public Utilitie 866-742-7471 VA S387010564084287 Card 0967"
+  Expenses:Utilities:Water 238.14 USD
+  Assets:Estate:Banking
+2017-01-11 note Assets:Estate:Banking "TrxId: c299af5a-ba1b-4e44-93b1-c67753a24c17 - Amount:238.14"
+2017-01-11 note Expenses:Utilities:Water "TrxId: c299af5a-ba1b-4e44-93b1-c67753a24c17 - Amount:238.14"
+
+2017-01-30 * "Dispursement" "Cvb Public Utili Cvb Public 170130 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 129.90 USD
+  Assets:Estate:Banking
+2017-01-30 note Assets:Estate:Banking "TrxId: 01e79562-97c0-4656-aa80-5631aea14938 - Amount:129.90"
+2017-01-30 note Expenses:Utilities:Water "TrxId: 01e79562-97c0-4656-aa80-5631aea14938 - Amount:129.90"
+
+2017-03-31 * "Dispursement" "Cvb Public Utili Cvb Public 170331 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 129.90 USD
+  Assets:Estate:Banking
+2017-03-31 note Assets:Estate:Banking "TrxId: 95adcb04-6f05-41a3-a4ee-ccd9c7fe224a - Amount:129.90"
+2017-03-31 note Expenses:Utilities:Water "TrxId: 95adcb04-6f05-41a3-a4ee-ccd9c7fe224a - Amount:129.90"
+
+2017-05-30 * "Dispursement" "Cvb Public Utili Cvb Public 170529 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 127.74 USD
+  Assets:Estate:Banking
+2017-05-30 note Assets:Estate:Banking "TrxId: 77f1c136-389f-4508-8a6a-a6ccc24f6052 - Amount:127.74"
+2017-05-30 note Expenses:Utilities:Water "TrxId: 77f1c136-389f-4508-8a6a-a6ccc24f6052 - Amount:127.74"
+
+2017-07-31 * "Dispursement" "Cvb Public Utili Cvb Public 170731 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 136.40 USD
+  Assets:Estate:Banking
+2017-07-31 note Assets:Estate:Banking "TrxId: 03d477b4-35e0-458e-83b7-7de6fb5d6125 - Amount:136.40"
+2017-07-31 note Expenses:Utilities:Water "TrxId: 03d477b4-35e0-458e-83b7-7de6fb5d6125 - Amount:136.40"
+
+2017-08-31 * "Dispursement" "Cvb Public Utili Cvb Public 170831 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 70.99 USD
+  Assets:Estate:Banking
+2017-08-31 note Assets:Estate:Banking "TrxId: df589640-4abb-4346-95da-c11facf93b87 - Amount:70.99"
+2017-08-31 note Expenses:Utilities:Water "TrxId: df589640-4abb-4346-95da-c11facf93b87 - Amount:70.99"
+
+2017-10-02 * "Dispursement" "Cvb Public Utili Cvb Public 171001 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 70.99 USD
+  Assets:Estate:Banking
+2017-10-02 note Assets:Estate:Banking "TrxId: f06c023b-1857-41bb-8ad1-383f21a3c88c - Amount:70.99"
+2017-10-02 note Expenses:Utilities:Water "TrxId: f06c023b-1857-41bb-8ad1-383f21a3c88c - Amount:70.99"
+
+2017-10-30 * "Dispursement" "Cvb Public Utili Cvb Public 171030 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 66.41 USD
+  Assets:Estate:Banking
+2017-10-30 note Assets:Estate:Banking "TrxId: 0156346d-3858-4265-bdde-298b47de5e9f - Amount:66.41"
+2017-10-30 note Expenses:Utilities:Water "TrxId: 0156346d-3858-4265-bdde-298b47de5e9f - Amount:66.41"
+
+2017-12-01 * "Dispursement" "Cvb Public Utili Cvb Public 171201 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 73.28 USD
+  Assets:Estate:Banking
+2017-12-01 note Assets:Estate:Banking "TrxId: ec18ef2e-b767-4a71-8544-dff382839e23 - Amount:73.28"
+2017-12-01 note Expenses:Utilities:Water "TrxId: ec18ef2e-b767-4a71-8544-dff382839e23 - Amount:73.28"
+
+2017-12-22 * "Dispursement" "Cvb Public Utili Cvb Public 171222 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 68.70 USD
+  Assets:Estate:Banking
+2017-12-22 note Assets:Estate:Banking "TrxId: 714c8b6f-30b7-4d8f-b3ea-0f8457ec8d7a - Amount:68.70"
+2017-12-22 note Expenses:Utilities:Water "TrxId: 714c8b6f-30b7-4d8f-b3ea-0f8457ec8d7a - Amount:68.70"
+
+2018-01-22 * "Dispursement" "Cvb Public Utili Cvb Public 180120 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 66.41 USD
+  Assets:Estate:Banking
+2018-01-22 note Assets:Estate:Banking "TrxId: bbfde966-ca42-458e-8f6c-5b22ce344a24 - Amount:66.41"
+2018-01-22 note Expenses:Utilities:Water "TrxId: bbfde966-ca42-458e-8f6c-5b22ce344a24 - Amount:66.41"
+
+2018-03-22 * "Dispursement" "Cvb Public Utili Cvb Public 180322 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 64.12 USD
+  Assets:Estate:Banking
+2018-03-22 note Assets:Estate:Banking "TrxId: 8bdba621-6f68-42ce-b759-143740fba56f - Amount:64.12"
+2018-03-22 note Expenses:Utilities:Water "TrxId: 8bdba621-6f68-42ce-b759-143740fba56f - Amount:64.12"
+
+2018-04-23 * "Dispursement" "Cvb Public Utili Cvb Public 180421 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 68.70 USD
+  Assets:Estate:Banking
+2018-04-23 note Assets:Estate:Banking "TrxId: e3a5794e-8667-4666-a420-2ac96d7314ec - Amount:68.70"
+2018-04-23 note Expenses:Utilities:Water "TrxId: e3a5794e-8667-4666-a420-2ac96d7314ec - Amount:68.70"
+
+2018-05-22 * "Dispursement" "Cvb Public Utili Cvb Public 180522 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 70.99 USD
+  Assets:Estate:Banking
+2018-05-22 note Assets:Estate:Banking "TrxId: cd650f67-f234-4f00-94d3-de4e0794cc35 - Amount:70.99"
+2018-05-22 note Expenses:Utilities:Water "TrxId: cd650f67-f234-4f00-94d3-de4e0794cc35 - Amount:70.99"
+
+2018-06-22 * "Dispursement" "Cvb Public Utili Cvb Public 180622 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 70.99 USD
+  Assets:Estate:Banking
+2018-06-22 note Assets:Estate:Banking "TrxId: 59621299-26af-4228-bab2-0fe19ef23836 - Amount:70.99"
+2018-06-22 note Expenses:Utilities:Water "TrxId: 59621299-26af-4228-bab2-0fe19ef23836 - Amount:70.99"
+
+2018-07-23 * "Dispursement" "Cvb Public Utili Cvb Public 180721 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 66.41 USD
+  Assets:Estate:Banking
+2018-07-23 note Assets:Estate:Banking "TrxId: c9b3b65c-5256-4a3f-a44c-8675c7c284ac - Amount:66.41"
+2018-07-23 note Expenses:Utilities:Water "TrxId: c9b3b65c-5256-4a3f-a44c-8675c7c284ac - Amount:66.41"
+
+2018-08-22 * "Dispursement" "Cvb Public Utili Cvb Public 180822 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 73.28 USD
+  Assets:Estate:Banking
+2018-08-22 note Assets:Estate:Banking "TrxId: da2d0555-2059-4e7d-ad4c-2dbdb70ec51d - Amount:73.28"
+2018-08-22 note Expenses:Utilities:Water "TrxId: da2d0555-2059-4e7d-ad4c-2dbdb70ec51d - Amount:73.28"
+
+2018-09-24 * "Dispursement" "Cvb Public Utili Cvb Public 180922 000360522023327 Charles Russell"
+  Expenses:Utilities:Water 70.99 USD
+  Assets:Estate:Banking
+2018-09-24 note Assets:Estate:Banking "TrxId: fbb4e7b7-31ff-4a47-89f7-973d5822252d - Amount:70.99"
+2018-09-24 note Expenses:Utilities:Water "TrxId: fbb4e7b7-31ff-4a47-89f7-973d5822252d - Amount:70.99"
+
+2018-10-03 * "Dispursement" "Purchase authorized on 10/02 Vb Public Utilitie 866-742-7471 VA S308275706625484 Card 0967"
+  Expenses:Utilities:Water 401.21 USD
+  Assets:Estate:Banking
+2018-10-03 note Assets:Estate:Banking "TrxId: f2e2edbd-79c5-4a2f-bf5f-459805c93545 - Amount:401.21"
+2018-10-03 note Expenses:Utilities:Water "TrxId: f2e2edbd-79c5-4a2f-bf5f-459805c93545 - Amount:401.21"
+
+2018-10-22 * "Dispursement" "Cvb Public Utili Cvb Public 181020 000360522023327 CharlesRussell"
+  Expenses:Utilities:Water 64.12 USD
+  Assets:Estate:Banking
+2018-10-22 note Assets:Estate:Banking "TrxId: a294e8f3-0ef1-406d-8bde-82fc4d6b4a4c - Amount:64.12"
+2018-10-22 note Expenses:Utilities:Water "TrxId: a294e8f3-0ef1-406d-8bde-82fc4d6b4a4c - Amount:64.12"
+
+2018-11-16 * "Dispursement" "PURCHASE AUTHORIZED ON 11/15 VB PUBLIC UTILITIE 866-742-7471 VA S468319640372031 CARD 0967"
+  Expenses:Utilities:Water 120.42 USD
+  Assets:Estate:Banking
+2018-11-16 note Assets:Estate:Banking "TrxId: bc85d172-097b-4cd9-a3cc-c3f390c73d4f - Amount:120.42"
+2018-11-16 note Expenses:Utilities:Water "TrxId: bc85d172-097b-4cd9-a3cc-c3f390c73d4f - Amount:120.42"
+
+2018-11-16 * "Dispursement" "PURCHASE AUTHORIZED ON 11/15 VB PUBLIC UTILITIE 866-742-7471 VA S588319629825388 CARD 0967"
+  Expenses:Utilities:Water 224.95 USD
+  Assets:Estate:Banking
+2018-11-16 note Assets:Estate:Banking "TrxId: 53780ab6-0926-464e-b001-5c979d0745e8 - Amount:224.95"
+2018-11-16 note Expenses:Utilities:Water "TrxId: 53780ab6-0926-464e-b001-5c979d0745e8 - Amount:224.95"
+
+2018-11-23 * "Dispursement" "CVB Public Utili CVB Public 181122 000360522023327 CHARLES RUSSELL"
+  Expenses:Utilities:Water 75.57 USD
+  Assets:Estate:Banking
+2018-11-23 note Assets:Estate:Banking "TrxId: bad82fa5-d48b-494f-83c7-ce488ddaf83e - Amount:75.57"
+2018-11-23 note Expenses:Utilities:Water "TrxId: bad82fa5-d48b-494f-83c7-ce488ddaf83e - Amount:75.57"
+
+2018-12-24 * "Dispursement" "CVB Public Utili CVB Public 181222 000360522023327 CHARLES RUSSELL"
+  Expenses:Utilities:Water 68.70 USD
+  Assets:Estate:Banking
+2018-12-24 note Assets:Estate:Banking "TrxId: 428da93f-9048-49fc-95cb-3f4f5c0bbf94 - Amount:68.70"
+2018-12-24 note Expenses:Utilities:Water "TrxId: 428da93f-9048-49fc-95cb-3f4f5c0bbf94 - Amount:68.70"

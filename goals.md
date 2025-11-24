@@ -104,7 +104,12 @@ Pictures of contents of 4314 mountain leaf court taken during intake:  H:\_Estat
 I believe the most complete source for banking transactions is here: H:\_EstateClosing\CURRENT\_ESTATEDOCUMENTS\_Estate_Master\_banking\BANKING STATEMENT - CSVS
 
 
+CSV's of detgails of estate: C:\_EstateClosing\data
 
 
 
 
+
+REPORTS:
+
+Using tag #INITIAL_INVENTORY create probate firstss year accounting with these assets

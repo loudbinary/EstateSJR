@@ -1,0 +1,233 @@
+2012-10-09 ! "CharlesRussell" "Capital Improvements"
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -14.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -14.00 USD
+  Equity:Opening-Balances:Dispursements:CharlesRussell:RealEstate:Invesment 14.00 USD
+  Liabilities:Estate:Beneficiaries:CharlesRussell:5538NewColonyDrive:Investment -14.00 USD
+  Equity:Opening-Balances:Dispursements:CharlesRussell:RealEstate:5538NewColonyDrive:Gains
+
+2012-10-09 ! "CharlesRussell" "Loan to help for funeral expenses, needs repayment" #FUNERAL_EXPENSES #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -14.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-10 !  "CharlesRussell" "Loan to help for funeral expenses, needs repayment" #FUNERAL_EXPENSES #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -40.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-11 !  "CharlesRussell" "Loan to help for funeral expenses, needs repayment" #FUNERAL_EXPENSES #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -101.01 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -71.20 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -87.09 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -19.98 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -73.47 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-12 ! "CharlesRussell" "Loan to help for funeral expenses, needs repayment" #FUNERAL_EXPENSES #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -53.02 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -10.49 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -112.35 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -34.58 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -53.02 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-13 !  "CharlesRussell" "Loan to help for funeral expenses, needs repayment" #FUNERAL_EXPENSES #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -87.63 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2013-06-13 !  "CharlesRussell" "Replace tools broken during repairs" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -31.37 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2013-07-08 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -14.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-25 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -25.22 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2018-11-30 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -21.21 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-13 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2015-01-31 !  "CharlesRussell" "Lock smith for 760 Lake Edward drive, didn't have card paid by own" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -90.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2016-04-12 !  "CharlesRussell" "Home Depot paperwork storage" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -11.33 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-18 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -30.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2015-12-15 *  "CharlesRussell" "Gas reciept" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement --20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-07-31 *  "CharlesRussell" "Gas reciept" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement --67.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-03-09 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -19.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2015-04-25 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -30.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2015-01-12 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2016-07-25 !  "CharlesRussell" "Tax refund taken by COVB Treasurer" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -10.48 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -273.96 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2015-01-03 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.01 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+
+2015-11-16 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2016-05-03 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -25.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2016-05-28 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.25 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2016-08-25 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -40.04 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2013-10-25 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2013-05-01 !  "CharlesRussell" "Purchase of oven heating element" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -22.01 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-07-23 !  "CharlesRussell" "Some putty and an elbow for 5538" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -22.02 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2013-09-09 *  "CharlesRussell" "Repayment of some gas monies" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement --50.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-09-03 !  "CharlesRussell" "AC Repair at 5538 new Colony paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -234.95 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-15 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-11-08 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-11-24 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-11-12 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -25.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-12-25 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-20 !  "CharlesRussell" "Improvements made at 5538 new Colony Drive, turning 2 bedroom to 3 bedroom." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -511.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-20 note Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement "If folks are going to reep the reward of my efforts,money, and time.. then reimbursement is required.  5538 Was THE ONLY propety to go up in assesment value and also sell for more than originally valued because of improvements for additional room and fence."
+2012-10-26 !  "CharlesRussell" "Improvements made at 5538 new Colony Drive, turning 2 bedroom to 3 bedroom." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -300.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2012-10-30 !  "CharlesRussell" "Improvements made at 5538 new Colony Drive, turning 2 bedroom to 3 bedroom." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -701.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-19 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-12-03 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-12-25 !  "CharlesRussell" "Merry Christmas, HRSD applied tenant unpaid bill to mine which i paid personally." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -25.49 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-11-06 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -20.79 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-22 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -30.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-08 !  "CharlesRussell" "Hard drive storage for Tami to store files while working on paperwork, paid on my bestbuy card.  Needs reimbursed.  Did it to save money, 82.00 specifically" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -82.66 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-08-28 !  "CharlesRussell" "Advanced auto parts, estate owes some mainteance on my truck for its wear and tear Air filter, paid on my card" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -27.01 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-08-31 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -30.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-12-13 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -41.01 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-06-15 !  "CharlesRussell" "Paid by Charles on his card  - Office max supplies for estate paper work, diviers, boxes, seperators, hole punch" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -30.00 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-08-15 !  "CharlesRussell" "Gas paid by self" #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -39.60 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-12-03 !  "CharlesRussell" "Gas money to be reimbursed, paid on own card." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -17.77 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-06-04 !  "CharlesRussell" "Used my best buy card to sae money, 16.00 and bought scanner to be used at Tamis for helpig with paperwork.  Still have in posession." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -164.17 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-10-25 !  "CharlesRussell" "Bought fax machine my bestbuy card, still have in posession." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -109.17 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2013-03-25 !  "CharlesRussell" "Fence for 5538.  If everyone is going to take advantages of appreciation and only property to hold value of all others, then you will pay for my labor and materials used in the project." #CHARLES_RUSSELL_REIMBURSEMENTS
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -219.34 USD 
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-07-17 * "CharlesRussell" "Items damaged during demo, and other items taken during work.. these folks didn't last long"
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -80.00 USD
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement
+
+2014-11-29 * "CharlesRussell" "This was repayment for electric bill applied to personal electric bill at 5538 new Colony Drive."
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement -438.65 USD
+  Liabilities:Estate:Beneficiaries:CharlesRussell:NeedsReimbursement

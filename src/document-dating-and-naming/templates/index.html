@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Renamer</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; display: flex; height: 100vh; overflow: hidden; }
+        #viewer-container { flex: 2; background: #333; display: flex; align-items: center; justify-content: center; overflow: auto; position: relative; }
+        #viewer-container iframe, #viewer-container img { max-width: 100%; max-height: 100%; border: none; }
+        #controls { flex: 1; padding: 20px; background: #f4f4f4; border-left: 1px solid #ccc; display: flex; flex-direction: column; gap: 15px; }
+        
+        h2 { margin-top: 0; }
+        .form-group { display: flex; flex-direction: column; gap: 5px; }
+        label { font-weight: bold; font-size: 0.9em; }
+        input { padding: 8px; font-size: 1em; border: 1px solid #ccc; border-radius: 4px; }
+        
+        .btn-group { display: flex; gap: 10px; margin-top: 20px; }
+        button { padding: 10px 20px; font-size: 1em; cursor: pointer; border: none; border-radius: 4px; color: white; flex: 1; }
+        .btn-save { background-color: #28a745; }
+        .btn-save:hover { background-color: #218838; }
+        .btn-delete { background-color: #dc3545; }
+        .btn-delete:hover { background-color: #c82333; }
+        .btn-ignore { background-color: #6c757d; }
+        .btn-ignore:hover { background-color: #5a6268; }
+        .btn-scan { background-color: #007bff; margin-bottom: 20px; flex: none; }
+        
+        #file-info { font-size: 0.85em; color: #666; word-break: break-all; background: #e9ecef; padding: 10px; border-radius: 4px; }
+        #status { margin-top: auto; padding: 10px; border-radius: 4px; text-align: center; font-weight: bold; }
+        .status-success { background: #d4edda; color: #155724; }
+        .status-error { background: #f8d7da; color: #721c24; }
+        
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <div id="viewer-container">
+        <div id="placeholder" style="color: white;">No file loaded</div>
+    </div>
+
+    <div id="controls">
+        <h2>Document Renamer</h2>
+        <button class="btn-scan" onclick="scanFiles()">Rescan Directory</button>
+        
+        <div id="file-info">Queue: <span id="queue-count">0</span></div>
+
+        <div id="form-area" class="hidden">
+            <div class="form-group">
+                <label for="date">Date (YYYY-MM-DD)</label>
+                <input type="date" id="date">
+            </div>
+            
+            <div class="form-group">
+                <label for="description">Description</label>
+                <input type="text" id="description" placeholder="e.g. WellsFargo Statement" onkeydown="handleEnter(event)">
+            </div>
+
+            <div class="btn-group">
+                <button class="btn-save" onclick="processFile('rename')">Save & Next</button>
+                <button class="btn-ignore" onclick="processFile('ignore')">Ignore</button>
+                <button class="btn-delete" onclick="confirmDelete()">Delete</button>
+            </div>
+        </div>
+
+        <div id="status"></div>
+    </div>
+
+    <script>
+        let currentFilePath = null;
+
+        async function scanFiles() {
+            showStatus('Scanning...', '');
+            const res = await fetch('/api/scan', { method: 'POST' });
+            const data = await res.json();
+            showStatus(data.message, 'status-success');
+            loadNext();
+        }
+
+        async function loadNext() {
+            const res = await fetch('/api/next?t=' + new Date().getTime());
+            const data = await res.json();
+            
+            if (!data.file) {
+                document.getElementById('viewer-container').innerHTML = '<div style="color: white;">Queue empty! All done.</div>';
+                document.getElementById('form-area').classList.add('hidden');
+                document.getElementById('queue-count').innerText = 0;
+                currentFilePath = null;
+                return;
+            }
+
+            const file = data.file;
+            currentFilePath = file.path;
+            // document.getElementById('queue-count').innerText = data.remaining; // Removed to prevent error after innerHTML overwrite
+            document.getElementById('form-area').classList.remove('hidden');
+            
+            // Update Info
+            document.getElementById('file-info').innerHTML = `
+                <strong>Queue:</strong> ${data.remaining}<br>
+                <strong>Dir:</strong> ${file.dir}<br>
+                <strong>File:</strong> ${file.name}
+            `;
+
+            // Pre-fill form
+            document.getElementById('date').value = file.guessed_date || '';
+            document.getElementById('description').value = '';
+            document.getElementById('description').focus();
+
+            // Load Viewer
+            const viewer = document.getElementById('viewer-container');
+            const ext = file.name.split('.').pop().toLowerCase();
+            const url = `/api/view?path=${encodeURIComponent(file.path)}`;
+
+            if (['jpg', 'jpeg', 'png', 'gif', 'bmp'].includes(ext)) {
+                viewer.innerHTML = `<img src="${url}" alt="Document">`;
+            } else if (ext === 'pdf') {
+                viewer.innerHTML = `<iframe src="${url}" width="100%" height="100%"></iframe>`;
+            } else {
+                viewer.innerHTML = `<div style="color: white;">Cannot preview .${ext} files.<br><a href="${url}" target="_blank" style="color: #4da3ff;">Download/Open</a></div>`;
+            }
+        }
+
+        async function processFile(action) {
+            if (!currentFilePath) return;
+
+            const payload = {
+                path: currentFilePath,
+                action: action
+            };
+
+            if (action === 'rename') {
+                const date = document.getElementById('date').value;
+                const desc = document.getElementById('description').value;
+                
+                if (!date || !desc) {
+                    showStatus('Please enter both date and description.', 'status-error');
+                    return;
+                }
+                payload.date = date;
+                payload.description = desc;
+            }
+
+            const res = await fetch('/api/process', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            const data = await res.json();
+            
+            if (res.ok) {
+                showStatus(data.message, 'status-success');
+                loadNext();
+            } else {
+                showStatus(data.message, 'status-error');
+            }
+        }
+
+        function confirmDelete() {
+            if (confirm("Are you sure you want to delete this file? This cannot be undone.")) {
+                processFile('delete');
+            }
+        }
+
+        function showStatus(msg, cls) {
+            const el = document.getElementById('status');
+            el.innerText = msg;
+            el.className = cls;
+            setTimeout(() => { el.innerText = ''; el.className = ''; }, 3000);
+        }
+
+        function handleEnter(e) {
+            if (e.key === 'Enter') {
+                processFile('rename');
+            }
+        }
+
+        // Initial load
+        loadNext();
+    </script>
+</body>
+</html>

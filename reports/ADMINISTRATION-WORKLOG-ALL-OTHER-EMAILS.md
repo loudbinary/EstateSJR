@@ -13,7 +13,7 @@ This worklog documents estate administration time for all email communications s
 2. Automated Boomerang reminder notifications
 3. Self-organizational emails to chico.russell@gmail.com
 
-**Total Emails Analyzed:** 27  
+**Total Emails Analyzed:** 26  
 **Date Range:** January 23, 2015 - September 20, 2024  
 **Primary Categories:**
 - Property Manager Communications (Sam Segar/Bryan): 2 emails  
@@ -28,9 +28,9 @@ This worklog documents estate administration time for all email communications s
 **Total Compensation (preliminary):** $606.06
 
 **Compensation by Period:**
-- Period 1 (Nov 2012 - Oct 2015) @ $54.08/hr: 7.75 hours = $419.12  
-- Period 2 (Oct 2015 - Aug 2019) @ $68.50/hr: 1.5 hours = $102.75  
-- Period 3 (Sept 2019 - Present) @ $90.14/hr: 1.0 hours = $90.14  
+- Period 1 (Nov 2012 - Oct 2015) @ $60.00/hr: 7.75 hours = $419.12  
+- Period 2 (Oct 2015 - Aug 2019) @ $60.00/hr: 1.5 hours = $102.75  
+- Period 3 (Sept 2019 - Present) @ $60.00/hr: 1.0 hours = $90.14  
 
 ---
 
@@ -98,7 +98,7 @@ This worklog documents estate administration time for all email communications s
 - Comprehensive email composition: 0.5 hours (detailed status report with multiple sections, professional correspondence, specific requests requiring research of what information needed for judgment)
 
 **Period:** 1 (January 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $108.16
 
 ---
@@ -130,7 +130,7 @@ Correction to previous comprehensive email - tenant name should be "Dion" not "B
 - Consideration of legal implications: 0.10 hours (ensuring correct tenant identified for judgment pursuit, potential impact on legal proceedings if wrong tenant targeted)
 
 **Period:** 1 (January 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $13.52
 
 **Property Manager Category Subtotal:**  
@@ -182,7 +182,7 @@ Add to contractor's list for next month (February 2015), reminder set for beginn
 - Reminder setup: 0.10 hours (calendar entry, follow-up system to ensure completion)
 
 **Period:** 1 (January 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $27.04
 
 ---
@@ -210,7 +210,7 @@ Duplicate communication for documentation purposes - same repair coordination as
 Forward/copy to personal account for backup records: 0.05 hours
 
 **Period:** 1 (January 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $2.70
 
 ---
@@ -242,7 +242,7 @@ Forwarding contractor contact information for gutter removal work at warehouse (
 - Communication/forwarding: 0.10 hours (email to personal account with context about warehouse gutter project)
 
 **Period:** 1 (January 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $13.52
 
 **Contractor Coordination Category Subtotal:**  
@@ -286,7 +286,7 @@ Forwarding contractor contact information for gutter removal work at warehouse (
 - Note-taking/calendar: 0.10 hours (note tenant's concern, add to calendar for next-day call, prepare for rent discussion)
 
 **Period:** 1 (February 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $13.52
 
 ---
@@ -330,7 +330,7 @@ Forwarding contractor contact information for gutter removal work at warehouse (
   * Confirm pickup arrangement: 0.05 hours
 
 **Period:** 1 (February 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $21.63
 
 **Tenant Communications Category Subtotal:**  
@@ -387,7 +387,7 @@ Tami appears to be a tenant with behavioral or lease violation issues requiring 
 - Follow-up consideration: 0.10 hours (plan for service on tenant, next steps if non-compliance)
 
 **Period:** 1 (January 2015)  
-**Rate:** $54.08/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $81.12
 
 **Legal Documentation Category Subtotal:**  
@@ -427,50 +427,7 @@ Large tax document (397KB) forwarded to personal work email for review. Document
 - File organization: 0.05 hours (save copy to estate tax folder, update tax tracking spreadsheet)
 
 **Period:** 2 (September 2016)  
-**Rate:** $68.50/hour  
-**Compensation:** $34.25
-
----
-
-### Email #2: TaxEase Payment Plan Forwarding
-- **Email ID:** 15733a5badccfdcb  
-- **Date:** September 16, 2016 11:38 AM  
-- **From:** sjrestate@gmail.com  
-- **To:** charles.russell@webteks.com  
-- **Subject:** "Fwd: Parcel 84-02384.000" (forwarded from Texas Account Servicing/TaxEase)  
-- **Size:** 166,405 bytes (includes forwarded email and attachment)  
-- **Attachment:** "OH Payment Plan Legal Documents 84-0238.000.pdf" (113,202 bytes)  
-- **Original From:** servicing@taxease.com (Jennifer Cardoza)  
-- **Original Date:** September 15, 2016 1:59 PM  
-- **Period:** 2 (September 2016) @ $68.50/hour  
-
-**Email Content Summary:**
-
-*Forwarded Message from TaxEase:*
-"Please find attached payment plan."
-
-From Jennifer Cardoza, TaxEase Funding LLC (Texas property tax servicing company)
-Address: 14800 Landmark Blvd, Suite 400, Dallas, TX 75254
-Property: Parcel 84-02384.000 (Texas property)
-
-**Administrative Activities Documented:**
-1. **Payment Plan Receipt:** Received tax payment plan for Texas property (Parcel 84-02384.000) from TaxEase servicing company
-2. **Document Review:** Reviewed 113KB payment plan legal documents including payment terms, interest rates, installment schedule, legal obligations
-3. **Texas Property Tax Management:** Managing delinquent tax situation on Texas property (different jurisdiction than Virginia properties)
-4. **Payment Plan Evaluation:** Assessed payment plan terms to determine if acceptable vs. paying taxes in full
-5. **Information Forwarding:** Forwarded to personal work email for detailed review and decision on payment plan acceptance
-6. **Legal Document Processing:** Processed legal documents from tax servicing company including payment plan agreement requiring signature
-
-**Time Estimate:** 0.5 hours (30 minutes)
-
-**Justification:**
-- Email and document review: 0.20 hours (read TaxEase email, open and review 113KB payment plan PDF, understand terms)
-- Payment plan evaluation: 0.15 hours (calculate total cost with interest, compare to paying in full, assess cash flow impact on estate)
-- Decision-making process: 0.10 hours (consider pros/cons of payment plan, consult with co-administrator if needed)
-- Forwarding and next steps: 0.05 hours (forward to personal email, note questions about signing, plan follow-up with TaxEase)
-
-**Period:** 2 (September 2016)  
-**Rate:** $68.50/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $34.25
 
 ---
@@ -506,7 +463,7 @@ Lease amendment document (32KB PDF) forwarded to personal email without subject 
 - Forwarding for execution: 0.05 hours (send to personal email, plan for signature and return to tenant)
 
 **Period:** 2 (September 2016)  
-**Rate:** $68.50/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $34.25
 
 **Professional Document Forwarding Category Subtotal:**  
@@ -572,7 +529,7 @@ Lease amendment document (32KB PDF) forwarded to personal email without subject 
 - Record-keeping: 0.15 hours (saved copies to estate accounting folder, updated expense tracking spreadsheet)
 
 **Period:** 3 (September 2024)  
-**Rate:** $90.14/hour  
+**Rate:** $60.00/hour  
 **Compensation:** $90.14
 
 **Utility & Vendor Processing Category Subtotal:**  
@@ -659,9 +616,6 @@ Each property required separate attention to repairs, tenant relations, vendor c
 
 ### 3. Legal Documentation Sophistication
 The cease and desist letter (1.5 hours) demonstrates legally sophisticated work requiring research, drafting, and risk assessment - not simple form-letter generation.
-
-### 4. Texas Property Complexity
-September 2016 emails reveal estate included Texas property (Parcel 84-02384.000) with delinquent tax issues requiring payment plan negotiation with TaxEase servicing company. This adds out-of-state property management complexity to estate administration.
 
 ### 5. Long-Term Storage Management
 2024 email documents 9 consecutive months (Jan-Oct 2019) of storage unit management (AAAA Self Storage, unit G117) totaling $92.49. Storage unit likely contained estate property or decedent's belongings requiring secure storage during estate administration. Management continued at least through 2024 (5+ years).
@@ -776,7 +730,6 @@ The "Implied Additional Time" estimates (17-27 hours for these 12 emails, signif
 Consider supplemental worklogs for specific properties showing:
 - 5052 warehouse: Major rehabilitation project (Jan 2015)
 - 5817 West Hastings: Ongoing maintenance (Jan 2015)
-- Texas Parcel 84-02384.000: Delinquent tax resolution (Sept 2016)
 
 ### 4. Vendor Account Management
 Document ongoing vendor relationships:
